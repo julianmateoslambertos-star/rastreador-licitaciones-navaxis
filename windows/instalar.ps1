@@ -75,7 +75,7 @@ if (Test-Path (Join-Path $Repo ".git")) {
   git -c credential.helper= -c "http.extraHeader=Authorization: Basic $auth" clone -q $RepoUrl $Repo
 }
 git -C $Repo config user.name "rastreador-navaxis (Windows)"
-git -C $Repo config user.email "rastreador@users.noreply.github.com"
+git -C $Repo config user.email "julianmateoslambertos-star@users.noreply.github.com"
 git -C $Repo -c credential.helper= -c "http.extraHeader=Authorization: Basic $auth" push -q --dry-run origin HEAD:main 2>$null
 if ($LASTEXITCODE -ne 0) {
   Write-Host "El permiso de GitHub no deja subir cambios. Revisa que tenga Contents: Read and write y vuelve a pegar el comando." -ForegroundColor Red
