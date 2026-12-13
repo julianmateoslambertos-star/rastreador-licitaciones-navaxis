@@ -5,6 +5,10 @@ on:
     # De lunes a viernes a las 05:20 UTC (06:20 en invierno / 07:20 en verano, hora de Madrid),
     # antes de que el rastreador de Claude haga los estudios go/no-go.
     - cron: "20 5 * * 1-5"
+  push:
+    # Subir un cambio a este archivo lanza el rastreo (sirve para lanzarlo sin abrir GitHub)
+    paths:
+      - ".github/lanzar-rastreo.txt"
   workflow_dispatch:
     inputs:
       desde:
