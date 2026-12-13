@@ -508,6 +508,7 @@ def main():
     menores = {d["id"]: d for d in json.loads(f_menores.read_text())} if f_menores.exists() else {}
     novedades, errores = [], []
 
+    fuentes_ok = 0
     inicio = time.time()
     limite_total = inicio + cfg.get("minutos_max_total", 140) * 60
     for fuente in cfg["fuentes_placsp"]:
@@ -522,6 +523,7 @@ def main():
             errores.append(f"{fuente['nombre']}: no revisada (tiempo total agotado)")
             continue
         mejores, borradas = {}, {}
+        errores_antes = len(errores)
         try:
             for d in entradas_fuente(fuente, desde_fuente, max_pag, args.fichero_prueba, limite):
                 if d.get("borrada"):
@@ -541,6 +543,8 @@ def main():
         except Exception as e:
             errores.append(f"{fuente['nombre']}: {e}")
             print(f"ERROR en {fuente['nombre']}: {e}", file=sys.stderr)
+        if len(errores) == errores_antes:
+            fuentes_ok += 1
         for k, cuando in borradas.items():
             if k not in mejores or cuando >= (mejores[k].get("actualizada") or ""):
                 mejores.pop(k, None)
@@ -620,7 +624,10 @@ def main():
                         d.get("presupuesto_sin_iva"), d.get("fin_plazo"), d.get("enlace")])
 
     escribir_resumen(abiertas, menores, novedades, errores, desde)
-    estado["ultima_ejecucion"] = AHORA.isoformat()
+    if fuentes_ok or args.fichero_prueba:
+        estado["ultima_ejecucion"] = AHORA.isoformat()
+    else:
+        print("Ninguna fuente de la Plataforma se pudo leer: la próxima ejecución volverá a revisar el mismo periodo", file=sys.stderr)
     estado["errores_ultima_ejecucion"] = errores
     f_estado.write_text(json.dumps(estado, ensure_ascii=False), encoding="utf-8")
     print(f"Hecho: {len(novedades)} novedades, {len(abiertas)} abiertas, {len(errores)} errores", file=sys.stderr)
