@@ -52,5 +52,6 @@ jobs:
             echo "Sin cambios"
           else
             git commit -m "Rastreo $(date -u +%Y-%m-%d)"
+            git pull --rebase -X theirs origin main || true
             git push
           fi

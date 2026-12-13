@@ -349,7 +349,8 @@ class Filtro:
         self.municipios = [norm(m) for m in z["municipios"]]
         self.organismos = [norm(o) for o in z["organismos_que_actuan_en_zona"]]
         self.cpv = cfg["cpv_prefijos"]
-        self.kw = [norm(k) for k in cfg["palabras_clave"]]
+        # "=palabra" busca la palabra completa (p. ej. "=rov" no debe coincidir con "Rovira")
+        self.kw = [(norm(k.lstrip("=")), k.startswith("=")) for k in cfg["palabras_clave"]]
         self.excluir = [norm(k) for k in cfg["palabras_excluir"]]
 
     def sector(self, d: dict):
@@ -359,7 +360,7 @@ class Filtro:
                 if c.startswith(pref):
                     motivos.append(f"CPV {c} ({nombre})")
         txt = norm(" ".join(filter(None, [d.get("objeto"), d.get("titulo"), d.get("resumen"), " ".join(d.get("lotes") or [])])))
-        kws = sorted({k for k in self.kw if re.search(r"\b" + re.escape(k), txt)})
+        kws = sorted({k for k, entera in self.kw if re.search(r"\b" + re.escape(k) + (r"\b" if entera else ""), txt)})
         if kws:
             motivos.append("palabras: " + ", ".join(kws[:6]))
         if not motivos:

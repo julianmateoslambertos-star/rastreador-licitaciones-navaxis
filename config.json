@@ -139,7 +139,10 @@
     "38290": "Instrumentos de oceanografía e hidrografía",
     "50410": "Mantenimiento de aparatos de medida",
     "71351500": "Investigación del suelo / estudios geotécnicos marinos",
-    "76340": "Servicios de perforación (incl. marinos)"
+    "76340": "Servicios de perforación (incl. marinos)",
+    "34932": "Sistemas de radar / sonar",
+    "38292": "Instrumentos hidrográficos",
+    "71354500": "Servicios de levantamiento marino"
   },
   "palabras_clave": [
     "buceo",
@@ -225,7 +228,24 @@
     "casco de buque",
     "cascos de buques",
     "casco de embarcacion",
-    "limpieza de cascos"
+    "limpieza de cascos",
+    "=rov",
+    "=rovs",
+    "vehiculo operado remotamente",
+    "vehiculos operados remotamente",
+    "vehiculo submarino",
+    "vehiculos submarinos",
+    "dron submarino",
+    "drones submarinos",
+    "=auv",
+    "inspeccion submarina",
+    "inspecciones submarinas",
+    "filmacion submarina",
+    "grabacion submarina",
+    "video submarino",
+    "prospeccion submarina",
+    "busqueda submarina",
+    "recuperacion de objetos"
   ],
   "palabras_excluir": [
     "limpieza de edificios",
