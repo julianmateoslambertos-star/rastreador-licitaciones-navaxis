@@ -1,1 +1,3492 @@
-[]
+[
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20935244",
+  "titulo": "Consiste en el suministro con instalación de luminarias para la mejora de la iluminación urbana en el entorno de la Plaza Seneca en el termino municipal de Alicante. \nEn concreto, la intervención se proyecta sobre las siguientes zonas: \n   - Plaza Séneca. \n    - Calle Alemania. \n    - Calle Italia. \n    - Calle Pintor Lorenzo Casanova. \n    - Calle Pintor Aparicio.",
+  "resumen": "Id licitación: 98/26; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Alicante; Importe: 148733.75 EUR; Estado: PUB",
+  "actualizada": "2026-12-03T12:29:24.093+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BTR%2Bu0jLgcPzAq95uGTrDQ%3D%3D",
+  "expediente": "98/26",
+  "estado": "PUB",
+  "organo": "Junta de Gobierno Local del Ayuntamiento de Alicante",
+  "organos_jerarquia": [
+   "Junta de Gobierno Local del Ayuntamiento de Alicante",
+   "Alicante/Alacant",
+   "Ayuntamientos",
+   "Alicante",
+   "Comunidad Valenciana",
+   "ENTIDADES LOCALES",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Alicante",
+  "organo_cp": "03002",
+  "objeto": "Consiste en el suministro con instalación de luminarias para la mejora de la iluminación urbana en el entorno de la Plaza Seneca en el termino municipal de Alicante. \nEn concreto, la intervención se proyecta sobre las siguientes zonas: \n   - Plaza Séneca. \n    - Calle Alemania. \n    - Calle Italia. \n    - Calle Pintor Lorenzo Casanova. \n    - Calle Pintor Aparicio.",
+  "tipo_contrato": "1",
+  "valor_estimado": 163607.13,
+  "presupuesto_con_iva": 179967.84,
+  "presupuesto_sin_iva": 148733.75,
+  "duracion": "5 MON",
+  "cpv": [
+   "34928500"
+  ],
+  "nuts": [
+   "ES521"
+  ],
+  "lugar": [],
+  "lotes": [],
+  "procedimiento": "1",
+  "fin_plazo": "2026-12-14T10:00:00",
+  "documentos": [
+   {
+    "tipo": "PCAP",
+    "nombre": "2112201-PliegodeClusulasAdmin-001003PCA_STD_OE.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=N/ksm9%2B5g/hA6Y4pgF9yeGksDQz6UVRybLlHt36WHSm69nLzAkO1CLcw4LXFznnl1GP%2BjHf0MqkF/qf%2BYr3kejhnSXWPm3nePl5pw7ymEHht/o8fNevwsujgRzaBbugn"
+   },
+   {
+    "tipo": "PPT",
+    "nombre": "2064584-PliegodePrescripcione-001001PPT_STD_OE.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=V0D8gQv2iJ%2B6o/SH6RcbqWfNfXaDbjsv8uxCak7%2BtkJbmuKYYTD8e8JsSMmTRz5jhZMZs7fU0cgOEnEcZoUyu4XWOBetYh45%2BtaRM1xB3jP6CYyL7SIrUOBFfNf52ZqA"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-d1b2935a-655c-48c9-ac16-c7e1316c2b82"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-2d866f23-b1f8-4f43-8025-db481808aa84"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-e9f108a7-c484-4ba9-9926-9d45af7b9213"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-2e068cd6-3c6b-4d3d-894a-c3461259cce0"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-4ea2200a-f12e-4ecd-b9ba-32064f00cbe8"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-ce902e65-7069-4ec8-a8fd-036430a2aad8"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-a655f8d3-112e-49a0-824a-0eaa5bdfe9b1"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-f9fcbbd2-e2e7-4fce-96aa-d691e56dff8a"
+   }
+  ],
+  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
+  "motivo_sector": [
+   "CPV 34928500 (Mobiliario de playa / balizamiento)"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "pliegos_descargados": [
+   "pliegos\\98-26\\pcap-2112201-pliegodeclusulasadmin-001003pca_std_oe.pdf",
+   "pliegos\\98-26\\ppt-2064584-pliegodeprescripcione-001001ppt_std_oe.pdf",
+   "pliegos\\98-26\\otro-otro.pdf",
+   "pliegos\\98-26\\otro-otro.pdf",
+   "pliegos\\98-26\\otro-otro.pdf",
+   "pliegos\\98-26\\otro-otro.pdf",
+   "pliegos\\98-26\\otro-otro.pdf",
+   "pliegos\\98-26\\otro-otro.pdf",
+   "pliegos\\98-26\\otro-otro.pdf",
+   "pliegos\\98-26\\otro-otro.pdf"
+  ],
+  "dias_habiles_restantes": 1
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957576",
+  "titulo": "Suministro y colocación de material de cristalería y suministro de maderas, vallas y elementos de herrería y aluminio para instalaciones, edificios e infraestructuras del Ayuntamiento de Roquetas de Mar.",
+  "resumen": "Id licitación: 15/26.-Suministro; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Roquetas de Mar; Importe: 429752.07 EUR; Estado: PUB",
+  "actualizada": "2026-11-20T08:57:54.633+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WNhvk3kabAeHCIsjvJ3rhQ%3D%3D",
+  "expediente": "15/26.-Suministro",
+  "estado": "PUB",
+  "organo": "Junta de Gobierno del Ayuntamiento de Roquetas de Mar",
+  "organos_jerarquia": [
+   "Junta de Gobierno del Ayuntamiento de Roquetas de Mar",
+   "Roquetas de Mar",
+   "Ayuntamientos",
+   "Almería",
+   "Andalucía",
+   "ENTIDADES LOCALES",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Roquetas de Mar",
+  "organo_cp": "04740",
+  "objeto": "Suministro y colocación de material de cristalería y suministro de maderas, vallas y elementos de herrería y aluminio para instalaciones, edificios e infraestructuras del Ayuntamiento de Roquetas de Mar.",
+  "tipo_contrato": "1",
+  "valor_estimado": 1031404.96,
+  "presupuesto_con_iva": 520000.0,
+  "presupuesto_sin_iva": 429752.07,
+  "duracion": "2 ANN",
+  "cpv": [
+   "03410000",
+   "34928200",
+   "44190000",
+   "44191000",
+   "44221100",
+   "45422000",
+   "45441000"
+  ],
+  "nuts": [
+   "ES611"
+  ],
+  "lugar": [
+   "Almería"
+  ],
+  "lotes": [
+   "Lote 1: Material de carpintería, maderas",
+   "Lote 2: Cristalería colocada",
+   "Lote 3: Vallas de madera",
+   "Lote 4: Vallas y elementos de herrería y aluminio"
+  ],
+  "procedimiento": "1",
+  "fin_plazo": "2026-12-17T23:59:00",
+  "documentos": [
+   {
+    "tipo": "PCAP",
+    "nombre": "PCAP.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=NpZYHmSGcvL8oFJu10p/jgTQvNX1WBNrZ1EID9fgv0%2BCv822rPmVHHRw%2BHHu0J8JgWW%2BxXJJjlghYPjURSV8m9L2iXrNFpALH43BZahuSzZt/o8fNevwsujgRzaBbugn"
+   },
+   {
+    "tipo": "PPT",
+    "nombre": "PPT.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=y%2BIs6uoEGO872R/dFi/46FHTEktZfwC4op3b30hAPVB9YeDjccacLZ0x2eHRmOaAy6I23BrJ8eKkQdftFiem4boHevMK/FFeUj%2BDilIHEZPVTD3T98KC0nSgQFM0q%2B5s"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "Anexos al PCAP en formato editable.docx",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=rfuiogpVtGveD9UchasP8CaHREliTptX6IXABmX5isec0pEwcPmMAp8FI2Z4q6OViJNqMlS1AC/hJ4LYlcYkm7WQWKzoIe/ae5f9W4ff75QZyAJWGsSt0OzTSTyw9JAs"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "DEUC 15 26 SUM.zip",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=qjSaYjKxYNXxYhXF61BOTfAw4XDlHH9RJKp9bZFUEYkl74o4wdJP%2BbgeChqypoSQCYK/6J18IwLaSxgiIvWxhtEi7m7WmUaXx5ltFHapO0f6CYyL7SIrUOBFfNf52ZqA"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-3d19fd5c-d8fd-42c4-a99e-c2e4012402d7"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-543c03b7-d6c0-44a4-853b-4f39e7f3109b"
+   }
+  ],
+  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
+  "motivo_sector": [
+   "CPV 34928200 (Mobiliario de playa / balizamiento)"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "pliegos_descargados": [
+   "pliegos\\15-26.-suministro\\pcap-pcap.pdf",
+   "pliegos\\15-26.-suministro\\ppt-ppt.pdf",
+   "pliegos\\15-26.-suministro\\otro-anexos-al-pcap-en-formato-editable.docx",
+   "pliegos\\15-26.-suministro\\otro-deuc-15-26-sum.zip",
+   "pliegos\\15-26.-suministro\\otro-otro.pdf",
+   "pliegos\\15-26.-suministro\\otro-otro.pdf"
+  ],
+  "dias_habiles_restantes": 4
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16846855",
+  "titulo": "Creación e implantación de un sistema Dinámico de adquisición. Continuación para la presentación de solicitudes de adhesión.",
+  "resumen": "Id licitación: 4283/2023; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Huércal de Almería; Importe: 8441378.4 EUR; Estado: PUB",
+  "actualizada": "2026-11-30T07:42:45.314+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=s4G96q7bLZk2wEhQbcAqug%3D%3D",
+  "expediente": "4283/2023",
+  "estado": "PUB",
+  "organo": "Junta de Gobierno Local del Ayuntamiento de Huércal de Almería",
+  "organos_jerarquia": [
+   "Junta de Gobierno Local del Ayuntamiento de Huércal de Almería",
+   "Huércal de Almería",
+   "Ayuntamientos",
+   "Almería",
+   "Andalucía",
+   "ENTIDADES LOCALES",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Huércal de Almería",
+  "organo_cp": "04230",
+  "objeto": "Creación e implantación de un sistema Dinámico de adquisición. Continuación para la presentación de solicitudes de adhesión.",
+  "tipo_contrato": "1",
+  "valor_estimado": 8441378.4,
+  "presupuesto_con_iva": 8441378.4,
+  "presupuesto_sin_iva": 8441378.4,
+  "cpv": [
+   "03000000",
+   "09000000",
+   "09100000",
+   "14000000",
+   "15000000",
+   "16000000",
+   "18000000",
+   "19000000",
+   "19500000",
+   "22000000",
+   "22100000",
+   "22200000",
+   "22500000",
+   "24000000",
+   "24400000",
+   "30000000",
+   "30100000",
+   "30200000",
+   "31000000",
+   "32000000",
+   "32200000",
+   "33000000",
+   "34000000",
+   "34100000",
+   "34200000",
+   "34400000",
+   "34900000",
+   "35000000",
+   "35100000",
+   "35300000",
+   "37000000",
+   "37500000",
+   "38000000",
+   "38500000",
+   "38600000",
+   "39000000",
+   "39100000",
+   "42100000",
+   "42900000",
+   "43000000",
+   "44000000",
+   "48000000"
+  ],
+  "nuts": [
+   "ES611"
+  ],
+  "lugar": [
+   "Almería"
+  ],
+  "lotes": [
+   "48000000-Paquetes de software y sistemas de información.",
+   "18000000-Prendas de vestir, calzado, artículos de viaje y accesorios.",
+   "24000000-Productos químicos.",
+   "32000000-Equipos de radio, televisión, comunicaciones y telecomunicaciones y equipos conexos.",
+   "37000000-Instrumentos musicales, artículos deportivos, juegos, juguetes, artículos de artesanía, materiales artísticos y accesorios.",
+   "38000000-Equipo de laboratorio, óptico y de precisión (excepto gafas).",
+   "34900000-Medios de transporte y piezas de recambio diversos.",
+   "19000000-Piel y textiles, materiales de plástico y caucho.",
+   "33000000-Equipamiento y artículos médicos, farmacéuticos y de higiene personal.",
+   "35300000-Armas, municiones y sus partes.",
+   "34200000-Carrocerías para vehículos, remolques o semirremolques.",
+   "43000000-Maquinaria para la minería y la explotación de canteras y equipo de construcción.",
+   "22100000-Libros impresos, folletos y prospectos.",
+   "16000000-Maquinaria agrícola.",
+   "30000000-Máquinas, equipo y artículos de oficina y de informática, excepto mobiliario y paquetes de software.",
+   "34100000-Vehículos de motor.",
+   "44000000-Estructuras y materiales de construcción; productos auxiliares para la construcción (excepto aparatos eléctricos).",
+   "39100000-Mobiliario.",
+   "03000000-Productos de la agricultura, ganadería, pesca, silvicultura y productos afines.",
+   "30200000-Equipo y material informático.",
+   "37500000-Juegos y juguetes; atracciones de feria.",
+   "35100000-Equipo de emergencia y seguridad.",
+   "39000000-Mobiliario (incluido el de oficina), complementos de mobiliario, aparatos electrodomésticos (excluida la iluminación) y productos de limpieza.",
+   "42900000-Máquinas diversas para usos generales y especiales.",
+   "19500000-Caucho y plásticos.",
+   "24400000-Abonos y compuestos nitrogenados.",
+   "32200000-Aparatos transmisores de radiotelefonía, radiotelegrafía, radiodifusión y televisión.",
+   "22500000-Clisés o cilindros de imprenta u otros medios de impresión.",
+   "22000000-Impresos y productos relacionados.",
+   "14000000-Productos de la minería, de metales de base y productos afines.",
+   "34000000-Equipos de transporte y productos auxiliares.",
+   "38500000-Aparatos de control y prueba.",
+   "09000000-Derivados del petróleo, combustibles, electricidad y otras fuentes de energía.",
+   "38600000-Instrumentos ópticos.",
+   "30100000-Máquinas, equipo y artículos de oficina, excepto ordenadores, impresoras y mobiliario.",
+   "31000000-Máquinas, aparatos, equipo y productos consumibles eléctricos; iluminación.",
+   "42100000-Maquinaria para producción y uso de energía mecánica.",
+   "35000000-Equipo de seguridad, extinción de incendios, policía y defensa.",
+   "34400000-Motocicletas, bicicletas y sidecares.",
+   "22200000-Periódicos, revistas especializadas, publicaciones periódicas y revistas.",
+   "15000000-Alimentos, bebidas, tabaco y productos afines."
+  ],
+  "procedimiento": "2",
+  "fin_plazo": "2034-04-10T23:59:00",
+  "documentos": [
+   {
+    "tipo": "PCAP",
+    "nombre": "Pliegos Sistema Dinamico de Adquisicion.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=gQKm1NJWrXZfuX/QVmyivJtkOppKshyhKl1f5bWYRUEMJprwDFhmkU79OsIqekAWcLLgs5MYFYAVk4gFSqIjpjBODpI57OFLNPO4IVESsnnDdQD9RyhUmzT4jZ2In4zL&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+   },
+   {
+    "tipo": "PPT",
+    "nombre": "Memoria Justificativa SDA.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=REOu/FNrXha5B2keRrC9dypAhYJN9xh8dxyNhffna5aHmCKquPJOpfEFiMTE4Q0goyRrmL3t6YCK6nxYdoRiYOEB6mTg3AbGoh9SEOiofC4//q7NB2iMZvNyf0xrJmjt&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "Certificado de acuerdo prorroga SDA.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=EXMs4%2BvRa2/hN31du%2B6eSmiRS7hlRS%2BuTZ8zNpVFPgaLw5KGOTCw86DjU0SA9LEppMQbzOokPuUSezH9eYi%2Bcish4d9b7TSYi2INUhX6qcUZyAJWGsSt0OzTSTyw9JAs&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "Certificado de acuerdo aprobacion implementacion SDA suministros.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=D3zVfHC2bPxjJp65eqNAxS4C9jF2lYZYME139rSG2X538alyzpnZ91NjQhV8v2FSC6QZs9M2kEk3LMeJ3XRMV77%2BaYweHoIbsiZrWioc%2BCwC1/zDIE0Kw/PWNnLS0Z0z&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "Video tutorial de solicitud de adhesion al SDA.txt",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=8egDm0b0caIMFItYl%2B5Nh9U4LF3pTaU8HjaJih84OpDrirqzphbWbsVILCbkIr6msy9VRpYD72o89tbQovvY5JdHfNoyHa7WgTjKcbdUSScZyAJWGsSt0OzTSTyw9JAs&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2025-97dfd0cd-5ecd-4cfa-9832-8a8120a0649f"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2025-747d3d0f-407a-4dd8-a421-b5db00c1b6ec"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2025-f825511f-f82d-4ad8-93d7-b2dd941d2985"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2025-76a951ad-bb58-48f4-9447-1804960188fa"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2025-b38b1384-51b5-4497-9e33-c10cf480bec6"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2025-c4aaa761-ebca-430b-ad30-b89ded3270d0"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2025-ec80c7dc-a9d1-465e-96c9-ea6f13d7d46c"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2025-41105688-0149-4908-8406-d5df0aada2fd"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2025-703ac8ad-af16-4ef5-8388-bcf4df78a949"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-234ed966-b2a3-473f-937e-c85e88b322b0"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-96a438f0-5b9c-4a72-a876-18f8876319b3"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-6f3cde87-1f5e-4279-a4f8-e8189a026074"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-6af8d8f8-456f-46e1-87fd-b8997f3da49a"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-dfc1f7b0-5760-43db-a773-d5d69cd39d21"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-66932999-9b15-48c5-8908-0aad3d714b90"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-5d15c0ca-9c8c-45ee-b447-d2084380465b"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-69f236e4-d1ff-4b75-8cc0-66830a348afb"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-bf12d365-6985-4bce-a2b1-63842309a896"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-27570e6c-49b8-4b34-8513-bef011424922"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-f9330169-6a79-474f-902f-04b6301b09ed"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-4bea3b7a-43f2-4318-a6af-28de42e9fb57"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-9a9e0494-1fb1-4828-9340-f0f3ce179eeb"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-6eb4e0f8-1706-446e-bbb8-8e749c9f27cb"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-8b66a13a-55f2-4bf2-999a-ee9c6f03af2d"
+   }
+  ],
+  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
+  "motivo_sector": [
+   "palabras: remolque"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "pliegos_descargados": [
+   "pliegos\\4283-2023\\pcap-pliegos-sistema-dinamico-de-adquisicion.pdf",
+   "pliegos\\4283-2023\\ppt-memoria-justificativa-sda.pdf",
+   "pliegos\\4283-2023\\otro-certificado-de-acuerdo-prorroga-sda.pdf",
+   "pliegos\\4283-2023\\otro-certificado-de-acuerdo-aprobacion-implementacion-sda-suministros.pdf",
+   "pliegos\\4283-2023\\otro-video-tutorial-de-solicitud-de-adhesion-al-sda.txt.pdf",
+   "pliegos\\4283-2023\\otro-otro.pdf",
+   "pliegos\\4283-2023\\otro-otro.pdf",
+   "pliegos\\4283-2023\\otro-otro.pdf",
+   "pliegos\\4283-2023\\otro-otro.pdf",
+   "pliegos\\4283-2023\\otro-otro.pdf",
+   "pliegos\\4283-2023\\otro-otro.pdf",
+   "pliegos\\4283-2023\\otro-otro.pdf",
+   "pliegos\\4283-2023\\otro-otro.pdf",
+   "pliegos\\4283-2023\\otro-otro.pdf",
+   "pliegos\\4283-2023\\otro-otro.pdf",
+   "pliegos\\4283-2023\\otro-otro.pdf",
+   "pliegos\\4283-2023\\otro-otro.pdf",
+   "pliegos\\4283-2023\\otro-otro.pdf",
+   "pliegos\\4283-2023\\otro-otro.pdf",
+   "pliegos\\4283-2023\\otro-otro.pdf",
+   "pliegos\\4283-2023\\otro-otro.pdf",
+   "pliegos\\4283-2023\\otro-otro.pdf",
+   "pliegos\\4283-2023\\otro-otro.pdf",
+   "pliegos\\4283-2023\\otro-otro.pdf",
+   "pliegos\\4283-2023\\otro-otro.pdf",
+   "pliegos\\4283-2023\\otro-otro.pdf",
+   "pliegos\\4283-2023\\otro-otro.pdf",
+   "pliegos\\4283-2023\\otro-otro.pdf",
+   "pliegos\\4283-2023\\otro-otro.pdf"
+  ],
+  "dias_habiles_restantes": 1911
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009817",
+  "titulo": "Servicio de montaje, mantenimiento, desmontaje y limpieza de cinco pantalanes flotantes, en las playas del Mar Menor del término municipal de Cartagena.",
+  "resumen": "Id licitación: SE2026/55; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Cartagena; Importe: 74793.39 EUR; Estado: PUB",
+  "actualizada": "2026-11-24T10:03:46.930+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=F3OnBEfT%2BOrLIx6q1oPaMg%3D%3D",
+  "expediente": "SE2026/55",
+  "estado": "PUB",
+  "organo": "Junta de Gobierno Local del Ayuntamiento de Cartagena",
+  "organos_jerarquia": [
+   "Junta de Gobierno Local del Ayuntamiento de Cartagena",
+   "Cartagena",
+   "Ayuntamientos",
+   "Región de Murcia",
+   "ENTIDADES LOCALES",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Cartagena",
+  "organo_cp": "30201",
+  "objeto": "Servicio de montaje, mantenimiento, desmontaje y limpieza de cinco pantalanes flotantes, en las playas del Mar Menor del término municipal de Cartagena.",
+  "tipo_contrato": "2",
+  "valor_estimado": 74793.39,
+  "presupuesto_con_iva": 90500.0,
+  "presupuesto_sin_iva": 74793.39,
+  "duracion": "1 ANN",
+  "cpv": [
+   "90920000"
+  ],
+  "nuts": [
+   "ES620"
+  ],
+  "lugar": [
+   "Murcia"
+  ],
+  "lotes": [],
+  "procedimiento": "1",
+  "fin_plazo": "2026-12-24T23:59:00",
+  "documentos": [
+   {
+    "tipo": "PCAP",
+    "nombre": "PLIEGO ADMINISTRATIVO ABIERTO SARA .pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=54V/7BcbIUhnQ6DZCJtbhBO8vWedXk3VAgLoxXahkpNnAUSgcSx3VZKtav1XhaP1flYVlm2Cyyu0DFNyu0NefauVFfR5Zw4TP1dJmXrShbSCx2e6p7hqtlp2aFupgHMr"
+   },
+   {
+    "tipo": "PPT",
+    "nombre": "PPT .pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=U62S0TNuUVM9k3WfO8u37s3MDXjbGQd0BpVZS3RBtsSQKHPUzfYcoTBh9Hb46b43U1hXIjQyFDdO0egwmVHORzDBRHbCYJYaF824ydfOR7Ft/o8fNevwsujgRzaBbugn"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "DEUC SE2026 55.xml",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=RLG6obAvVIfAD91f7U0EYj1E5C5fCgt6BH7roMokXp0LTXAZ5aFPb%2BYz/6kamkGW4gBAU2hqlGFLAARzP0eTbp%2B%2BNDWXmChigUihkFY1lLvDdQD9RyhUmzT4jZ2In4zL"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "ANEXO I OFERTA.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=0Httv9Q42LtkSSPmlKMvP6hXVI73qK1CrPK27a4A5O7i5wvWuChVGKggXIWbLVaJaZx6SoqC9xr8Qb3VKW/DYO1UF2uWEjY2OPwzeEeL/AvVTD3T98KC0nSgQFM0q%2B5s"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-3485edcb-c6cd-47ac-b3b9-8ec83123fcb0"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-bd43e4c0-041f-4c8a-91ec-185051d9cc82"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-8b9bf308-3ad8-4bf9-b87f-ce6fe521c7f1"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-1e088d7e-f7a8-45a3-985c-c1990785acc7"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-607e8b4a-b2ea-4b55-bcf8-9f2afcde84f6"
+   }
+  ],
+  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
+  "motivo_sector": [
+   "palabras: flotante, mar menor, pantalan, pantalanes"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "pliegos_descargados": [
+   "pliegos\\se2026-55\\pcap-pliego-administrativo-abierto-sara-.pdf",
+   "pliegos\\se2026-55\\ppt-ppt-.pdf",
+   "pliegos\\se2026-55\\otro-deuc-se2026-55.xml.pdf",
+   "pliegos\\se2026-55\\otro-anexo-i-oferta.pdf",
+   "pliegos\\se2026-55\\otro-otro.pdf",
+   "pliegos\\se2026-55\\otro-otro.pdf",
+   "pliegos\\se2026-55\\otro-otro.pdf",
+   "pliegos\\se2026-55\\otro-otro.pdf",
+   "pliegos\\se2026-55\\otro-otro.pdf"
+  ],
+  "dias_habiles_restantes": 9
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008374",
+  "titulo": "Servicio de mantenimiento de tres boyas de monitorización con sensores sumergidos y cinco landers en el Mar Menor (Murcia), destinado al Centro Oceanográfico de Murcia (CN Instituto Español de Oceanografía) de la Agencia Estatal Consejo Superior de Investigaciones Científicas.",
+  "resumen": "Id licitación: 35731/27; Órgano de Contratación: Secretaría General de la Agencia Estatal Consejo Superior de Investigaciones Científicas; Importe: 192850 EUR; Estado: PUB",
+  "actualizada": "2026-11-26T10:46:00.650+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XTa7aFPjRNOdkQsA7ROvsg%3D%3D",
+  "expediente": "35731/27",
+  "estado": "PUB",
+  "organo": "Secretaría General de la Agencia Estatal Consejo Superior de Investigaciones Científicas",
+  "organos_jerarquia": [
+   "Secretaría General de la Agencia Estatal Consejo Superior de Investigaciones Científicas",
+   "Agencia Estatal Consejo Superior de Investigaciones Científicas",
+   "Secretaría General de Investigación",
+   "Ministerio de Ciencia, Innovación y Universidades",
+   "ADMINISTRACIÓN GENERAL DEL ESTADO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Madrid",
+  "organo_cp": "28006",
+  "objeto": "Servicio de mantenimiento de tres boyas de monitorización con sensores sumergidos y cinco landers en el Mar Menor (Murcia), destinado al Centro Oceanográfico de Murcia (CN Instituto Español de Oceanografía) de la Agencia Estatal Consejo Superior de Investigaciones Científicas.",
+  "tipo_contrato": "2",
+  "valor_estimado": 578550.0,
+  "presupuesto_con_iva": 233348.5,
+  "presupuesto_sin_iva": 192850.0,
+  "duracion": "9 MON",
+  "cpv": [
+   "50240000",
+   "50410000",
+   "50430000",
+   "50800000"
+  ],
+  "nuts": [
+   "ES620"
+  ],
+  "lugar": [
+   "Murcia"
+  ],
+  "lotes": [],
+  "procedimiento": "1",
+  "fin_plazo": "2027-01-11T14:00:00",
+  "documentos": [
+   {
+    "tipo": "PCAP",
+    "nombre": "PCAP LICITACION 35731 27.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=bYsl50f%2BavJZE35IR2f5Z8cDwRjHRWJgqd9BCatI64%2BlCuJpZpNJEF%2BFuZVxyHX3mht7RAGnVWyQegNb2cEUTaNx%2BGj8IBZu6wpGaLkGcoVt/o8fNevwsujgRzaBbugn"
+   },
+   {
+    "tipo": "PPT",
+    "nombre": "PPT.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=gxaksYVNpprTBmgNoNwagKqir8s9ipFLZ/iStmsvk0jkDsY8tFDXtD%2B7Tiws4cuHWQz2TcngdFzDc%2BubGIe93mvWMnbvNv9s/meZqOgK85SHAj0WEJrB5sP7amrh2jBD"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-88fab1d6-c867-4401-8037-17f10977d75f"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-99960a76-d300-4ebb-a7f9-0963936d48b5"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-dc703203-2c73-4330-83aa-6214300a18ca"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-4a27cce2-3145-4883-bac2-4907b2ec4cd7"
+   }
+  ],
+  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
+  "motivo_sector": [
+   "CPV 50240000 (Reparación y mantenimiento de equipos navales)",
+   "CPV 50410000 (Mantenimiento de aparatos de medida)",
+   "palabras: boya, boyas, lander, mar menor, oceanograf, sumergid"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "pliegos_descargados": [
+   "pliegos\\35731-27\\pcap-pcap-licitacion-35731-27.pdf",
+   "pliegos\\35731-27\\ppt-ppt.pdf",
+   "pliegos\\35731-27\\otro-otro.pdf",
+   "pliegos\\35731-27\\otro-otro.pdf",
+   "pliegos\\35731-27\\otro-otro.pdf",
+   "pliegos\\35731-27\\otro-otro.pdf"
+  ],
+  "dias_habiles_restantes": 21
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009187",
+  "titulo": "Contrato de obra de renovación del alumbrado público y la catenaria (tramo Avda. Filipinas - Final Avda. Madrid), Fase III",
+  "resumen": "Id licitación: 20593/2026; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Benidorm; Importe: 1965435.2 EUR; Estado: PUB",
+  "actualizada": "2026-11-25T09:36:07.786+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ta4SFgPln%2FA%2FbjW6njtWLw%3D%3D",
+  "expediente": "20593/2026",
+  "estado": "PUB",
+  "organo": "Junta de Gobierno del Ayuntamiento de Benidorm",
+  "organos_jerarquia": [
+   "Junta de Gobierno del Ayuntamiento de Benidorm",
+   "Benidorm",
+   "Ayuntamientos",
+   "Alicante",
+   "Comunidad Valenciana",
+   "ENTIDADES LOCALES",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Benidorm",
+  "organo_cp": "03501",
+  "objeto": "Contrato de obra de renovación del alumbrado público y la catenaria (tramo Avda. Filipinas - Final Avda. Madrid), Fase III",
+  "tipo_contrato": "3",
+  "valor_estimado": 1965435.2,
+  "presupuesto_con_iva": 2378176.59,
+  "presupuesto_sin_iva": 1965435.2,
+  "duracion": "5 MON",
+  "cpv": [
+   "32524000",
+   "34928500",
+   "45233140",
+   "45316100",
+   "50232110"
+  ],
+  "nuts": [
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "1",
+  "fin_plazo": "2026-12-21T23:59:00",
+  "documentos": [
+   {
+    "tipo": "PCAP",
+    "nombre": "PCAP.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=aP1qg2GCmMg/ap/3ml8xW1r2PH4i8jFrXBv6VCfUFLnjEJH8ZpFN%2BJ0O8t2rDOmVEGBSx%2BtOwACiN4POOKaYwW%2B62J4LDSo3R%2BovupOSqte1aXEvq3KHa/AEHgtDrQw0"
+   },
+   {
+    "tipo": "PPT",
+    "nombre": "Proyecto Catenaria Fase III.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Z4wxZnBiNK7Ma5GmBERF/8BsDS1YawKtUL6fBewzG0Ph7krxb3HaRlfFqIA/r2ZzoMwiEKLrUGGMZW9rwxjpcYVDvklfRm/9W/ojD4nEq%2BnfdyQgZAdTm3EfcUAC7CJ6"
+   }
+  ],
+  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
+  "motivo_sector": [
+   "CPV 34928500 (Mobiliario de playa / balizamiento)"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "pliegos_descargados": [
+   "pliegos\\20593-2026\\pcap-pcap.pdf"
+  ],
+  "dias_habiles_restantes": 6
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21017603",
+  "titulo": "Servicio destinado a la vigilancia y control de vertidos al medio marino de las conducciones de vertido de las depuradoras de Rincón de León y Monte Orgegia de Alicante, a realizar durante el periodo 2027-2028.",
+  "resumen": "Id licitación: SE029/2026; Órgano de Contratación: Comité de Contratación de Aguas Municipalizadas de Alicante, Empresa Mixta; Importe: 151052.7 EUR; Estado: PUB",
+  "actualizada": "2026-11-27T13:42:05.218+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=utJK1xEwfX6sNfRW6APEDw%3D%3D",
+  "expediente": "SE029/2026",
+  "estado": "PUB",
+  "organo": "Comité de Contratación de Aguas Municipalizadas de Alicante, Empresa Mixta",
+  "organos_jerarquia": [
+   "Comité de Contratación de Aguas Municipalizadas de Alicante, Empresa Mixta",
+   "Aguas Municipalizadas de Alicante, Empresa Mixta",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Alicante",
+  "organo_cp": "03007",
+  "objeto": "Servicio destinado a la vigilancia y control de vertidos al medio marino de las conducciones de vertido de las depuradoras de Rincón de León y Monte Orgegia de Alicante, a realizar durante el periodo 2027-2028.",
+  "tipo_contrato": "2",
+  "valor_estimado": 151052.7,
+  "presupuesto_con_iva": 182773.77,
+  "presupuesto_sin_iva": 151052.7,
+  "duracion": "2 ANN",
+  "cpv": [
+   "71700000"
+  ],
+  "nuts": [
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "1",
+  "fin_plazo": "2026-12-14T18:00:00",
+  "documentos": [
+   {
+    "tipo": "PCAP",
+    "nombre": "PCAP control vertidos SE029_2026.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ZQ/VHP7Tptmpc2My/UY41ESz/4vVDc/y2fqF1bZJmiUBDU5CQfXdgnOoK/u51KYb7kQhQ0OgTECuPcj5AcI0joE1gefHvQqMvMu/yg/i1qqCx2e6p7hqtlp2aFupgHMr"
+   },
+   {
+    "tipo": "PPT",
+    "nombre": "PPT control vertidos SE029_2026.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=wijkqwWoUD8ItVBTZqfk10Vxtw7Te4LjGox2IfH62j4sUWwjMqabFLF7lUhoVn4TXG7ywmmorqw75fLRebJUmB0XWaG0EUSJkwDgQnyB2XlJOVDbGCDM%2BMigrvuVS7Rv"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "ANEXOS  PCAP control vertidos SE029_2026.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=YAbC5AbxXxjsiC2k7HCc%2BQgD6AjgxZvvDHUb2viCKag%2BjfR6B8oBNTOmutAn9kSyZcVERW5lf9DjBejYLCgn8G8cYQWKjdjf2EaAwCKy2dNJOVDbGCDM%2BMigrvuVS7Rv"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-43780ad2-9539-4ea8-83ec-45e93306db68"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-f6bd7d08-986a-4c2f-a599-24c53915aeb0"
+   }
+  ],
+  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
+  "motivo_sector": [
+   "palabras: vertido"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "pliegos_descargados": [
+   "pliegos\\se029-2026\\pcap-pcap-control-vertidos-se029_2026.pdf",
+   "pliegos\\se029-2026\\ppt-ppt-control-vertidos-se029_2026.pdf",
+   "pliegos\\se029-2026\\otro-anexos-pcap-control-vertidos-se029_2026.pdf",
+   "pliegos\\se029-2026\\otro-otro.pdf",
+   "pliegos\\se029-2026\\otro-otro.pdf"
+  ],
+  "dias_habiles_restantes": 1
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21025404",
+  "titulo": "Servicios de varada para la Guardamar Concepción Arenal",
+  "resumen": "Id licitación: EM26-961; Órgano de Contratación: Dirección de la Sociedad de Salvamento y Seguridad Marítima; Importe: 310000 EUR; Estado: PUB",
+  "actualizada": "2026-11-30T09:00:00.000+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2B9WlB3QCQN7IGlsa0Wad%2Bw%3D%3D",
+  "expediente": "EM26-961",
+  "estado": "PUB",
+  "organo": "Dirección de la Sociedad de Salvamento y Seguridad Marítima",
+  "organos_jerarquia": [
+   "Dirección de la Sociedad de Salvamento y Seguridad Marítima",
+   "SASEMAR",
+   "Ministerio de Transportes y Movilidad Sostenible",
+   "SOCIEDADES, FUNDACIONES y CONSORCIOS ESTATALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Madrid",
+  "organo_cp": "28011",
+  "objeto": "Servicios de varada para la Guardamar Concepción Arenal",
+  "tipo_contrato": "2",
+  "valor_estimado": 341000.0,
+  "presupuesto_con_iva": 310000.0,
+  "presupuesto_sin_iva": 310000.0,
+  "duracion": "1 MON",
+  "cpv": [
+   "50241000"
+  ],
+  "nuts": [
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "1",
+  "fin_plazo": "2027-01-11T14:00:00",
+  "documentos": [
+   {
+    "tipo": "PCAP",
+    "nombre": "01 PCA varada_c_ARENAL.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=M3BqvJr6OO4MbfxbVReNEAG4yAYRU8TUlv55vPUJHNGH1bg4KEYKG4yLX/n3wsdjmHYyHhJt1ICwgDCXihxW6jsFhdSsohrakpIiVXKHmarfdyQgZAdTm3EfcUAC7CJ6"
+   },
+   {
+    "tipo": "PPT",
+    "nombre": "01 PPT Varada Guardamar CArenal.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=OJZHONVgqrTtj5klpUsTMIXmclTCqEIw6n8F493xTDI3oiK4EyOOuzqnkmpLPLP2aUduWThe5AtIsmpK3RKS2oSk/MlZU1Gth4R1Hh3gb721aXEvq3KHa/AEHgtDrQw0"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "01 ANEXOS.xlsx",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=MnrVD%2Bxoj5PLe9wifGmmi8E4/cN9bmuAQFKgv39dTGiBqGsD2Mb4M0jyIXHrlz51vRNcOcRjOTokv10zniXWjciRbdNyUhYtTi%2BJ2KrW9XT3GVhXrFFqN7yFncy7YfRK"
+   }
+  ],
+  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
+  "motivo_sector": [
+   "CPV 50241000 (Reparación y mantenimiento de buques)",
+   "palabras: salvamento, varada"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "pliegos_descargados": [
+   "pliegos\\em26-961\\pcap-01-pca-varada_c_arenal.pdf",
+   "pliegos\\em26-961\\ppt-01-ppt-varada-guardamar-carenal.pdf",
+   "pliegos\\em26-961\\otro-01-anexos.xlsx"
+  ],
+  "dias_habiles_restantes": 21
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062339",
+  "titulo": "Concesiones demaniales para la explotación, a través de terceros, de los servicios de alquiler turístico en la playa de San Juan  de Alicante, referidos a quioscos, sombrillas-tumbonas, escuela náutica, y alquiler náutico, durante las temporadas 2027 a 2030",
+  "resumen": "Id licitación: 4-TUR-26; Órgano de Contratación: Presidencia del Patronato Municipal de Turismo y Playas de Alicante; Importe: 1490278.5 EUR; Estado: PUB",
+  "actualizada": "2026-12-07T12:28:51.170+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9jC8HNzksiYl5NjlNci%2BtA%3D%3D",
+  "expediente": "4-TUR-26",
+  "estado": "PUB",
+  "organo": "Presidencia del Patronato Municipal de Turismo y Playas de Alicante",
+  "organos_jerarquia": [
+   "Presidencia del Patronato Municipal de Turismo y Playas de Alicante",
+   "Alicante/Alacant",
+   "Ayuntamientos",
+   "Alicante",
+   "Comunidad Valenciana",
+   "ENTIDADES LOCALES",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Alicante",
+  "organo_cp": "03002",
+  "objeto": "Concesiones demaniales para la explotación, a través de terceros, de los servicios de alquiler turístico en la playa de San Juan  de Alicante, referidos a quioscos, sombrillas-tumbonas, escuela náutica, y alquiler náutico, durante las temporadas 2027 a 2030",
+  "tipo_contrato": "22",
+  "valor_estimado": 1866830.25,
+  "presupuesto_con_iva": 1490278.5,
+  "presupuesto_sin_iva": 1490278.5,
+  "duracion": "5 ANN",
+  "cpv": [
+   "92332000"
+  ],
+  "nuts": [
+   "ES521"
+  ],
+  "lugar": [],
+  "lotes": [
+   "Escuela náutica",
+   "Quiosco 1",
+   "Quiosco 2",
+   "Quiosco 3",
+   "Quiosco 4",
+   "Sombrillas, tumbonas y alquiler náutico"
+  ],
+  "procedimiento": "1",
+  "fin_plazo": "2026-12-25T00:01:00",
+  "documentos": [
+   {
+    "tipo": "PPT",
+    "nombre": "2116495-PliegodePrescripcione-001001PPT_STD_OE.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=bUvbzQjaUbnxn2niKxKoW2SnzhhQfSae8TdF51g1tYP31vONeyXPhfQylbqKqcqqLzBfQG7Bhj7HoOacugZT8aXZADMQvrDb/gKh3djrQL7VTD3T98KC0nSgQFM0q%2B5s"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-3a6a4d92-6926-4932-a8c5-55fdd1ead215"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-8d5d5bb1-e6c0-40f4-82db-cb07008c32f4"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-0397efe3-c28e-4c61-8a49-e6701fa43fb0"
+   }
+  ],
+  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
+  "motivo_sector": [
+   "palabras: nautico"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "pliegos_descargados": [
+   "pliegos\\4-tur-26\\otro-otro.pdf",
+   "pliegos\\4-tur-26\\otro-otro.pdf",
+   "pliegos\\4-tur-26\\otro-otro.pdf"
+  ],
+  "dias_habiles_restantes": 10
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062272",
+  "titulo": "Servicios de «Limpieza viaria urbana, limpieza de playas y conservación de parques y jardines en el término municipal de Mojácar (Almería)»",
+  "resumen": "Id licitación: 4726/2026; Órgano de Contratación: Pleno del Ayuntamiento de Mojácar; Importe: 13499022.24 EUR; Estado: PUB",
+  "actualizada": "2026-12-11T11:47:35.091+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3qTOa32eIHHmnwcj%2BxbdTg%3D%3D",
+  "expediente": "4726/2026",
+  "estado": "PUB",
+  "organo": "Pleno del Ayuntamiento de Mojácar",
+  "organos_jerarquia": [
+   "Pleno del Ayuntamiento de Mojácar",
+   "Mojácar",
+   "Ayuntamientos",
+   "Almería",
+   "Andalucía",
+   "ENTIDADES LOCALES",
+   "Sector Público"
+  ],
+  "organo_ciudad": "MOJÁCAR (Almería)",
+  "organo_cp": "04638",
+  "objeto": "Servicios de «Limpieza viaria urbana, limpieza de playas y conservación de parques y jardines en el término municipal de Mojácar (Almería)»",
+  "tipo_contrato": "2",
+  "valor_estimado": 16318625.75,
+  "presupuesto_con_iva": 15056283.23,
+  "presupuesto_sin_iva": 13499022.24,
+  "duracion": "6 ANN",
+  "cpv": [
+   "77311000",
+   "90522400",
+   "90600000",
+   "90610000",
+   "90611000",
+   "90680000",
+   "90690000",
+   "90700000"
+  ],
+  "nuts": [
+   "ES61"
+  ],
+  "lugar": [
+   "Andalucía"
+  ],
+  "lotes": [],
+  "procedimiento": "1",
+  "fin_plazo": "2027-01-04T18:59:00",
+  "documentos": [
+   {
+    "tipo": "PCAP",
+    "nombre": "PCAP.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=3y3LA6sCaW8pU%2BukJNq47vD8YKMFBSrqzkyEERlaUiJNewcTTA8yHy/t1IZYSzrd0t1X9wKXvlUU3EaOOvI420wVXWcR/tdMW8Obt1O/vgffdyQgZAdTm3EfcUAC7CJ6"
+   },
+   {
+    "tipo": "PPT",
+    "nombre": "PPT PERSONAL CASCO URBANO Y PERSONAL PLAYA.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=fiw2FvXDQpZPDUTXLlUOptCayVtBMXGkhR/JoEMMVpqIxpyZB9SGlRVSeaT9%2BeWfZrS%2B0rFyayBL8ytgg7HztynIP7OR5vH3Wht0lqci4JJ7QB3HKyQaFUExmUVQCerk"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "ANTEPROYECTO MOJACAR.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=I%2BkPgzY3S3XN3tupbKhIlNqz%2B3EQ/WHBg3%2BAvocd1yYzvIxyY0ebU6BkyorJ8Yp9J13zkRA32VI%2BHfX%2BxEhEXlfMqkPmK4Ebt5hRDFsM%2BjVt/o8fNevwsujgRzaBbugn"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "INSUFICIENCIA DE MEDIOS.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=D5WETUyJnoQxMFKKTYMVtGYneJlvNVMxQKTru2XPb7jRMzN1EV8BuMSBLQptqvEsjCV%2Bch3Cy89zOJJsaQCZYa/%2By3%2Bi5DuKGwdTi/Z/ON76CYyL7SIrUOBFfNf52ZqA"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "Informe Periodo de Recuperacion.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=IQzH7FMTjpCxZSykz2G6zYsV5mW7gnI%2ByvhQIprNAr5bGboXyNlmA9l7o3PpPkrjeOpila2eTsRMqrdf9DBGKhAp48e57PLgB18GjBAs7T1t/o8fNevwsujgRzaBbugn"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "MEMORIA.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=k/IliMmw4uD7AgnnNe9ZdqffPIxsdnRtx6TA46mLIdLa/rjuUL8tAWpDX0fdd8cNCuIvx0g9VXOryBAIuXncqncMmYOFZZv887hnDcKLg24//q7NB2iMZvNyf0xrJmjt"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "PLANOS JUNTOS.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=qSzraTZE/vQ1v8oi/pXeuMXWQAOBDqZ6ip0oRrm5JNjyrwe9KZv%2B%2BsyoRo3dxa7lBsToLYr2jnz2WTdR48RLCnKRPocHyVkna36/s6oudS5JOVDbGCDM%2BMigrvuVS7Rv"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "TABLA SALARIAL PERSONAL ADSCRITO CASCO URBANO.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=nUbD8gX2mKNx2H64/3Pqbm31z5hsnx6uYS6H79CKCjIZGFdGflXgJAKztgZygFUdfLEh8pzbQNVET0amyHS3IutwrX8bmI06RKrRhH%2BrM%2BdJOVDbGCDM%2BMigrvuVS7Rv"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "Convenio Colectivo Mojacar  2025 - 2029.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=AWPETSsEiGBzLg5dG8sYutzFWhn7xl3t8IkQnJ35gfDdb3eMYqjsW4GTOG62C9PqeJz1wcmtRwMDpVU2LUaLDn9epc3MCABYY24lNr8RiKUC1/zDIE0Kw/PWNnLS0Z0z"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "TABLA PERSONAL ADSCRITO MOJACAR PLAYA.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=7SfJagxWYIuQ%2BPatvkup9zZO5AHGEGVQPDO9Gu0NX0r7JHAnAtFbKSFB8CcAxh%2B/8%2BT6KoK1uR/INUIhhG0boeF5X1LsG8at5QF3A28Q8bX6CYyL7SIrUOBFfNf52ZqA"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "Tabla salarial_Mojacar_2025-2026.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=jDWvoVd0vynoGbeb34%2BZvoNmkzDOWU75LnjIgNFnJILGEOj63aiQDaS1VyWPj0bW7ZnL7KqWYeAyOeL7dLeCmPLQpK/q2xlyfFskayM%2BnlyB0nvVKRzfe4rpHcnlPhSZ"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-edb800be-125d-439f-ae21-cf2cdb09e203"
+   }
+  ],
+  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
+  "motivo_sector": [
+   "CPV 90680000 (Limpieza de playas)"
+  ],
+  "motivo_zona": "sede del órgano",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "pliegos_descargados": [
+   "pliegos\\4726-2026\\pcap-pcap.pdf",
+   "pliegos\\4726-2026\\ppt-ppt-personal-casco-urbano-y-personal-playa.pdf",
+   "pliegos\\4726-2026\\otro-anteproyecto-mojacar.pdf",
+   "pliegos\\4726-2026\\otro-insuficiencia-de-medios.pdf",
+   "pliegos\\4726-2026\\otro-informe-periodo-de-recuperacion.pdf",
+   "pliegos\\4726-2026\\otro-memoria.pdf",
+   "pliegos\\4726-2026\\otro-tabla-salarial-personal-adscrito-casco-urbano.pdf",
+   "pliegos\\4726-2026\\otro-convenio-colectivo-mojacar-2025---2029.pdf",
+   "pliegos\\4726-2026\\otro-tabla-personal-adscrito-mojacar-playa.pdf",
+   "pliegos\\4726-2026\\otro-tabla-salarial_mojacar_2025-2026.pdf",
+   "pliegos\\4726-2026\\otro-otro.pdf"
+  ],
+  "dias_habiles_restantes": 16
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21045056",
+  "titulo": "Servicio de asistencia técnica para el cuidado y mantenimiento biológico de los organismos marinos en las plantas de cultivo de las sedes de Santander, Vigo, Canarias y Murcia del Centro Nacional Instituto Español de Oceanografía de la Agencia Estatal Consejo Superior de Investigaciones Científicas.",
+  "resumen": "Id licitación: LOT19/27; Órgano de Contratación: Secretaría General de la Agencia Estatal Consejo Superior de Investigaciones Científicas; Importe: 1329404 EUR; Estado: PUB",
+  "actualizada": "2026-12-02T10:30:56.198+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=v36Cij2FabMeIBJRHQiPkQ%3D%3D",
+  "expediente": "LOT19/27",
+  "estado": "PUB",
+  "organo": "Secretaría General de la Agencia Estatal Consejo Superior de Investigaciones Científicas",
+  "organos_jerarquia": [
+   "Secretaría General de la Agencia Estatal Consejo Superior de Investigaciones Científicas",
+   "Agencia Estatal Consejo Superior de Investigaciones Científicas",
+   "Secretaría General de Investigación",
+   "Ministerio de Ciencia, Innovación y Universidades",
+   "ADMINISTRACIÓN GENERAL DEL ESTADO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Madrid",
+  "organo_cp": "28006",
+  "objeto": "Servicio de asistencia técnica para el cuidado y mantenimiento biológico de los organismos marinos en las plantas de cultivo de las sedes de Santander, Vigo, Canarias y Murcia del Centro Nacional Instituto Español de Oceanografía de la Agencia Estatal Consejo Superior de Investigaciones Científicas.",
+  "tipo_contrato": "2",
+  "valor_estimado": 3190569.6,
+  "presupuesto_con_iva": 1558257.8,
+  "presupuesto_sin_iva": 1329404.0,
+  "duracion": "18 MON",
+  "cpv": [
+   "50413200",
+   "77800000"
+  ],
+  "nuts": [
+   "ES",
+   "ES114",
+   "ES130",
+   "ES62",
+   "ES709"
+  ],
+  "lugar": [
+   "Cantabria",
+   "España",
+   "Pontevedra",
+   "Región de Murcia",
+   "Tenerife"
+  ],
+  "lotes": [
+   "Centro Oceanográfico de Santander.",
+   "Centro Oceanográfico de Vigo.",
+   "Centro Oceanográfico de Canarias.",
+   "Centro Oceanográfico de Murcia."
+  ],
+  "procedimiento": "1",
+  "fin_plazo": "2027-01-18T14:00:00",
+  "documentos": [
+   {
+    "tipo": "PCAP",
+    "nombre": "PCAP LICITACION LOT19 27.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=sRUbl1JppwZL9IgXNWT/dj/fauB8AyKuDBbSVwsYhTShp2iWrrGLqDuNh1YxspUe8jaqOMSj3LPvD3nPSHQp75PciNETuPTnuZW2DT97f1p7QB3HKyQaFUExmUVQCerk"
+   },
+   {
+    "tipo": "PPT",
+    "nombre": "PPT.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=yT2Li%2BbtQAQUDtn2EtmcZIYlwaXnoWIA1YfM8iFQShIXRSvW9kkhN30khWD%2BfG043rnMQ7SDSnH30CzhAe0xLReFt7ZaJysxWOwUh6v%2BspeCx2e6p7hqtlp2aFupgHMr"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-d7325a7e-f2e5-4750-9c81-85610f5b9d4a"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-bba1f5f1-c583-4a6c-a526-ec83253b8818"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-729a1f65-f4cb-4f29-9f84-43fa3793aa37"
+   }
+  ],
+  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
+  "motivo_sector": [
+   "palabras: oceanograf"
+  ],
+  "motivo_zona": "municipio citado (murcia)",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "pliegos_descargados": [
+   "pliegos\\lot19-27\\pcap-pcap-licitacion-lot19-27.pdf",
+   "pliegos\\lot19-27\\ppt-ppt.pdf",
+   "pliegos\\lot19-27\\otro-otro.pdf",
+   "pliegos\\lot19-27\\otro-otro.pdf",
+   "pliegos\\lot19-27\\otro-otro.pdf"
+  ],
+  "dias_habiles_restantes": 26
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21035293",
+  "titulo": "Servicio para la redacción del Proyecto de adecuación de las cubiertas de las naves de proceso de la Desaladora de San Pedro del Pinatar (MU/San Pedro del Pinatar)",
+  "resumen": "Id licitación: V-11/26-04; Órgano de Contratación: Comité Ejecutivo de la Mancomunidad de los Canales del Taibilla; Importe: 110952.38 EUR; Estado: PRE",
+  "actualizada": "2026-12-02T09:00:00.000+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=NZcu%2BUNP3ub5Rey58Yagpg%3D%3D",
+  "expediente": "V-11/26-04",
+  "estado": "PRE",
+  "organo": "Comité Ejecutivo de la Mancomunidad de los Canales del Taibilla",
+  "organos_jerarquia": [
+   "Comité Ejecutivo de la Mancomunidad de los Canales del Taibilla",
+   "Mancomunidad de los Canales del Taibilla",
+   "Dirección General del Agua",
+   "Secretaría de Estado de Medio Ambiente",
+   "Ministerio para la Transición Ecológica y el Reto Demográfico",
+   "ADMINISTRACIÓN GENERAL DEL ESTADO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Cartagena",
+  "organo_cp": "30201",
+  "objeto": "Servicio para la redacción del Proyecto de adecuación de las cubiertas de las naves de proceso de la Desaladora de San Pedro del Pinatar (MU/San Pedro del Pinatar)",
+  "tipo_contrato": "2",
+  "valor_estimado": 110952.38,
+  "presupuesto_con_iva": 134252.38,
+  "presupuesto_sin_iva": 110952.38,
+  "cpv": [
+   "71300000"
+  ],
+  "nuts": [
+   "ES620"
+  ],
+  "lugar": [
+   "Murcia"
+  ],
+  "lotes": [],
+  "procedimiento": "1",
+  "documentos": [
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-1b8d6dda-dedd-45bb-95de-4a5216760f48"
+   }
+  ],
+  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
+  "motivo_sector": [
+   "palabras: desaladora"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "pliegos_descargados": [
+   "pliegos\\v-11-26-04\\otro-otro.pdf"
+  ],
+  "dias_habiles_restantes": null
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20777847",
+  "titulo": "Servicio de mantenimiento integral con sustitución de equipos de electromedicina del Area VIII Mar Menor",
+  "resumen": "Id licitación: CSE/9999/1101219896/26/PA; Órgano de Contratación: Servicio Murciano de Salud - Gerencia; Importe: 14409076.2 EUR; Estado: PUB",
+  "actualizada": "2026-12-09T13:04:17.693+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=F9updPVqYTiFQ%2FlhRK79lA%3D%3D",
+  "expediente": "CSE/9999/1101219896/26/PA",
+  "estado": "PUB",
+  "organo": "Servicio Murciano de Salud - Gerencia",
+  "organos_jerarquia": [
+   "Servicio Murciano de Salud - Gerencia",
+   "Consejería de Salud",
+   "Región de Murcia",
+   "COMUNIDADES Y CIUDADES AUTÓNOMAS",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Espinardo",
+  "organo_cp": "30100",
+  "objeto": "Servicio de mantenimiento integral con sustitución de equipos de electromedicina del Area VIII Mar Menor",
+  "tipo_contrato": "2",
+  "valor_estimado": 17290891.44,
+  "presupuesto_con_iva": 17434982.2,
+  "presupuesto_sin_iva": 14409076.2,
+  "duracion": "5 ANN",
+  "cpv": [
+   "50400000"
+  ],
+  "nuts": [
+   "ES620"
+  ],
+  "lugar": [
+   "Murcia"
+  ],
+  "lotes": [],
+  "procedimiento": "1",
+  "fin_plazo": "2026-12-18T14:00:00",
+  "documentos": [
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-578c6fc4-82c9-4067-8652-b33da6dd0ffc"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-b8704180-cad9-4327-9050-99298a302259"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-f9af170e-bf0e-4be9-b882-fea500407d01"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-23d7c186-4389-47f8-bdca-7b918fa77276"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-38b0c825-bafc-4818-872e-4c91c40e2b3b"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-0e644981-3f4f-4c79-85ef-75f0752ea2f9"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-42783879-4326-40a1-9428-641f59c31526"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-aaecaa01-3dd0-4204-b6fe-38791209684c"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-f999c45f-218d-45f4-9f03-109318bd0203"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-0a2dc479-8c75-4175-bb01-39c5c1de2567"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-550a641a-d8b0-4f75-b6e6-77d1dc433b63"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-a755e223-9364-467e-b7aa-1daa3a8b0b99"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-7a7e5c64-8847-4223-83a8-70558cb3edbd"
+   }
+  ],
+  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
+  "motivo_sector": [
+   "palabras: mar menor"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "pliegos_descargados": [
+   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf",
+   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf",
+   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf",
+   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf",
+   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf",
+   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf",
+   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf",
+   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf",
+   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf",
+   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf",
+   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf",
+   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf",
+   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf"
+  ],
+  "dias_habiles_restantes": 5
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21061636",
+  "titulo": "Servicios de andamiaje para buque en astillero dársena de Cartagena.",
+  "resumen": "Id licitación: 5100079988 servicio andamiaje buque; Órgano de Contratación: Comité Central de Compras de Navantia S.A., S.M.E.; Importe: 108059.05 EUR; Estado: PUB",
+  "actualizada": "2026-12-04T14:25:10.607+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4A%2FVAHQBECpWhbmkna2nXQ%3D%3D",
+  "expediente": "5100079988 servicio andamiaje buque",
+  "estado": "PUB",
+  "organo": "Comité Central de Compras de Navantia S.A., S.M.E.",
+  "organos_jerarquia": [
+   "Comité Central de Compras de Navantia S.A., S.M.E.",
+   "NAVANTIA",
+   "SEPI",
+   "Ministerio de Hacienda",
+   "SOCIEDADES, FUNDACIONES y CONSORCIOS ESTATALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Madrid",
+  "organo_cp": "28006",
+  "objeto": "Servicios de andamiaje para buque en astillero dársena de Cartagena.",
+  "tipo_contrato": "2",
+  "valor_estimado": 108059.05,
+  "presupuesto_con_iva": 130751.45,
+  "presupuesto_sin_iva": 108059.05,
+  "duracion": "2 MON",
+  "cpv": [
+   "50241000"
+  ],
+  "nuts": [
+   "ES62"
+  ],
+  "lugar": [
+   "Región de Murcia"
+  ],
+  "lotes": [],
+  "procedimiento": "100",
+  "fin_plazo": "2026-12-23T12:00:00",
+  "documentos": [
+   {
+    "tipo": "PCAP",
+    "nombre": "PliegoPrescripcionesParticulares.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=EQct/bXqT/lj8dRyXUOvm59LWX6P%2B9lKwQ5LZg5NmaL5Ik1mShR9yF%2BSDBXB77Dt5HEOKan/mBmaa9HXgMg%2BvugoGKrQ4SJlnQIYcC7l3TjVTD3T98KC0nSgQFM0q%2B5s"
+   },
+   {
+    "tipo": "PPT",
+    "nombre": "EspecificacionTecnicaSubcontratacion.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=lVhcJ4VU83z3yyxhGxkUAtTAQbxMdba05WVMh9%2B4HaEQXijA7AxeUheEkv45a2tKtcU/g18ie27VMJ%2BOUvzQzYNjD3qdeh%2B9eK0MO3sMZjD3GVhXrFFqN7yFncy7YfRK"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "Anexos.zip",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=OPNhGKTnOoXAnhXx0IbH912JblZifyWLD143KqEsu2Y0HjhPTWWGwlVvOfz2oGnQj5aGg4yYhSJetyvZx0htnDF8wnfCnWtCXNuQ6DLPqLH6CYyL7SIrUOBFfNf52ZqA"
+   }
+  ],
+  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
+  "motivo_sector": [
+   "CPV 50241000 (Reparación y mantenimiento de buques)"
+  ],
+  "motivo_zona": "municipio citado (cartagena)",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "pliegos_descargados": [
+   "pliegos\\5100079988-servicio-andamiaje-buque\\pcap-pliegoprescripcionesparticulares.pdf",
+   "pliegos\\5100079988-servicio-andamiaje-buque\\ppt-especificaciontecnicasubcontratacion.pdf",
+   "pliegos\\5100079988-servicio-andamiaje-buque\\otro-anexos.zip"
+  ],
+  "dias_habiles_restantes": 8
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21061770",
+  "titulo": "Servicio de organización de actividades de divulgación, educación ambiental y sensibilización sobre la Posidonia oceánica y de rutas guiadas en bicicleta en el término municipal de Roquetas de Mar.",
+  "resumen": "Id licitación: 38/26.-Servicio; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Roquetas de Mar; Importe: 53570 EUR; Estado: PUB",
+  "actualizada": "2026-12-04T13:31:21.728+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=IHCxsGnvj8ES7pcxhTeWOg%3D%3D",
+  "expediente": "38/26.-Servicio",
+  "estado": "PUB",
+  "organo": "Junta de Gobierno del Ayuntamiento de Roquetas de Mar",
+  "organos_jerarquia": [
+   "Junta de Gobierno del Ayuntamiento de Roquetas de Mar",
+   "Roquetas de Mar",
+   "Ayuntamientos",
+   "Almería",
+   "Andalucía",
+   "ENTIDADES LOCALES",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Roquetas de Mar",
+  "organo_cp": "04740",
+  "objeto": "Servicio de organización de actividades de divulgación, educación ambiental y sensibilización sobre la Posidonia oceánica y de rutas guiadas en bicicleta en el término municipal de Roquetas de Mar.",
+  "tipo_contrato": "2",
+  "valor_estimado": 235708.0,
+  "presupuesto_con_iva": 64819.7,
+  "presupuesto_sin_iva": 53570.0,
+  "duracion": "1 ANN",
+  "cpv": [
+   "63514000",
+   "80540000"
+  ],
+  "nuts": [
+   "ES611"
+  ],
+  "lugar": [
+   "Almería"
+  ],
+  "lotes": [
+   "Lote 1: Semana de la Posidonia",
+   "Lote 2: Calidad del agua de baño",
+   "Lote 3: Programa educativo en centros",
+   "Lote 4: Rutas guiadas en bicicleta"
+  ],
+  "procedimiento": "1",
+  "fin_plazo": "2026-12-21T23:59:00",
+  "documentos": [
+   {
+    "tipo": "PCAP",
+    "nombre": "PCAP actividades Posidonia.PDF",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=bQaL%2BtLKsDaX9Vde4TzG2LgOAWVTp3Ys9OL6ygUkXydO2e2mG4SSqVht17InMq5h/eOB1SIffgYk1jfSdOj7RDgj7u8nf%2BaUUzRQ7jEirTyHAj0WEJrB5sP7amrh2jBD"
+   },
+   {
+    "tipo": "PPT",
+    "nombre": "PPTP actividades Posidonia.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=6zjIcdQy3GKSvq3poJfnE9NSZ832KwM/bto2IAz9c2R696o6XOEtmemYvd8Ze5CvdxMw270YXkhbPWcwbThmAdTYqo7hE97rFAha%2BISU67DVTD3T98KC0nSgQFM0q%2B5s"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "DEUC 38 26 SER.zip",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=WYM6TCriA2RT3waLWA19iv8K7sirrYw/cvO7tc3OKSk0yl%2BxOahdjUH7WGT7A3qabslLT8q5Y29Dgksub2fn2hA5PJ8X%2BKOACiRe%2BMkT7F61aXEvq3KHa/AEHgtDrQw0"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "Anexos al PCAP en formato editable.docx",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=9I%2BHztd0N1JP4sfDQB//Gu16eiTUOsTYqGKu9QtMjsK1RxtrdsWusIHyfmNhtymXuLGFDMS2FrUqc7GyALRDLeUlzMbEtOlb0czKC/NQ8z1JOVDbGCDM%2BMigrvuVS7Rv"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-8dbba4d4-a747-46c9-9f58-76884bd7223e"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-10334363-d8e7-49da-93f9-efced7e02ddf"
+   }
+  ],
+  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
+  "motivo_sector": [
+   "palabras: posidonia"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "pliegos_descargados": [
+   "pliegos\\38-26.-servicio\\pcap-pcap-actividades-posidonia.pdf",
+   "pliegos\\38-26.-servicio\\ppt-pptp-actividades-posidonia.pdf",
+   "pliegos\\38-26.-servicio\\otro-deuc-38-26-ser.zip",
+   "pliegos\\38-26.-servicio\\otro-anexos-al-pcap-en-formato-editable.docx",
+   "pliegos\\38-26.-servicio\\otro-otro.pdf",
+   "pliegos\\38-26.-servicio\\otro-otro.pdf"
+  ],
+  "dias_habiles_restantes": 6
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21061888",
+  "titulo": "Suministro de repuestos originales IVECO para los vehículos de Consorcio",
+  "resumen": "Id licitación: PA S 18-2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 58000 EUR; Estado: PUB",
+  "actualizada": "2026-12-04T12:30:23.349+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=rSrDwT5dueSS81gZFETWmA%3D%3D",
+  "expediente": "PA S 18-2026",
+  "estado": "PUB",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Suministro de repuestos originales IVECO para los vehículos de Consorcio",
+  "tipo_contrato": "1",
+  "valor_estimado": 127600.0,
+  "presupuesto_con_iva": 70180.0,
+  "presupuesto_sin_iva": 58000.0,
+  "duracion": "2 ANN",
+  "cpv": [
+   "34330000"
+  ],
+  "nuts": [
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "1",
+  "fin_plazo": "2026-12-21T14:00:00",
+  "documentos": [
+   {
+    "tipo": "PCAP",
+    "nombre": "Pliego administrativo.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=t58IGXl1DioAbi78WHuKzjnfiGM0JgvkkR7eXYMYOI5VCjUvyY6s4GSsFjBaoVV4hbuTv3ygDpzOfKYv/GEtikYo9dkVzNeNU/9Vr6tBYWKHAj0WEJrB5sP7amrh2jBD"
+   },
+   {
+    "tipo": "PPT",
+    "nombre": "Pliego Prescrp Tecnicas.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=f4OkZgAvgnCoSaoKSMViARALr%2BZ63rL6g4azqV52k0%2BjF31lK%2B/s13CdpQRtiijrrmti0Q4q7ZHkghC1RqTZXs44eIHVW5e/hvyfhsmdYqGHAj0WEJrB5sP7amrh2jBD"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-fbcede7f-173c-44f7-8dea-7a91c04cc39f"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-b167bee0-a743-4cb9-b32c-c6b2261aea0c"
+   }
+  ],
+  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "pliegos_descargados": [
+   "pliegos\\pa-s-18-2026\\pcap-pliego-administrativo.pdf",
+   "pliegos\\pa-s-18-2026\\ppt-pliego-prescrp-tecnicas.pdf",
+   "pliegos\\pa-s-18-2026\\otro-otro.pdf",
+   "pliegos\\pa-s-18-2026\\otro-otro.pdf"
+  ],
+  "dias_habiles_restantes": 6
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21061974",
+  "titulo": "Servicio de agencia de viajes para la gestión integral de los viajes de SAES.",
+  "resumen": "Id licitación: 68-014708-A0; Órgano de Contratación: Dirección General de la Sociedad Anónima de Electrónica Submarina (SAES); Importe: 1100000 EUR; Estado: PUB",
+  "actualizada": "2026-12-04T11:45:50.510+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=NfnaGOaX9ZJVq4S9zvaQpQ%3D%3D",
+  "expediente": "68-014708-A0",
+  "estado": "PUB",
+  "organo": "Dirección General de la Sociedad Anónima de Electrónica Submarina (SAES)",
+  "organos_jerarquia": [
+   "Dirección General de la Sociedad Anónima de Electrónica Submarina (SAES)",
+   "Sociedad Anónima de Electrónica Submarina (SAES)",
+   "Ministerio de Defensa",
+   "SOCIEDADES, FUNDACIONES y CONSORCIOS ESTATALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Cartagena",
+  "organo_cp": "30205",
+  "objeto": "Servicio de agencia de viajes para la gestión integral de los viajes de SAES.",
+  "tipo_contrato": "2",
+  "valor_estimado": 2200000.0,
+  "presupuesto_con_iva": 1331000.0,
+  "presupuesto_sin_iva": 1100000.0,
+  "duracion": "2 ANN",
+  "cpv": [
+   "63000000",
+   "63510000",
+   "79997000"
+  ],
+  "nuts": [
+   "ES620"
+  ],
+  "lugar": [
+   "Murcia"
+  ],
+  "lotes": [],
+  "procedimiento": "1",
+  "fin_plazo": "2026-12-16T15:00:00",
+  "documentos": [
+   {
+    "tipo": "PCAP",
+    "nombre": "PCAP contratacion de servicios de la agencia de viajes.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=O66RqIo88chlFnbxMHN0Uaaw9RuZJre0oknjulBNCFTlYN2bDVuKH4T9%2BGuXgLdemckSJS%2B2E3NeREGLc%2Bl42xtp%2B3IZ%2B1NKpfk7KKh7cI9t/o8fNevwsujgRzaBbugn"
+   },
+   {
+    "tipo": "PPT",
+    "nombre": "61 018253 A0 PPT licitacion agencia de viajes.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=MvGrmzEsVwUL%2BGTmk2HpqMrnVURAm75VYrZlnKiwlSLCEwFyDTzoYMUG4azzHU%2BpBnXvdtp/F0TGwBKsApVocRDupS6dTMzr8BSINf8zKqA//q7NB2iMZvNyf0xrJmjt"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "ANEXO II.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=XUCVDy185RNy3XJg6bsxRYGHhojVS1qMywx8zl7KK7nYEfuay3CLJxCFkfK6CgTp0HZXAifrrTQZyoFYm5T/GqGAATiRC1jCVl9H/ERGhZxt/o8fNevwsujgRzaBbugn"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "ANEXO I.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ybUMI0Iw3apKLK7bAAN0%2BV%2BES01hTIolUXBVjMltPaiuimDHoOwz4Alv7yDWT/3WakMSlcW26aVq08KNFlG2i8KL6YLmOYOtoXUwMoUQMUHfdyQgZAdTm3EfcUAC7CJ6"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "ANEXO III.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=3RvTg%2BqJGplpqK%2BNayOJdpEZ8xLy6ab/2aymfnT%2B79F9tiMVy1Z7HX3ETy7cK6D4s1go2KZYGJlJdsxxeJBIB9v6tvAP3ncSQtkD%2BtS284V45ClyWkoJ44mKM70IFcOu"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "ANEXO IV.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=9ebvb88Vs9DxvHh9Zz/N%2B9NkdxHejzUla%2BeRKDzNjiLHYYe2VBqgcIHRaWZcSw2LEhfnbf6Ne6BOvgbf9NnfsRbzWgHE6uNzKv6DPWPT4SG1aXEvq3KHa/AEHgtDrQw0"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "ANEXO V.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=SaQKHw9dh8eQrSr/CMaTucuNaCkyrBoDWGeLOgZl8JPdfKiiKrVlov57LJqH5UvJikJ9qc9N9uwPfzpqXvQZBdGtBX0EQ2WOPqCVXdGhyXHVTD3T98KC0nSgQFM0q%2B5s"
+   }
+  ],
+  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
+  "motivo_sector": [
+   "palabras: submarin"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "pliegos_descargados": [
+   "pliegos\\68-014708-a0\\pcap-pcap-contratacion-de-servicios-de-la-agencia-de-viajes.pdf",
+   "pliegos\\68-014708-a0\\ppt-61-018253-a0-ppt-licitacion-agencia-de-viajes.pdf",
+   "pliegos\\68-014708-a0\\otro-anexo-ii.pdf",
+   "pliegos\\68-014708-a0\\otro-anexo-i.pdf",
+   "pliegos\\68-014708-a0\\otro-anexo-iii.pdf",
+   "pliegos\\68-014708-a0\\otro-anexo-iv.pdf",
+   "pliegos\\68-014708-a0\\otro-anexo-v.pdf"
+  ],
+  "dias_habiles_restantes": 3
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062086",
+  "titulo": "Mantenimietno de la piscina de prácticas del servicio de extinción de incendios, salvamento y protección civil.",
+  "resumen": "Id licitación: SE2026/62; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Cartagena; Importe: 12286.52 EUR; Estado: PUB",
+  "actualizada": "2026-12-04T10:27:11.551+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0QLvIvHCVamAAM7L03kM8A%3D%3D",
+  "expediente": "SE2026/62",
+  "estado": "PUB",
+  "organo": "Junta de Gobierno Local del Ayuntamiento de Cartagena",
+  "organos_jerarquia": [
+   "Junta de Gobierno Local del Ayuntamiento de Cartagena",
+   "Cartagena",
+   "Ayuntamientos",
+   "Región de Murcia",
+   "ENTIDADES LOCALES",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Cartagena",
+  "organo_cp": "30201",
+  "objeto": "Mantenimietno de la piscina de prácticas del servicio de extinción de incendios, salvamento y protección civil.",
+  "tipo_contrato": "2",
+  "valor_estimado": 24573.04,
+  "presupuesto_con_iva": 14866.68,
+  "presupuesto_sin_iva": 12286.52,
+  "duracion": "2 ANN",
+  "cpv": [
+   "50800000"
+  ],
+  "nuts": [
+   "ES620"
+  ],
+  "lugar": [
+   "Murcia"
+  ],
+  "lotes": [],
+  "procedimiento": "9",
+  "fin_plazo": "2026-12-22T23:59:00",
+  "documentos": [
+   {
+    "tipo": "PCAP",
+    "nombre": "SE2026_62 - PLIEGO ADMINISTRATIVO.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=UOzM1/JCF/9fwq3I60NDETq5EAYphnAuFSiG5GUZAo6BOB87kPJqgwtNSH8zep5Vu/sZXTyaJwcVwDe8qt6STqet%2B2eTnSTQUfsqEFS0c8jfdyQgZAdTm3EfcUAC7CJ6"
+   },
+   {
+    "tipo": "PPT",
+    "nombre": "Pliego de prescripciones tecnicas SE2026-62.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=3W6GSIt/VFyMNxLTXRB27JJdDRecXBA23diDnw/sFW37xHatw8s26WyCQtxAHBTFA%2BzrmVGngazYbqt50/ubRq2iQ%2B6pi6JRxaT89zRO4fMC1/zDIE0Kw/PWNnLS0Z0z"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "ANEXO_II_DECLARACION_RESPONSABLE - SE2026-62.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=IgvtAwTSXKMwfaCad3V7VzLgnE4OWVc2ivkXDtROBSYrO1xU4U6VQEWdigbX8bQVJ2AtgV%2Bj3hHOayRKy7mTBqLsqmj0tsBivtIvm%2BKMZacZyAJWGsSt0OzTSTyw9JAs"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "ANEXO_I_-_OFERTA -  SE2026-62.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=y3w7oteqidLfAxDQJMWdxrMDoB/Yr6PHZrrPXBqR5f3OiC67O5CcUGxi3/Yc9pr/whlLs58sFv87enmveMLRdldtawjWImOAg4aNEqCQeaM//q7NB2iMZvNyf0xrJmjt"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-1f6b2490-2cf6-4978-886f-10348b86c701"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-5e45c9b7-b15f-46a6-8bbe-4b51ef018da8"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-ccefc234-a4f6-4f91-b2a4-5d56b8b513a3"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-5f75da06-9024-42ca-aaee-c511b51ccb3f"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-b07d8a6d-db6f-4f1b-91b4-7f58b44b3ff1"
+   }
+  ],
+  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "pliegos_descargados": [
+   "pliegos\\se2026-62\\pcap-se2026_62---pliego-administrativo.pdf",
+   "pliegos\\se2026-62\\ppt-pliego-de-prescripciones-tecnicas-se2026-62.pdf",
+   "pliegos\\se2026-62\\otro-anexo_ii_declaracion_responsable---se2026-62.pdf",
+   "pliegos\\se2026-62\\otro-anexo_i_-_oferta---se2026-62.pdf",
+   "pliegos\\se2026-62\\otro-otro.pdf",
+   "pliegos\\se2026-62\\otro-otro.pdf",
+   "pliegos\\se2026-62\\otro-otro.pdf",
+   "pliegos\\se2026-62\\otro-otro.pdf",
+   "pliegos\\se2026-62\\otro-otro.pdf"
+  ],
+  "dias_habiles_restantes": 7
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062683",
+  "titulo": "Suministro con instalación de equipamientos lúdicos en la ciudad de Alicante",
+  "resumen": "Id licitación: 116/26; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Alicante; Importe: 220186.71 EUR; Estado: PUB",
+  "actualizada": "2026-12-03T12:36:59.337+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FOMndchYLE9VYjgxA4nMUw%3D%3D",
+  "expediente": "116/26",
+  "estado": "PUB",
+  "organo": "Junta de Gobierno Local del Ayuntamiento de Alicante",
+  "organos_jerarquia": [
+   "Junta de Gobierno Local del Ayuntamiento de Alicante",
+   "Alicante/Alacant",
+   "Ayuntamientos",
+   "Alicante",
+   "Comunidad Valenciana",
+   "ENTIDADES LOCALES",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Alicante",
+  "organo_cp": "03002",
+  "objeto": "Suministro con instalación de equipamientos lúdicos en la ciudad de Alicante",
+  "tipo_contrato": "1",
+  "valor_estimado": 242205.38,
+  "presupuesto_con_iva": 266425.92,
+  "presupuesto_sin_iva": 220186.71,
+  "duracion": "2 MON",
+  "cpv": [
+   "34928400",
+   "37535210"
+  ],
+  "nuts": [
+   "ES521"
+  ],
+  "lugar": [],
+  "lotes": [
+   "Lote A Instalacion de aparatos biosaludables, equipos de calistenia y equipamiento infantil en varias zonas del distrito n 3 (presupuestos participativos)",
+   "Lote B Renovacion de las areas de juegos infantiles en la plaza de Juan Pablo II y en la plaza Enrique Lopez Vidal, instalandose juegos inclusivos"
+  ],
+  "procedimiento": "1",
+  "fin_plazo": "2027-01-11T13:00:00",
+  "documentos": [
+   {
+    "tipo": "PCAP",
+    "nombre": "2101763-PliegodeClusulasAdmin-001001PCA_STD_OE.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=NX1ap%2B442mJ7RIuyiN65Y7C9TuxUf2AXoRJNvCaSM2E2bDkOwPK7Oyy2gVk1xWZIUmkLC%2BRSGh%2Bhzm02EScIcSGlHl9nJiIPdW%2B7sdVxSi33GVhXrFFqN7yFncy7YfRK"
+   },
+   {
+    "tipo": "PPT",
+    "nombre": "2091383-PliegodePrescripcione-001001PPT_STD_OE.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=92nLEAhIpC/Mdojjk9K6DvemkA1GlJwWzhHt22H2h%2Bpjlohm2JxjWloQqDAcUK1Ezv%2By4DvkHvMhjWxRaM2QIAnBWdDlNriGEBR67ZbR8os//q7NB2iMZvNyf0xrJmjt"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-027b2033-d8d4-4b01-82b3-0d817d4fbf76"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-6c59ea7e-eed7-47b0-aad4-a0bd6b06803b"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-95ac2cb0-a52b-4949-9487-2869629dbe50"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-f1ba2779-5b39-4fa7-9b38-e88298ae4c73"
+   }
+  ],
+  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
+  "motivo_sector": [
+   "CPV 34928400 (Mobiliario de playa / balizamiento)"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "pliegos_descargados": [
+   "pliegos\\116-26\\pcap-2101763-pliegodeclusulasadmin-001001pca_std_oe.pdf",
+   "pliegos\\116-26\\ppt-2091383-pliegodeprescripcione-001001ppt_std_oe.pdf",
+   "pliegos\\116-26\\otro-otro.pdf",
+   "pliegos\\116-26\\otro-otro.pdf",
+   "pliegos\\116-26\\otro-otro.pdf",
+   "pliegos\\116-26\\otro-otro.pdf"
+  ],
+  "dias_habiles_restantes": 21
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21087794",
+  "titulo": "suministro de diverso material técnico y equipos destinados a la dotación, renovación y mejora de la capacidad de respuesta operativa del Consorcio de Extinción de Incendios y Salvamento del Levante Almeriense",
+  "resumen": "Id licitación: 2026/D22240/006-212/00005; Órgano de Contratación: Junta de Gobierno de la Diputación Provincial de Almería; Importe: 19366 EUR; Estado: PUB",
+  "actualizada": "2026-12-10T13:41:00.316+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SS8f2nK%2Bsl8wYTJJ03sHog%3D%3D",
+  "expediente": "2026/D22240/006-212/00005",
+  "estado": "PUB",
+  "organo": "Junta de Gobierno de la Diputación Provincial de Almería",
+  "organos_jerarquia": [
+   "Junta de Gobierno de la Diputación Provincial de Almería",
+   "Diputación Provincial de Almería",
+   "Almería",
+   "Andalucía",
+   "ENTIDADES LOCALES",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Almería",
+  "organo_cp": "04001",
+  "objeto": "suministro de diverso material técnico y equipos destinados a la dotación, renovación y mejora de la capacidad de respuesta operativa del Consorcio de Extinción de Incendios y Salvamento del Levante Almeriense",
+  "tipo_contrato": "1",
+  "valor_estimado": 19366.0,
+  "presupuesto_con_iva": 23432.86,
+  "presupuesto_sin_iva": 19366.0,
+  "duracion": "2 MON",
+  "cpv": [
+   "35110000"
+  ],
+  "nuts": [
+   "ES611"
+  ],
+  "lugar": [
+   "Almería"
+  ],
+  "lotes": [],
+  "procedimiento": "9",
+  "fin_plazo": "2026-12-28T23:59:00",
+  "documentos": [
+   {
+    "tipo": "PCAP",
+    "nombre": "Pliego_CAP.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=o3DIpbmjwaPFULWJsYSZMXBBFRNBHLxc/n6SrbG1fF4vN9Rym7FJ7O0GEuKzxeXWu3jQ2DoMKjHYksuSrLqVBH66nfdJ514yOCfTIqjlVhf3GVhXrFFqN7yFncy7YfRK"
+   },
+   {
+    "tipo": "PPT",
+    "nombre": "Pliego_PPT.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=OTzjd%2BPIb8bi59r34GoE7LY6DDcCHjwlZT363tSdXNTHzloDqY2He6Wsg0q5jboSR65/xrecPxoNnIHGGfyVqLzbmYz9Pst3x6R7v9WFFrwC1/zDIE0Kw/PWNnLS0Z0z"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "AcuerdoContratacion.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Fnbaq6vNgbH68EnSjqXuZEer/gNBMOjMlCASeEXAMZuA/OWaYQDKuGNHgsgWjOy4TspEBe4mjmtpnv1V61Z9bHSrbbwLz8UJN5LSYXyM1e2B0nvVKRzfe4rpHcnlPhSZ"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "ANEXO IC CRITERIOS ADJUDICACION.docx",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=cIQD%2Bthz4rX6ZECyWw/eSyussZMuAZ3VSCpR6ybzjJNMbiKvmggHNcSVcPWSeLTIejtCr4NLgNXy7aysXwVzNWfpk4F8vvO7A4zUSfZcZKffdyQgZAdTm3EfcUAC7CJ6"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "ANEXO II DOC JUSTIFICATIVA CAPACIDAD ETC.docx",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=p6UL2xrwcONyjlk65lMFhhgMP3gMkJiMSN/8mjB768n3Kt%2BU4XWSBJ2zUA5J2sC8uzYqHAr5UOlY/5nk%2B5otRKalTwTySmCvqRDGs9EzqXN7QB3HKyQaFUExmUVQCerk"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "ANEXO IB COMPOSICION ORGANOS.docx",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=/tp7uTNTdc7gY6hJeafvnnE8CsL1MShH%2BMovSXxlqTJw74Hg2bMf7pCM%2BrkIgNd0g%2B5A%2BU2anBUpcMYj5WSpoIisl33Sb9rxGNry7h9u1to//q7NB2iMZvNyf0xrJmjt"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "ANEXO IV2 DNSH.docx",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=2GH4Yuh9TzHUQkWhSTuXyZ5y6BxAO4ntScZdWa4esMsgQ2umlOkgA41XOz6Y7NobOKEb7oQw%2BUz05V8fy3J3nEDgAorUGAmQxQO4lYeqpSsZyAJWGsSt0OzTSTyw9JAs"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "ANEXO IV1 DACI.docx",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=WsznJf5VzanX1y53GdpqnM%2B5aUwilrSc9SnY8sJ5dfQLlYEkw9Am8e3XMQAfI8S%2By9Psw8bZHVS4C%2B6z5FX8GeuEqca3y%2BpCPYi6Ywksp0PVTD3T98KC0nSgQFM0q%2B5s"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "ANEXO IIIB OFERTA ECONOMICA.docx",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=IXaW0nbyp6O8JPZlbvXoHc8zzsLEuNFaADBQrhJ%2B%2Bo8oPsyB/syzzlqIr%2BxdgAKgoi4Mz2WD9E6MkQPHEwadISOLWijQiCJoLf6ZBlyxPd17QB3HKyQaFUExmUVQCerk"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "MemoriaJustificativa.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=uo%2BuuSXrmvtng0vB/Wd%2B/9jSidv49yNwCtN7YO%2B6x/ywRao%2B1cNcMaDafmpgnoG1KQdp4Y9FWRCytbjK3%2BLXn3ZwG2jlBvyGu/AQLGL3xSgC1/zDIE0Kw/PWNnLS0Z0z"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "ANEXO IIIA DECLARACION RESPONSABLE.docx",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=k5VJpLAcHvNjwHsCz8i4wu7y/oQ6hsM3GHh9rqFcAic6dBgTlzZs9sPZ8QCRy%2B9migr2i1ued2MzzG96KCJgEHuFEvm0tin6NCEDgMjJTlKHAj0WEJrB5sP7amrh2jBD"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "ANEXO IA INFORMACION IMPORTANTE.docx",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=BUE/KvANFuIrFBg9MlSmNJIvUd34%2BRXN90TXB/X%2B14qcgisMY1sGcRJ9CyufGMf9tGpkpVt8PXM7lLas70ihcWnNT2luokdhKCWFRnZvUEoZyAJWGsSt0OzTSTyw9JAs"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "ANEXO III CONTENIDO SOBRE.docx",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=wPsA76bwZXKFzTPBAiofeiuXQYrN/IUxzP3p99jns%2BDmnZFnSuBdjSH/LDOl8wcHxDpdhCapFqrUpv6F42QxAmcDP%2BGX8aRsGS2puM%2BUjBd45ClyWkoJ44mKM70IFcOu"
+   }
+  ],
+  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "pliegos_descargados": [
+   "pliegos\\2026-d22240-006-212-00005\\pcap-pliego_cap.pdf",
+   "pliegos\\2026-d22240-006-212-00005\\ppt-pliego_ppt.pdf",
+   "pliegos\\2026-d22240-006-212-00005\\otro-acuerdocontratacion.pdf",
+   "pliegos\\2026-d22240-006-212-00005\\otro-anexo-ic-criterios-adjudicacion.docx",
+   "pliegos\\2026-d22240-006-212-00005\\otro-anexo-ii-doc-justificativa-capacidad-etc.docx",
+   "pliegos\\2026-d22240-006-212-00005\\otro-anexo-ib-composicion-organos.docx",
+   "pliegos\\2026-d22240-006-212-00005\\otro-anexo-iv2-dnsh.docx",
+   "pliegos\\2026-d22240-006-212-00005\\otro-anexo-iv1-daci.docx",
+   "pliegos\\2026-d22240-006-212-00005\\otro-anexo-iiib-oferta-economica.docx",
+   "pliegos\\2026-d22240-006-212-00005\\otro-memoriajustificativa.pdf",
+   "pliegos\\2026-d22240-006-212-00005\\otro-anexo-iiia-declaracion-responsable.docx",
+   "pliegos\\2026-d22240-006-212-00005\\otro-anexo-ia-informacion-importante.docx",
+   "pliegos\\2026-d22240-006-212-00005\\otro-anexo-iii-contenido-sobre.docx"
+  ],
+  "dias_habiles_restantes": 11
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088947",
+  "titulo": "Suministro e instalación de pilones en el centro de Benissa para la regulación del tránsito",
+  "resumen": "Id licitación: 10563/2026; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Benissa; Importe: 59500 EUR; Estado: PUB",
+  "actualizada": "2026-12-09T08:54:25.322+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qX24uM%2F4znmdkQsA7ROvsg%3D%3D",
+  "expediente": "10563/2026",
+  "estado": "PUB",
+  "organo": "Junta de Gobierno del Ayuntamiento de Benissa",
+  "organos_jerarquia": [
+   "Junta de Gobierno del Ayuntamiento de Benissa",
+   "Benissa",
+   "Ayuntamientos",
+   "Alicante",
+   "Comunidad Valenciana",
+   "ENTIDADES LOCALES",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Benissa",
+  "organo_cp": "03720",
+  "objeto": "Suministro e instalación de pilones en el centro de Benissa para la regulación del tránsito",
+  "tipo_contrato": "1",
+  "valor_estimado": 59500.0,
+  "presupuesto_con_iva": 71995.0,
+  "presupuesto_sin_iva": 59500.0,
+  "duracion": "14 DAY",
+  "cpv": [
+   "34928300",
+   "45233291"
+  ],
+  "nuts": [
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "14",
+  "fin_plazo": "2026-12-23T23:59:00",
+  "documentos": [
+   {
+    "tipo": "PCAP",
+    "nombre": "pcap.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kSz0yUBOSG3M%2B6K1rGz7egBdMmkh8vePCY6%2BmLCSMXDHc%2BhSqNTBiSoec9jolUugT3IkPbkNc%2BiuusqkGROvRYNPTT0eE/T/VMaMi65lHX4//q7NB2iMZvNyf0xrJmjt"
+   },
+   {
+    "tipo": "PPT",
+    "nombre": "ppt.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=xvxK6/YpkEeklaA9fYZQeiBtx774Zpqzq4iLhXOdksmGptZ7G1DkvE/lK2ELwSflf/a/qA5SsxlyW60C6Vnhhpj49LlazZYHgImy5J6VtUu1aXEvq3KHa/AEHgtDrQw0"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "Anexo I.doc",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=6jWmmPDxauJIeXRASxhYaVqxIiWpUlasWKQ5HBiFIINo1EzPyjquG6qIICiJHB3nl1AjrXQlSM7ONsy%2BRtrqhx7wxRhPFXzOea2FC6OvqiDfdyQgZAdTm3EfcUAC7CJ6"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "Anexo II.doc",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=aQSN18TLSEFs4nNQyoxWBzgvrfBJPQk9U20KRRNkEBovcaCRuazBZT6PqeQPk/ebYgzvM8APtSC8gsMoGVoOBXFNgnwFo/Q3Th4/q0s4WGAC1/zDIE0Kw/PWNnLS0Z0z"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "Anexo III.doc",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=rWKwxkPweB4Kr0aUJuTzhyKQ0bxIUKewebI8lq3B5/Ji7HUZQ8FCdxL3g%2BZ2Rsp1hAL4hAdpG%2BNKer8cU4uE5gGCZRGnHjIJxtIwy6IfAoxt/o8fNevwsujgRzaBbugn"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-18a3d050-e6ad-477d-8782-92d314c4e60a"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-9cb3e839-ab4a-4304-97c3-2004d28948cb"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "OTRO",
+    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-52663fa1-7ceb-485a-b28e-d25ecef029ad"
+   }
+  ],
+  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
+  "motivo_sector": [
+   "CPV 34928300 (Mobiliario de playa / balizamiento)"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "pliegos_descargados": [
+   "pliegos\\10563-2026\\pcap-pcap.pdf",
+   "pliegos\\10563-2026\\ppt-ppt.pdf",
+   "pliegos\\10563-2026\\otro-anexo-i.doc",
+   "pliegos\\10563-2026\\otro-anexo-ii.doc",
+   "pliegos\\10563-2026\\otro-anexo-iii.doc",
+   "pliegos\\10563-2026\\otro-otro.pdf",
+   "pliegos\\10563-2026\\otro-otro.pdf",
+   "pliegos\\10563-2026\\otro-otro.pdf"
+  ],
+  "dias_habiles_restantes": 8
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098218",
+  "titulo": "Servicio de operación y mantenimiento de la planta desaladora del Campo de Dalías (El Ejido) Almería.",
+  "resumen": "Id licitación: SV/42/26; Órgano de Contratación: Consejo de Administración de Aguas de las Cuencas Mediterráneas, S.M.E., S.A. (ACUAMED); Importe: 3063960 EUR; Estado: PUB",
+  "actualizada": "2026-12-11T11:03:27.275+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Hah03Ygf3As%2FbjW6njtWLw%3D%3D",
+  "expediente": "SV/42/26",
+  "estado": "PUB",
+  "organo": "Consejo de Administración de Aguas de las Cuencas Mediterráneas, S.M.E., S.A. (ACUAMED)",
+  "organos_jerarquia": [
+   "Consejo de Administración de Aguas de las Cuencas Mediterráneas, S.M.E., S.A. (ACUAMED)",
+   "ACUAMED",
+   "Ministerio para la Transición Ecológica y el Reto Demográfico",
+   "SOCIEDADES, FUNDACIONES y CONSORCIOS ESTATALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Madrid",
+  "organo_cp": "28037",
+  "objeto": "Servicio de operación y mantenimiento de la planta desaladora del Campo de Dalías (El Ejido) Almería.",
+  "tipo_contrato": "2",
+  "valor_estimado": 5182460.0,
+  "presupuesto_con_iva": 3707391.6,
+  "presupuesto_sin_iva": 3063960.0,
+  "duracion": "6 MON",
+  "cpv": [
+   "65122000"
+  ],
+  "nuts": [
+   "ES611"
+  ],
+  "lugar": [
+   "Almería"
+  ],
+  "lotes": [],
+  "procedimiento": "1",
+  "fin_plazo": "2027-01-11T14:00:00",
+  "documentos": [
+   {
+    "tipo": "PCAP",
+    "nombre": "SV-42-26 OyM Campo de Dalias_PCAP_publicar.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=2cHgNV2KneHgtr0PQ7wfh4UMhHQNSgrARVYB/ABadzW7/YPphZP1kdLGmMFLg2zhXJSOYTe4JlZTPnWqOe8HSZNYxj1FGKNiKVP3J7XNJsIZyAJWGsSt0OzTSTyw9JAs"
+   },
+   {
+    "tipo": "PPT",
+    "nombre": "SV-42-26 OyM Campo de Dalias_PPTP_publicar.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=3bJIwdBq7PkaELRYiFflsvAAlxLI8dexLlm4xP9lW1HuoOuhRPBXIxStvVSHkPQAYthXnwOiTMdY/izMrw046VzevvTEyLNczRyYzXfJ5B3DdQD9RyhUmzT4jZ2In4zL"
+   }
+  ],
+  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
+  "motivo_sector": [
+   "palabras: desaladora"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "pliegos_descargados": [
+   "pliegos\\sv-42-26\\pcap-sv-42-26-oym-campo-de-dalias_pcap_publicar.pdf",
+   "pliegos\\sv-42-26\\ppt-sv-42-26-oym-campo-de-dalias_pptp_publicar.pdf"
+  ],
+  "dias_habiles_restantes": 21
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20866664",
+  "titulo": "obras de depuración en varias provincias de andalucía. fase v almería y hu",
+  "resumen": "Id licitación: CONTR 2026 0000178615; Órgano de contratación: Consejería de Agricultura, Pesca, Agua y Desarrollo Rural. D.G. de Infraestructuras del Agua (En Transición) ; Importe: 28.049.701,48 €;",
+  "actualizada": "2026-11-23T10:41:53.525+01:00",
+  "enlace": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1036636",
+  "expediente": "CONTR 2026 0000178615",
+  "estado": "PUB",
+  "organo": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural. D.G. de Infraestructuras del Agua (En Transición)",
+  "organos_jerarquia": [
+   "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural. D.G. de Infraestructuras del Agua (En Transición)",
+   "Junta de Andalucía",
+   "Junta de Andalucía"
+  ],
+  "organo_ciudad": null,
+  "organo_cp": null,
+  "objeto": "obras de depuración en varias provincias de andalucía. fase v almería y hu",
+  "tipo_contrato": "3",
+  "valor_estimado": 33659641.78,
+  "presupuesto_con_iva": null,
+  "presupuesto_sin_iva": 28049701.48,
+  "duracion": "24 MON",
+  "cpv": [
+   "45231300",
+   "45232152",
+   "45232411",
+   "45232420",
+   "45232421",
+   "45232431",
+   "45252100",
+   "45252127"
+  ],
+  "nuts": [
+   "ES61"
+  ],
+  "lugar": [],
+  "lotes": [
+   "lote 1 agrupación de vertidos y depuración aguas residuales de t.m. al",
+   "lote 2 agrupación vertidos y nueva edar de lúcar y barriadas",
+   "lote 3 nueva edar de alcóntar",
+   "lote 4 ampliación de la edar de ayamonte",
+   "lote 5 ampliación de la edar de el rompido"
+  ],
+  "procedimiento": "1",
+  "fin_plazo": "2027-01-12T14:00:00",
+  "documentos": [],
+  "fuente": "PLACSP - Plataformas autonómicas agregadas",
+  "motivo_sector": [
+   "CPV 45252100 (Plantas de tratamiento de aguas / emisarios)",
+   "CPV 45252127 (Plantas de tratamiento de aguas / emisarios)",
+   "palabras: vertido"
+  ],
+  "motivo_zona": "municipio citado (almeria)",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "dias_habiles_restantes": 22
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997679",
+  "titulo": "obra nueva edar en vélez rubio, vélez blanco y maría (almería)",
+  "resumen": "Id licitación: CONTR 2026 0000344225; Órgano de contratación: Consejería de Agricultura, Pesca, Agua y Desarrollo Rural. D.G. de Infraestructuras del Agua (En Transición) ; Importe: 9.876.249,04 €;",
+  "actualizada": "2026-12-02T14:41:57.214+01:00",
+  "enlace": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039175",
+  "expediente": "CONTR 2026 0000344225",
+  "estado": "PUB",
+  "organo": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural. D.G. de Infraestructuras del Agua (En Transición)",
+  "organos_jerarquia": [
+   "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural. D.G. de Infraestructuras del Agua (En Transición)",
+   "Junta de Andalucía",
+   "Junta de Andalucía"
+  ],
+  "organo_ciudad": null,
+  "organo_cp": null,
+  "objeto": "obra nueva edar en vélez rubio, vélez blanco y maría (almería)",
+  "tipo_contrato": "3",
+  "valor_estimado": 11851498.85,
+  "presupuesto_con_iva": null,
+  "presupuesto_sin_iva": 9876249.04,
+  "duracion": "21 MON",
+  "cpv": [
+   "45231300",
+   "45232152",
+   "45232411",
+   "45232420",
+   "45232421",
+   "45232431",
+   "45252100",
+   "45252127"
+  ],
+  "nuts": [
+   "ES611"
+  ],
+  "lugar": [],
+  "lotes": [
+   "lote i nueva edar y colector general de vélez rubio (almería)",
+   "lote ii nueva edar de vélez blanco. (almería)"
+  ],
+  "procedimiento": "1",
+  "fin_plazo": "2027-01-18T14:00:00",
+  "documentos": [],
+  "fuente": "PLACSP - Plataformas autonómicas agregadas",
+  "motivo_sector": [
+   "CPV 45252100 (Plantas de tratamiento de aguas / emisarios)",
+   "CPV 45252127 (Plantas de tratamiento de aguas / emisarios)"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "dias_habiles_restantes": 26
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21078243",
+  "titulo": "Suministro producto de limpieza para las máscaras ERAS, garrafas de Neodisher 5 l, Neoform K 5 litros y Oxivir San Vi",
+  "resumen": "Id licitación: 2840/2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 1103.62 EUR; Estado: RES",
+  "actualizada": "2026-12-07T11:38:15.055+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cQ2TShe76uxWhbmkna2nXQ%3D%3D",
+  "expediente": "2840/2026",
+  "estado": "RES",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Suministro producto de limpieza para las máscaras ERAS, garrafas de Neodisher 5 l, Neoform K 5 litros y Oxivir San Vi",
+  "tipo_contrato": "1",
+  "valor_estimado": 1103.62,
+  "presupuesto_con_iva": 1335.38,
+  "presupuesto_sin_iva": 1103.62,
+  "duracion": "1 DAY",
+  "cpv": [],
+  "nuts": [
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21078459",
+  "titulo": "Suministro material de ferretería, copias de llave y porta etiquetas, San Vicente",
+  "resumen": "Id licitación: 2856/2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 18.25 EUR; Estado: RES",
+  "actualizada": "2026-12-07T08:30:52.970+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SAJowyeBjhXs%2BnLj3vAg5A%3D%3D",
+  "expediente": "2856/2026",
+  "estado": "RES",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Suministro material de ferretería, copias de llave y porta etiquetas, San Vicente",
+  "tipo_contrato": "1",
+  "valor_estimado": 18.25,
+  "presupuesto_con_iva": 22.08,
+  "presupuesto_sin_iva": 18.25,
+  "duracion": "1 DAY",
+  "cpv": [],
+  "nuts": [
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21078467",
+  "titulo": "Reparación equipo de megafonía parque de Denia.",
+  "resumen": "Id licitación: 3805/2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 200 EUR; Estado: RES",
+  "actualizada": "2026-12-07T08:21:48.793+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=THb96SEmKmadkQsA7ROvsg%3D%3D",
+  "expediente": "3805/2026",
+  "estado": "RES",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Reparación equipo de megafonía parque de Denia.",
+  "tipo_contrato": "2",
+  "valor_estimado": 200.0,
+  "presupuesto_con_iva": 242.0,
+  "presupuesto_sin_iva": 200.0,
+  "duracion": "1 DAY",
+  "cpv": [],
+  "nuts": [
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21078476",
+  "titulo": "Suministro, frigorífico y horno nuevo por reposición para Benissa",
+  "resumen": "Id licitación: 2859/2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 1688 EUR; Estado: RES",
+  "actualizada": "2026-12-07T07:59:37.830+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vHfMSz0dCiBrhBlEHQFSKA%3D%3D",
+  "expediente": "2859/2026",
+  "estado": "RES",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Suministro, frigorífico y horno nuevo por reposición para Benissa",
+  "tipo_contrato": "1",
+  "valor_estimado": 1688.0,
+  "presupuesto_con_iva": 2042.48,
+  "presupuesto_sin_iva": 1688.0,
+  "duracion": "1 DAY",
+  "cpv": [],
+  "nuts": [
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21083754",
+  "titulo": "Mantenimiento periódico y calibración de equipos para el control de calidad del aire. Almería y Carboneras.",
+  "resumen": "Id licitación: 1079/2026; Órgano de Contratación: Presidencia de la Autoridad Portuaria de Almería; Importe: 4995 EUR; Estado: RES",
+  "actualizada": "2026-12-09T11:10:04.913+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=lgiX4%2FkuADctm4eBPtV6eQ%3D%3D",
+  "expediente": "1079/2026",
+  "estado": "RES",
+  "organo": "Presidencia de la Autoridad Portuaria de Almería",
+  "organos_jerarquia": [
+   "Presidencia de la Autoridad Portuaria de Almería",
+   "Autoridad Portuaria de Almería",
+   "Puertos del Estado",
+   "Secretaría de Estado de Transportes y Movilidad Sostenible",
+   "Ministerio de Transportes y Movilidad Sostenible",
+   "ADMINISTRACIÓN GENERAL DEL ESTADO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Almería",
+  "organo_cp": "04071",
+  "objeto": "Mantenimiento periódico y calibración de equipos para el control de calidad del aire. Almería y Carboneras.",
+  "tipo_contrato": "2",
+  "valor_estimado": 4995.0,
+  "presupuesto_con_iva": 6043.95,
+  "presupuesto_sin_iva": 4995.0,
+  "duracion": "1 ANN",
+  "cpv": [
+   "50410000"
+  ],
+  "nuts": [
+   "ES611"
+  ],
+  "lugar": [
+   "Almería"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "CPV 50410000 (Mantenimiento de aparatos de medida)"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21084002",
+  "titulo": "Adquisición de 2 extintores nuevos de polvo 9KG con sus carteles",
+  "resumen": "Id licitación: 3358/2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 128 EUR; Estado: RES",
+  "actualizada": "2026-12-09T10:03:42.792+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PfNccfr829ZPpzdqOdhuWg%3D%3D",
+  "expediente": "3358/2026",
+  "estado": "RES",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Adquisición de 2 extintores nuevos de polvo 9KG con sus carteles",
+  "tipo_contrato": "1",
+  "valor_estimado": 128.0,
+  "presupuesto_con_iva": 154.88,
+  "presupuesto_sin_iva": 128.0,
+  "duracion": "1 DAY",
+  "cpv": [],
+  "nuts": [
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21084045",
+  "titulo": "Suministro de vallas antivuelco para eventos de la Autoridad Portuaria de Almería",
+  "resumen": "Id licitación: 1122/2026; Órgano de Contratación: Presidencia de la Autoridad Portuaria de Almería; Importe: 7700 EUR; Estado: RES",
+  "actualizada": "2026-12-09T09:54:20.308+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HjalWUA9QZiP%2Bo96UAV7cQ%3D%3D",
+  "expediente": "1122/2026",
+  "estado": "RES",
+  "organo": "Presidencia de la Autoridad Portuaria de Almería",
+  "organos_jerarquia": [
+   "Presidencia de la Autoridad Portuaria de Almería",
+   "Autoridad Portuaria de Almería",
+   "Puertos del Estado",
+   "Secretaría de Estado de Transportes y Movilidad Sostenible",
+   "Ministerio de Transportes y Movilidad Sostenible",
+   "ADMINISTRACIÓN GENERAL DEL ESTADO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Almería",
+  "organo_cp": "04071",
+  "objeto": "Suministro de vallas antivuelco para eventos de la Autoridad Portuaria de Almería",
+  "tipo_contrato": "1",
+  "valor_estimado": 7700.0,
+  "presupuesto_con_iva": 9317.0,
+  "presupuesto_sin_iva": 7700.0,
+  "duracion": "7 DAY",
+  "cpv": [
+   "34928200"
+  ],
+  "nuts": [
+   "ES611"
+  ],
+  "lugar": [
+   "Almería"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "CPV 34928200 (Mobiliario de playa / balizamiento)"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21084278",
+  "titulo": "Suministro 1100 sacos 15/30 de sepiolita para el Parque de San Vicente",
+  "resumen": "Id licitación: 2834/2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 825 EUR; Estado: RES",
+  "actualizada": "2026-12-09T08:36:15.535+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Y0Rj0kKxp%2Fd70UvEyYJSGw%3D%3D",
+  "expediente": "2834/2026",
+  "estado": "RES",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Suministro 1100 sacos 15/30 de sepiolita para el Parque de San Vicente",
+  "tipo_contrato": "1",
+  "valor_estimado": 825.0,
+  "presupuesto_con_iva": 998.25,
+  "presupuesto_sin_iva": 825.0,
+  "duracion": "1 DAY",
+  "cpv": [],
+  "nuts": [
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21084327",
+  "titulo": "Instalación tubo colector en compresor por pérdida en válvula de retención. Parque de Elda",
+  "resumen": "Id licitación: 3834/2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 312.7 EUR; Estado: RES",
+  "actualizada": "2026-12-09T08:14:40.011+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=v73ABQokuj54zIRvjBVCSw%3D%3D",
+  "expediente": "3834/2026",
+  "estado": "RES",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Instalación tubo colector en compresor por pérdida en válvula de retención. Parque de Elda",
+  "tipo_contrato": "2",
+  "valor_estimado": 312.7,
+  "presupuesto_con_iva": 378.37,
+  "presupuesto_sin_iva": 312.7,
+  "duracion": "1 DAY",
+  "cpv": [],
+  "nuts": [
+   "ES130",
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21084336",
+  "titulo": "Transporte de mercancías contaminadas San Vi, subida del porcentaje 36,80 precio del gasoil superior al 5.00\nestablecido",
+  "resumen": "Id licitación: 3245/2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 13.16 EUR; Estado: RES",
+  "actualizada": "2026-12-09T08:04:19.859+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=MOI9WleGV0pq1DdmE7eaXg%3D%3D",
+  "expediente": "3245/2026",
+  "estado": "RES",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Transporte de mercancías contaminadas San Vi, subida del porcentaje 36,80 precio del gasoil superior al 5.00\nestablecido",
+  "tipo_contrato": "2",
+  "valor_estimado": 13.16,
+  "presupuesto_con_iva": 14.48,
+  "presupuesto_sin_iva": 13.16,
+  "duracion": "1 DAY",
+  "cpv": [],
+  "nuts": [
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21084351",
+  "titulo": "Limpieza filtros campanas extractoras cocinas parques del CPBA",
+  "resumen": "Id licitación: 3831/2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 584 EUR; Estado: RES",
+  "actualizada": "2026-12-09T07:24:07.944+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xTISuauZvUmsNfRW6APEDw%3D%3D",
+  "expediente": "3831/2026",
+  "estado": "RES",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Limpieza filtros campanas extractoras cocinas parques del CPBA",
+  "tipo_contrato": "2",
+  "valor_estimado": 584.0,
+  "presupuesto_con_iva": 706.64,
+  "presupuesto_sin_iva": 584.0,
+  "duracion": "4 DAY",
+  "cpv": [],
+  "nuts": [
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21084356",
+  "titulo": "Suministro material de ferretería. Almacén Central, (brocas, cintas , insecticidas, masilla, plancha de goma, etc)",
+  "resumen": "Id licitación: 2831/2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 541.11 EUR; Estado: RES",
+  "actualizada": "2026-12-09T07:19:46.029+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=u1b0nVV3V5S8ebB%2FXTwy0A%3D%3D",
+  "expediente": "2831/2026",
+  "estado": "RES",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Suministro material de ferretería. Almacén Central, (brocas, cintas , insecticidas, masilla, plancha de goma, etc)",
+  "tipo_contrato": "1",
+  "valor_estimado": 541.11,
+  "presupuesto_con_iva": 654.74,
+  "presupuesto_sin_iva": 541.11,
+  "duracion": "1 DAY",
+  "cpv": [],
+  "nuts": [
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21084359",
+  "titulo": "Pruebas físicas proceso selectivo suboficial, sargento y cabo.",
+  "resumen": "Id licitación: 1470/2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 988.88 EUR; Estado: RES",
+  "actualizada": "2026-12-09T07:14:06.455+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UELN3l1%2B7MMIYE3ZiZ%2BxmQ%3D%3D",
+  "expediente": "1470/2026",
+  "estado": "RES",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Pruebas físicas proceso selectivo suboficial, sargento y cabo.",
+  "tipo_contrato": "2",
+  "valor_estimado": 1196.54,
+  "presupuesto_con_iva": 1196.54,
+  "presupuesto_sin_iva": 988.88,
+  "duracion": "1 DAY",
+  "cpv": [],
+  "nuts": [
+   "ES300",
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21079321",
+  "titulo": "Reparación de la bomba de achique del Museo del Mar",
+  "resumen": "Id licitación: MEN/2026000523; Órgano de Contratación: Alcaldía del Ayuntamiento de Dénia; Importe: 904.73 EUR; Estado: RES",
+  "actualizada": "2026-12-08T16:55:48.449+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ZzMmd%2Fhh5GKHCIsjvJ3rhQ%3D%3D",
+  "expediente": "MEN/2026000523",
+  "estado": "RES",
+  "organo": "Alcaldía del Ayuntamiento de Dénia",
+  "organos_jerarquia": [
+   "Alcaldía del Ayuntamiento de Dénia",
+   "Dénia",
+   "Ayuntamientos",
+   "Alicante",
+   "Comunidad Valenciana",
+   "ENTIDADES LOCALES",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Dénia",
+  "organo_cp": "03700",
+  "objeto": "Reparación de la bomba de achique del Museo del Mar",
+  "tipo_contrato": "2",
+  "valor_estimado": 904.73,
+  "presupuesto_con_iva": 1094.72,
+  "presupuesto_sin_iva": 904.73,
+  "cpv": [
+   "50500000"
+  ],
+  "nuts": [
+   "ES521"
+  ],
+  "lugar": [],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: achique"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21094621",
+  "titulo": "Revisión de sistemas anclaje revision periódica SPEIS Sierra de Segura",
+  "resumen": "Id licitación: CO-2026/002180; Órgano de Contratación: Presidencia del Consorcio Comarcal para la prestación del Servicio de Prevención y Extinción de Incendios y Salvamento de la Sierra de Segura; Importe: 1318 EUR; Estado: RES",
+  "actualizada": "2026-12-10T09:59:02.185+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kVuROCRy36m5HQrHoP3G5A%3D%3D",
+  "expediente": "CO-2026/002180",
+  "estado": "RES",
+  "organo": "Presidencia del Consorcio Comarcal para la prestación del Servicio de Prevención y Extinción de Incendios y Salvamento de la Sierra de Segura",
+  "organos_jerarquia": [
+   "Presidencia del Consorcio Comarcal para la prestación del Servicio de Prevención y Extinción de Incendios y Salvamento de la Sierra de Segura",
+   "Consorcio Comarcal para la prestación del Servicio de Prevención y Extinción de Incendios y Salvamento de la Sierra de Segura",
+   "Jaén",
+   "Andalucía",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Jaén",
+  "organo_cp": "23071",
+  "objeto": "Revisión de sistemas anclaje revision periódica SPEIS Sierra de Segura",
+  "tipo_contrato": "2",
+  "valor_estimado": null,
+  "presupuesto_con_iva": 1591.15,
+  "presupuesto_sin_iva": 1318.0,
+  "duracion": "4 MON",
+  "cpv": [],
+  "nuts": [
+   "ES616",
+   "ES620"
+  ],
+  "lugar": [
+   "Jaén"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21094784",
+  "titulo": "Adquisición de 1 colchón de vacío 216x90 CMS",
+  "resumen": "Id licitación: 2835/2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 307.5 EUR; Estado: RES",
+  "actualizada": "2026-12-10T09:09:54.935+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qFKTJ5gi90eHCIsjvJ3rhQ%3D%3D",
+  "expediente": "2835/2026",
+  "estado": "RES",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Adquisición de 1 colchón de vacío 216x90 CMS",
+  "tipo_contrato": "1",
+  "valor_estimado": 307.5,
+  "presupuesto_con_iva": 372.07,
+  "presupuesto_sin_iva": 307.5,
+  "duracion": "1 DAY",
+  "cpv": [],
+  "nuts": [
+   "ES521",
+   "ES620"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21094896",
+  "titulo": "Alquiler, transporte, montaje y desmontaje de 70metros lineales de valla antiavalancha y\r\n30 vallas peatonales para cordón de seguridad en Plaza Circular.",
+  "resumen": "Id licitación: 2026/844; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Murcia; Importe: 2000 EUR; Estado: RES",
+  "actualizada": "2026-12-10T08:33:55.406+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pQaA1x9EE5GKeVWTb9Scog%3D%3D",
+  "expediente": "2026/844",
+  "estado": "RES",
+  "organo": "Junta de Gobierno del Ayuntamiento de Murcia",
+  "organos_jerarquia": [
+   "Junta de Gobierno del Ayuntamiento de Murcia",
+   "Murcia",
+   "Ayuntamientos",
+   "Región de Murcia",
+   "ENTIDADES LOCALES",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Murcia",
+  "organo_cp": "30004",
+  "objeto": "Alquiler, transporte, montaje y desmontaje de 70metros lineales de valla antiavalancha y\r\n30 vallas peatonales para cordón de seguridad en Plaza Circular.",
+  "tipo_contrato": "1",
+  "valor_estimado": null,
+  "presupuesto_con_iva": 2420.0,
+  "presupuesto_sin_iva": 2000.0,
+  "duracion": "1 MON",
+  "cpv": [
+   "34928310"
+  ],
+  "nuts": [
+   "ES620"
+  ],
+  "lugar": [
+   "Murcia"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "CPV 34928310 (Mobiliario de playa / balizamiento)"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21094966",
+  "titulo": "Suministro menaje de cocina del Parque de Torrevieja y elementos para el baño (vasos, bol de vidrio, cubiertos, etc)",
+  "resumen": "Id licitación: 2837/2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 798.82 EUR; Estado: RES",
+  "actualizada": "2026-12-10T07:20:52.417+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vTsE27hVwk9VYjgxA4nMUw%3D%3D",
+  "expediente": "2837/2026",
+  "estado": "RES",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Suministro menaje de cocina del Parque de Torrevieja y elementos para el baño (vasos, bol de vidrio, cubiertos, etc)",
+  "tipo_contrato": "1",
+  "valor_estimado": 798.22,
+  "presupuesto_con_iva": 966.57,
+  "presupuesto_sin_iva": 798.82,
+  "duracion": "1 DAY",
+  "cpv": [],
+  "nuts": [
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21102904",
+  "titulo": "Suministro de una báscula con estabilizador para usar en campañas oceanográficas con destino al Centro Oceanográfico de Murcia en el marco del proyecto DEMLEV.",
+  "resumen": "Id licitación: 070505 2026kqy00043; Órgano de Contratación: Gerencias de los Institutos de la Agencia Estatal Consejo Superior de Investigaciones Científicas; Importe: 6470 EUR; Estado: RES",
+  "actualizada": "2026-12-11T11:50:20.291+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xM5j9Iy5rzGExvMJXBMHHQ%3D%3D",
+  "expediente": "070505 2026kqy00043",
+  "estado": "RES",
+  "organo": "Gerencias de los Institutos de la Agencia Estatal Consejo Superior de Investigaciones Científicas",
+  "organos_jerarquia": [
+   "Gerencias de los Institutos de la Agencia Estatal Consejo Superior de Investigaciones Científicas",
+   "Agencia Estatal Consejo Superior de Investigaciones Científicas",
+   "Secretaría General de Investigación",
+   "Ministerio de Ciencia, Innovación y Universidades",
+   "ADMINISTRACIÓN GENERAL DEL ESTADO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Madrid",
+  "organo_cp": "28006",
+  "objeto": "Suministro de una báscula con estabilizador para usar en campañas oceanográficas con destino al Centro Oceanográfico de Murcia en el marco del proyecto DEMLEV.",
+  "tipo_contrato": "1",
+  "valor_estimado": null,
+  "presupuesto_con_iva": 7828.7,
+  "presupuesto_sin_iva": 6470.0,
+  "duracion": "30 DAY",
+  "cpv": [],
+  "nuts": [
+   "ES300"
+  ],
+  "lugar": [
+   "Madrid"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: oceanograf"
+  ],
+  "motivo_zona": "municipio citado (murcia)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21103250",
+  "titulo": "Impartición Curso de Formación de Autoescalera Magirus modelo LAT, GL y GLT. Noviembre 2026",
+  "resumen": "Id licitación: 2795/2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 3424 EUR; Estado: RES",
+  "actualizada": "2026-12-11T09:59:48.037+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JLwqOvuEUlb5Rey58Yagpg%3D%3D",
+  "expediente": "2795/2026",
+  "estado": "RES",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Impartición Curso de Formación de Autoescalera Magirus modelo LAT, GL y GLT. Noviembre 2026",
+  "tipo_contrato": "2",
+  "valor_estimado": 3424.0,
+  "presupuesto_con_iva": 4143.04,
+  "presupuesto_sin_iva": 3424.0,
+  "cpv": [],
+  "nuts": [
+   "ES300",
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21103419",
+  "titulo": "Compra de 30 Sillas tapizadas P. Torrevieja",
+  "resumen": "Id licitación: 3528/2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 1586.78 EUR; Estado: RES",
+  "actualizada": "2026-12-11T09:08:59.845+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7XrWOMxFvoiP66GS%2BONYvQ%3D%3D",
+  "expediente": "3528/2026",
+  "estado": "RES",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Compra de 30 Sillas tapizadas P. Torrevieja",
+  "tipo_contrato": "1",
+  "valor_estimado": 1586.78,
+  "presupuesto_con_iva": 1920.0,
+  "presupuesto_sin_iva": 1586.78,
+  "duracion": "1 DAY",
+  "cpv": [],
+  "nuts": [
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21103480",
+  "titulo": "Adquisición material para el invernaje de la piscina en el parque de Torrevieja",
+  "resumen": "Id licitación: 3741/2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 215.85 EUR; Estado: RES",
+  "actualizada": "2026-12-11T08:43:15.097+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0hLM7F2UR%2F8wYTJJ03sHog%3D%3D",
+  "expediente": "3741/2026",
+  "estado": "RES",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Adquisición material para el invernaje de la piscina en el parque de Torrevieja",
+  "tipo_contrato": "1",
+  "valor_estimado": 215.85,
+  "presupuesto_con_iva": 261.18,
+  "presupuesto_sin_iva": 215.85,
+  "duracion": "1 DAY",
+  "cpv": [],
+  "nuts": [
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21103556",
+  "titulo": "Servicio de mantenimiento y revisión anual, reparación de 4 reguladores del Grupo de Buceo",
+  "resumen": "Id licitación: 2763/2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 3563.7 EUR; Estado: RES",
+  "actualizada": "2026-12-11T07:24:05.915+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=NaDWOVcODk%2Bqb7rCcv76BA%3D%3D",
+  "expediente": "2763/2026",
+  "estado": "RES",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Servicio de mantenimiento y revisión anual, reparación de 4 reguladores del Grupo de Buceo",
+  "tipo_contrato": "2",
+  "valor_estimado": 3563.7,
+  "presupuesto_con_iva": 4312.08,
+  "presupuesto_sin_iva": 3563.7,
+  "duracion": "1 DAY",
+  "cpv": [],
+  "nuts": [
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: buceo, salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21103558",
+  "titulo": "Suministro de combustible pagado con tarjeta julio 2026, para herramientas y cursos fuera de la provincia",
+  "resumen": "Id licitación: 2761/2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 1705.34 EUR; Estado: RES",
+  "actualizada": "2026-12-11T07:19:21.000+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ImMyz4DYBa7VGIpKDxgsAQ%3D%3D",
+  "expediente": "2761/2026",
+  "estado": "RES",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Suministro de combustible pagado con tarjeta julio 2026, para herramientas y cursos fuera de la provincia",
+  "tipo_contrato": "1",
+  "valor_estimado": 1705.34,
+  "presupuesto_con_iva": 2063.47,
+  "presupuesto_sin_iva": 1705.34,
+  "duracion": "1 DAY",
+  "cpv": [],
+  "nuts": [
+   "ES300",
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21103559",
+  "titulo": "Suministro de 4 bandejas de aluminio de 60M para Torrevieja",
+  "resumen": "Id licitación: 2766/2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 126.2 EUR; Estado: RES",
+  "actualizada": "2026-12-11T07:13:41.010+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=EfFTS1qWYz6Izo3LHNPGcQ%3D%3D",
+  "expediente": "2766/2026",
+  "estado": "RES",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Suministro de 4 bandejas de aluminio de 60M para Torrevieja",
+  "tipo_contrato": "1",
+  "valor_estimado": 126.2,
+  "presupuesto_con_iva": 152.7,
+  "presupuesto_sin_iva": 126.2,
+  "duracion": "1 DAY",
+  "cpv": [],
+  "nuts": [
+   "ES521",
+   "ES620"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ }
+]
