@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Muestra SINTÉTICA con la estructura de los ficheros de sindicación de la PLACSP (CODICE). Solo para pruebas. -->
+<feed xmlns="http://www.w3.org/2005/Atom"
+      xmlns:at="http://purl.org/atompub/tombstones/1.0"
+      xmlns:cac-place-ext="urn:dgpe:names:draft:codice-place-ext:schema:xsd:CommonAggregateComponents-2"
+      xmlns:cbc-place-ext="urn:dgpe:names:draft:codice-place-ext:schema:xsd:CommonBasicComponents-2"
+      xmlns:cac="urn:dgpe:names:draft:codice:schema:xsd:CommonAggregateComponents-2"
+      xmlns:cbc="urn:dgpe:names:draft:codice:schema:xsd:CommonBasicComponents-2">
+  <id>https://contrataciondelsectorpublico.gob.es/sindicacion/licitacionesPerfilContratante</id>
+  <title>Prueba</title>
+  <updated>2026-12-12T10:00:00+01:00</updated>
+  <link rel="next" href="https://example.invalid/siguiente.atom"/>
+
+  <entry>
+    <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/9000001</id>
+    <link href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=PRUEBA1"/>
+    <summary type="text">Id licitación: 35731/27; Órgano de Contratación: Secretaría General de la Agencia Estatal CSIC; Importe: 120000 EUR; Estado: PUB</summary>
+    <title>Servicio de mantenimiento de tres boyas de monitorización y cinco landers en el Mar Menor</title>
+    <updated>2026-12-10T09:12:00+01:00</updated>
+    <cac-place-ext:ContractFolderStatus>
+      <cbc:ContractFolderID>35731/27</cbc:ContractFolderID>
+      <cbc-place-ext:ContractFolderStatusCode>PUB</cbc-place-ext:ContractFolderStatusCode>
+      <cac-place-ext:LocatedContractingParty>
+        <cac:Party>
+          <cac:PartyName><cbc:Name>Secretaría General de la Agencia Estatal Consejo Superior de Investigaciones Científicas</cbc:Name></cac:PartyName>
+          <cac:PostalAddress><cbc:CityName>Madrid</cbc:CityName><cbc:PostalZone>28006</cbc:PostalZone></cac:PostalAddress>
+        </cac:Party>
+      </cac-place-ext:LocatedContractingParty>
+      <cac:ProcurementProject>
+        <cbc:Name>Servicio de mantenimiento de tres boyas de monitorización con sensores sumergidos y cinco landers en el Mar Menor (Murcia)</cbc:Name>
+        <cbc:TypeCode>2</cbc:TypeCode>
+        <cac:BudgetAmount>
+          <cbc:EstimatedOverallContractAmount currencyID="EUR">240000</cbc:EstimatedOverallContractAmount>
+          <cbc:TotalAmount currencyID="EUR">145200</cbc:TotalAmount>
+          <cbc:TaxExclusiveAmount currencyID="EUR">120000</cbc:TaxExclusiveAmount>
+        </cac:BudgetAmount>
+        <cac:RequiredCommodityClassification><cbc:ItemClassificationCode listURI="CPV">50240000</cbc:ItemClassificationCode></cac:RequiredCommodityClassification>
+        <cac:RequiredCommodityClassification><cbc:ItemClassificationCode listURI="CPV">50410000</cbc:ItemClassificationCode></cac:RequiredCommodityClassification>
+        <cac:RealizedLocation><cbc:CountrySubentity>Murcia</cbc:CountrySubentity><cbc:CountrySubentityCode>ES620</cbc:CountrySubentityCode></cac:RealizedLocation>
+        <cac:PlannedPeriod><cbc:DurationMeasure unitCode="MON">24</cbc:DurationMeasure></cac:PlannedPeriod>
+      </cac:ProcurementProject>
+      <cac:LegalDocumentReference>
+        <cbc:ID>PCAP_35731_27.pdf</cbc:ID>
+        <cac:Attachment><cac:ExternalReference><cbc:URI>https://example.invalid/pcap.pdf</cbc:URI></cac:ExternalReference></cac:Attachment>
+      </cac:LegalDocumentReference>
+      <cac:TenderingProcess>
+        <cbc:ProcedureCode>1</cbc:ProcedureCode>
+        <cac:TenderSubmissionDeadlinePeriod><cbc:EndDate>2027-01-08</cbc:EndDate><cbc:EndTime>14:00:00</cbc:EndTime></cac:TenderSubmissionDeadlinePeriod>
+      </cac:TenderingProcess>
+    </cac-place-ext:ContractFolderStatus>
+  </entry>
+
+  <entry>
+    <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/9000002</id>
+    <link href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=PRUEBA2"/>
+    <summary type="text">Pantalanes flotantes</summary>
+    <title>Montaje, mantenimiento, desmontaje y limpieza de pantalanes flotantes en playas del Mar Menor</title>
+    <updated>2026-11-24T12:00:00+01:00</updated>
+    <cac-place-ext:ContractFolderStatus>
+      <cbc:ContractFolderID>SE2026/99</cbc:ContractFolderID>
+      <cbc-place-ext:ContractFolderStatusCode>PUB</cbc-place-ext:ContractFolderStatusCode>
+      <cac-place-ext:LocatedContractingParty>
+        <cac:Party>
+          <cac:PartyName><cbc:Name>Junta de Gobierno Local del Ayuntamiento de Cartagena</cbc:Name></cac:PartyName>
+          <cac:PostalAddress><cbc:CityName>Cartagena</cbc:CityName><cbc:PostalZone>30201</cbc:PostalZone></cac:PostalAddress>
+        </cac:Party>
+      </cac-place-ext:LocatedContractingParty>
+      <cac:ProcurementProject>
+        <cbc:Name>Transporte, montaje, mantenimiento, desmontaje y limpieza de pantalanes flotantes</cbc:Name>
+        <cac:BudgetAmount><cbc:TotalAmount currencyID="EUR">90500</cbc:TotalAmount><cbc:TaxExclusiveAmount currencyID="EUR">74793.39</cbc:TaxExclusiveAmount></cac:BudgetAmount>
+        <cac:RequiredCommodityClassification><cbc:ItemClassificationCode>90920000</cbc:ItemClassificationCode></cac:RequiredCommodityClassification>
+      </cac:ProcurementProject>
+      <cac:TenderingProcess>
+        <cac:TenderSubmissionDeadlinePeriod><cbc:EndDate>2026-12-24</cbc:EndDate><cbc:EndTime>23:59:00</cbc:EndTime></cac:TenderSubmissionDeadlinePeriod>
+      </cac:TenderingProcess>
+    </cac-place-ext:ContractFolderStatus>
+  </entry>
+
+  <entry>
+    <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/9000003</id>
+    <link href="https://example.invalid/3"/>
+    <title>Reflote, puesta en seco y retirada de embarcaciones</title>
+    <updated>2026-12-11T08:00:00+01:00</updated>
+    <cac-place-ext:ContractFolderStatus>
+      <cbc:ContractFolderID>ALG-1</cbc:ContractFolderID>
+      <cbc-place-ext:ContractFolderStatusCode>PUB</cbc-place-ext:ContractFolderStatusCode>
+      <cac-place-ext:LocatedContractingParty><cac:Party><cac:PartyName><cbc:Name>Presidencia de la Autoridad Portuaria de la Bahía de Algeciras</cbc:Name></cac:PartyName>
+        <cac:PostalAddress><cbc:CityName>Algeciras</cbc:CityName><cbc:PostalZone>11207</cbc:PostalZone></cac:PostalAddress></cac:Party></cac-place-ext:LocatedContractingParty>
+      <cac:ProcurementProject><cbc:Name>Reflote, puesta en seco y retirada de embarcaciones</cbc:Name>
+        <cac:RequiredCommodityClassification><cbc:ItemClassificationCode>63726000</cbc:ItemClassificationCode></cac:RequiredCommodityClassification>
+        <cac:RealizedLocation><cbc:CountrySubentityCode>ES612</cbc:CountrySubentityCode></cac:RealizedLocation></cac:ProcurementProject>
+      <cac:TenderingProcess><cac:TenderSubmissionDeadlinePeriod><cbc:EndDate>2027-01-11</cbc:EndDate></cac:TenderSubmissionDeadlinePeriod></cac:TenderingProcess>
+    </cac-place-ext:ContractFolderStatus>
+  </entry>
+
+  <entry>
+    <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/9000004</id>
+    <link href="https://example.invalid/4"/>
+    <title>Suministro de licencias de Microsoft Office 365</title>
+    <updated>2026-12-11T08:00:00+01:00</updated>
+    <cac-place-ext:ContractFolderStatus>
+      <cbc:ContractFolderID>APC-IT</cbc:ContractFolderID>
+      <cbc-place-ext:ContractFolderStatusCode>PUB</cbc-place-ext:ContractFolderStatusCode>
+      <cac-place-ext:LocatedContractingParty><cac:Party><cac:PartyName><cbc:Name>Autoridad Portuaria de Cartagena</cbc:Name></cac:PartyName>
+        <cac:PostalAddress><cbc:CityName>Cartagena</cbc:CityName><cbc:PostalZone>30201</cbc:PostalZone></cac:PostalAddress></cac:Party></cac-place-ext:LocatedContractingParty>
+      <cac:ProcurementProject><cbc:Name>Suministro de licencias de Microsoft Office 365</cbc:Name>
+        <cac:RequiredCommodityClassification><cbc:ItemClassificationCode>48000000</cbc:ItemClassificationCode></cac:RequiredCommodityClassification></cac:ProcurementProject>
+    </cac-place-ext:ContractFolderStatus>
+  </entry>
+
+  <entry>
+    <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/9000005</id>
+    <link href="https://example.invalid/5"/>
+    <title>Retirada de embarcaciones hundidas en el puerto de Mazarrón</title>
+    <updated>2026-12-09T08:00:00+01:00</updated>
+    <cac-place-ext:ContractFolderStatus>
+      <cbc:ContractFolderID>LP-2026-7</cbc:ContractFolderID>
+      <cbc-place-ext:ContractFolderStatusCode>EV</cbc-place-ext:ContractFolderStatusCode>
+      <cac-place-ext:LocatedContractingParty><cac:Party><cac:PartyName><cbc:Name>Dirección General de Litoral y Puertos</cbc:Name></cac:PartyName>
+        <cac:PostalAddress><cbc:CityName>Murcia</cbc:CityName><cbc:PostalZone>30001</cbc:PostalZone></cac:PostalAddress></cac:Party></cac-place-ext:LocatedContractingParty>
+      <cac:ProcurementProject><cbc:Name>Retirada de embarcaciones hundidas en el puerto de Mazarrón</cbc:Name></cac:ProcurementProject>
+      <cac:TenderingProcess><cac:TenderSubmissionDeadlinePeriod><cbc:EndDate>2026-12-01</cbc:EndDate></cac:TenderSubmissionDeadlinePeriod></cac:TenderingProcess>
+    </cac-place-ext:ContractFolderStatus>
+  </entry>
+
+  <at:deleted-entry ref="https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/9000099" when="2026-12-11T10:00:00+01:00"/>
+
+  <entry>
+    <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/9000006</id>
+    <link href="https://example.invalid/6"/>
+    <title>Antigua: balizamiento de playas de Águilas</title>
+    <updated>2026-10-01T08:00:00+01:00</updated>
+  </entry>
+</feed>

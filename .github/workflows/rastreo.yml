@@ -1,0 +1,51 @@
+name: Rastreo diario de licitaciones
+
+on:
+  schedule:
+    # De lunes a viernes a las 05:20 UTC (06:20 en invierno / 07:20 en verano, hora de Madrid),
+    # antes de que el rastreador de Claude haga los estudios go/no-go.
+    - cron: "20 5 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      desde:
+        description: "Revisar desde esta fecha (AAAA-MM-DD). Vacío = desde la última ejecución"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rastreo
+  cancel-in-progress: false
+
+jobs:
+  rastreo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Descargar y filtrar licitaciones
+        run: |
+          if [ -n "${{ github.event.inputs.desde }}" ]; then
+            python3 rastreador.py --desde "${{ github.event.inputs.desde }}"
+          else
+            python3 rastreador.py
+          fi
+
+      - name: Guardar resultados en el repositorio
+        run: |
+          git config user.name "rastreador-navaxis"
+          git config user.email "rastreador@users.noreply.github.com"
+          git add -A datos pliegos NOVEDADES.md
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+          else
+            git commit -m "Rastreo $(date -u +%Y-%m-%d)"
+            git push
+          fi
