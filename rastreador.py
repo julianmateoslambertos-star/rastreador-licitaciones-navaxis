@@ -239,8 +239,20 @@ def recorrer_fuente(fuente: dict, desde: dt.datetime, max_paginas: int, fichero_
             print(f"  {fuente['nombre']}: tiempo agotado tras {paginas} páginas", file=sys.stderr)
             raise TiempoAgotado(f"revisión parcial: tiempo agotado tras {paginas} páginas")
         contenido = Path(fichero_prueba).read_bytes() if fichero_prueba else descargar(url)
-        entradas, siguiente = leer_entradas_atom(contenido)
+        try:
+            entradas, siguiente = leer_entradas_atom(contenido)
+        except ET.ParseError as e:
+            raise RuntimeError(f"respuesta no válida en la página {paginas + 1} ({len(contenido)} bytes): "
+                               f"{contenido[:200].decode('utf-8', 'replace')!r}") from e
         paginas += 1
+        if not entradas:
+            raise RuntimeError(f"página {paginas} sin licitaciones ({len(contenido)} bytes, siguiente={'sí' if siguiente else 'no'}): "
+                               f"{contenido[:200].decode('utf-8', 'replace')!r}")
+        if paginas == 1:
+            fechas = sorted(filter(None, (parse_fecha(e.get('actualizada')) for e in entradas)))
+            if fechas:
+                print(f"  {fuente['nombre']}: 1.ª página con {len(entradas)} entradas, del {fechas[0]:%d/%m %H:%M} al {fechas[-1]:%d/%m %H:%M}"
+                      f", enlace a la siguiente: {'sí' if siguiente else 'NO'}", file=sys.stderr)
         mas_antiguas = 0
         for en in entradas:
             act = parse_fecha(en.get("actualizada"))
@@ -251,6 +263,8 @@ def recorrer_fuente(fuente: dict, desde: dt.datetime, max_paginas: int, fichero_
             yield en
         if fichero_prueba or (entradas and mas_antiguas == len(entradas)):
             break
+        if not siguiente:
+            raise RuntimeError(f"la página {paginas} no enlaza con páginas anteriores y aún no se ha llegado a la fecha de inicio")
         url = siguiente
     print(f"  {fuente['nombre']}: {paginas} página(s) leídas", file=sys.stderr)
     if url and paginas >= max_paginas and not fichero_prueba:
