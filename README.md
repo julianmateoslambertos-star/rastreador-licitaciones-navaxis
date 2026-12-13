@@ -1,6 +1,6 @@
 # Rastreador de licitaciones — Navaxis Sub S.L.
 
-Cada día laborable, GitHub ejecuta `rastreador.py`, que:
+Cada día laborable, una **Raspberry Pi** de Navaxis ejecuta `rastreador.py` (la Plataforma de Contratación bloquea las conexiones desde GitHub; ver `raspberry/LEEME.md`). El programa:
 
 1. Descarga los **datos abiertos oficiales** de la Plataforma de Contratación del Sector Público (ficheros ATOM de sindicación):
    - licitaciones publicadas en la Plataforma (Estado, CARM, ayuntamientos, Autoridades Portuarias, CSIC, Costas, CHS, Armada…);
@@ -27,7 +27,7 @@ Edita `config.json` (se puede hacer desde la web de GitHub, con el lápiz):
 El filtro está pensado para **pasarse de largo antes que quedarse corto**: es mejor descartar a mano alguna licitación que perderse una.
 
 ## Ejecutar a mano
-Pestaña **Actions → Rastreo diario de licitaciones → Run workflow**. En "desde" puedes poner una fecha (AAAA-MM-DD) para revisar hacia atrás.
+Cambia el contenido de `.github/lanzar-rastreo.txt` (por ejemplo, con la fecha): la Raspberry lo detecta en menos de 15 minutos y lanza un rastreo.
 
 ## Qué no puede ver ningún rastreador
 - Contratos menores adjudicados sin anuncio previo (se publican después).
