@@ -240,5 +240,9 @@
   "estados_abiertos": [
     "PUB",
     "PRE"
-  ]
+  ],
+  "minutos_max_por_fuente": 50,
+  "minutos_max_total": 140,
+  "dias_max_menores": 7,
+  "max_paginas_menores": 150
 }

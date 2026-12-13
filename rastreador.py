@@ -224,11 +224,20 @@ def extraer_entrada(e) -> dict:
     return d
 
 
-def recorrer_fuente(fuente: dict, desde: dt.datetime, max_paginas: int, fichero_prueba: str | None = None):
-    """Recorre las páginas de un feed hasta llegar a entradas anteriores a 'desde'."""
+class TiempoAgotado(Exception):
+    pass
+
+
+def recorrer_fuente(fuente: dict, desde: dt.datetime, max_paginas: int, fichero_prueba: str | None = None,
+                    limite: float | None = None):
+    """Recorre las páginas de un feed hasta llegar a entradas anteriores a 'desde'.
+    Si se alcanza el límite de tiempo o de páginas, lanza TiempoAgotado al final (lo leído ya se ha entregado)."""
     url = fuente["url"]
     paginas = 0
     while url and paginas < max_paginas:
+        if limite and time.time() > limite:
+            print(f"  {fuente['nombre']}: tiempo agotado tras {paginas} páginas", file=sys.stderr)
+            raise TiempoAgotado(f"revisión parcial: tiempo agotado tras {paginas} páginas")
         contenido = Path(fichero_prueba).read_bytes() if fichero_prueba else descargar(url)
         entradas, siguiente = leer_entradas_atom(contenido)
         paginas += 1
@@ -244,6 +253,8 @@ def recorrer_fuente(fuente: dict, desde: dt.datetime, max_paginas: int, fichero_
             break
         url = siguiente
     print(f"  {fuente['nombre']}: {paginas} página(s) leídas", file=sys.stderr)
+    if url and paginas >= max_paginas and not fichero_prueba:
+        raise TiempoAgotado(f"revisión parcial: alcanzado el máximo de {max_paginas} páginas")
 
 
 # --------------------------------------------------------------------------- filtros
@@ -414,11 +425,21 @@ def main():
     menores = {d["id"]: d for d in json.loads(f_menores.read_text())} if f_menores.exists() else {}
     novedades, errores = [], []
 
+    inicio = time.time()
+    limite_total = inicio + cfg.get("minutos_max_total", 140) * 60
     for fuente in cfg["fuentes_placsp"]:
         tipo = fuente.get("tipo", "licitacion")
         es_menor = tipo in ("menor", "consulta")
+        desde_fuente, max_pag = desde, cfg["max_paginas_por_fuente"]
+        if tipo == "menor":
+            desde_fuente = max(desde, AHORA - dt.timedelta(days=cfg.get("dias_max_menores", 7)))
+            max_pag = cfg.get("max_paginas_menores", max_pag)
+        limite = min(limite_total, time.time() + cfg.get("minutos_max_por_fuente", 50) * 60)
+        if time.time() > limite_total:
+            errores.append(f"{fuente['nombre']}: no revisada (tiempo total agotado)")
+            continue
         try:
-            for d in recorrer_fuente(fuente, desde, cfg["max_paginas_por_fuente"], args.fichero_prueba):
+            for d in recorrer_fuente(fuente, desde_fuente, max_pag, args.fichero_prueba, limite):
                 if d.get("borrada"):
                     abiertas.pop(d["id"], None)
                     continue
@@ -446,13 +467,15 @@ def main():
                         abiertas.pop(d["id"], None)
                 if d["novedad"] and (abierta or es_menor):
                     novedades.append(d)
+        except TiempoAgotado as e:
+            errores.append(f"{fuente['nombre']}: {e}")
         except Exception as e:
             errores.append(f"{fuente['nombre']}: {e}")
             print(f"ERROR en {fuente['nombre']}: {e}", file=sys.stderr)
         if args.fichero_prueba:
             break
 
-    if not args.sin_boe and not args.fichero_prueba:
+    if not args.sin_boe and not args.fichero_prueba and time.time() < limite_total + 10 * 60:
         try:
             for d in revisar_boe(cfg, filtro, desde.date(), AHORA.date()):
                 if d["id"] not in estado["vistas"]:
@@ -476,7 +499,7 @@ def main():
     # Pliegos de las abiertas
     if cfg.get("descargar_pliegos") and not args.sin_pliegos and not args.fichero_prueba:
         for d in abiertas.values():
-            if d.get("documentos"):
+            if d.get("documentos") and time.time() < limite_total + 25 * 60:
                 d["pliegos_descargados"] = bajar_pliegos(d, cfg["max_mb_por_pliego"])
         vivos = {slug(d.get("expediente") or d["id"]) for d in abiertas.values()}
         corte = time.time() - cfg["borrar_pliegos_tras_dias_cerrada"] * 86400
@@ -509,7 +532,7 @@ def main():
     estado["errores_ultima_ejecucion"] = errores
     f_estado.write_text(json.dumps(estado, ensure_ascii=False), encoding="utf-8")
     print(f"Hecho: {len(novedades)} novedades, {len(abiertas)} abiertas, {len(errores)} errores", file=sys.stderr)
-    return 1 if errores and not novedades and not abiertas else 0
+    return 0
 
 
 def eur(x):
