@@ -39,7 +39,9 @@ RAIZ = Path(__file__).resolve().parent
 DATOS = RAIZ / "datos"
 PLIEGOS = RAIZ / "pliegos"
 MADRID = ZoneInfo("Europe/Madrid")
-UA = "NavaxisRastreadorLicitaciones/1.0 (uso de datos abiertos; contacto administracion@navaxis.es)"
+UA = "NavaxisRastreadorLicitaciones/1.1 (datos abiertos; +https://github.com/julianmateoslambertos-star/rastreador-licitaciones-navaxis)"
+PAUSA_PLACSP = 3  # segundos entre peticiones a la Plataforma
+_ultima_peticion = {"t": 0.0}
 AHORA = dt.datetime.now(MADRID)
 
 
@@ -82,16 +84,36 @@ def texto(el, *ruta):
     return cur.text.strip() if cur is not None and cur.text else None
 
 
+class Bloqueado(RuntimeError):
+    pass
+
+
 def descargar(url: str, intentos: int = 4, aceptar: str | None = None, timeout: int = 90) -> bytes:
+    """Descarga con reintentos. A la Plataforma de Contratación se le pide con pausa entre peticiones
+    y, si su cortafuegos (WAF) rechaza la petición, se espera y se reintenta pocas veces."""
+    es_placsp = "contrataciondel" in url
     ultimo = None
     for i in range(intentos):
+        if es_placsp:
+            espera = PAUSA_PLACSP - (time.time() - _ultima_peticion["t"])
+            if espera > 0:
+                time.sleep(espera)
+            _ultima_peticion["t"] = time.time()
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, **({"Accept": aceptar} if aceptar else {})})
             with urllib.request.urlopen(req, timeout=timeout) as r:
-                return r.read()
+                datos = r.read()
+            if es_placsp and b"Web Application Firewall" in datos[:600]:
+                ultimo = Bloqueado("el cortafuegos (WAF) de la Plataforma rechazó la petición")
+                print(f"  bloqueo del WAF en {url} (intento {i + 1}); esperando", file=sys.stderr)
+                time.sleep(60 * (i + 1))
+                continue
+            return datos
         except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
             ultimo = e
             time.sleep(3 * (i + 1))
+    if isinstance(ultimo, Bloqueado):
+        raise Bloqueado(f"{ultimo} ({url})")
     raise RuntimeError(f"No se pudo descargar {url}: {ultimo}")
 
 
@@ -226,6 +248,52 @@ def extraer_entrada(e) -> dict:
 
 class TiempoAgotado(Exception):
     pass
+
+
+def meses_entre(desde: dt.datetime, hasta: dt.datetime):
+    y, m = desde.year, desde.month
+    while (y, m) <= (hasta.year, hasta.month):
+        yield f"{y:04d}{m:02d}"
+        y, m = (y + 1, 1) if m == 12 else (y, m + 1)
+
+
+def entradas_zip_mensual(fuente: dict, desde: dt.datetime):
+    """Lee el fichero mensual comprimido (publicado por Hacienda para descargas masivas)."""
+    import tempfile
+    import zipfile
+    for mes in meses_entre(desde, AHORA):
+        url = fuente["url"].replace(".atom", f"_{mes}.zip")
+        print(f"  {fuente['nombre']}: descargando fichero mensual {mes}", file=sys.stderr)
+        datos = descargar(url, intentos=3, timeout=600)
+        with tempfile.TemporaryFile() as tmp:
+            tmp.write(datos)
+            del datos
+            tmp.seek(0)
+            with zipfile.ZipFile(tmp) as z:
+                nombres = [n for n in z.namelist() if n.endswith(".atom")]
+                for n in nombres:
+                    entradas, _ = leer_entradas_atom(z.read(n))
+                    for en in entradas:
+                        act = parse_fecha(en.get("actualizada"))
+                        if act and act < desde:
+                            continue
+                        en["fuente"] = fuente["nombre"]
+                        yield en
+                print(f"  {fuente['nombre']}: {mes} leído ({len(nombres)} ficheros)", file=sys.stderr)
+
+
+def entradas_fuente(fuente: dict, desde: dt.datetime, max_paginas: int, fichero_prueba: str | None, limite: float | None,
+                    dias_para_zip: int = 2):
+    """Si hay que mirar más de 'dias_para_zip' días atrás, usa los ficheros mensuales (pocas descargas)
+    y solo pide en directo las páginas de hoy y ayer."""
+    if fichero_prueba:
+        yield from recorrer_fuente(fuente, desde, max_paginas, fichero_prueba, limite)
+        return
+    inicio_vivo = desde
+    if AHORA - desde > dt.timedelta(days=dias_para_zip):
+        yield from entradas_zip_mensual(fuente, desde)
+        inicio_vivo = max(desde, (AHORA - dt.timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0))
+    yield from recorrer_fuente(fuente, inicio_vivo, max_paginas, None, limite)
 
 
 def recorrer_fuente(fuente: dict, desde: dt.datetime, max_paginas: int, fichero_prueba: str | None = None,
@@ -452,10 +520,11 @@ def main():
         if time.time() > limite_total:
             errores.append(f"{fuente['nombre']}: no revisada (tiempo total agotado)")
             continue
+        mejores, borradas = {}, {}
         try:
-            for d in recorrer_fuente(fuente, desde_fuente, max_pag, args.fichero_prueba, limite):
+            for d in entradas_fuente(fuente, desde_fuente, max_pag, args.fichero_prueba, limite):
                 if d.get("borrada"):
-                    abiertas.pop(d["id"], None)
+                    borradas[d["id"]] = d.get("actualizada") or ""
                     continue
                 s = filtro.sector(d)
                 if not s:
@@ -464,6 +533,19 @@ def main():
                 if not z:
                     continue
                 d["motivo_sector"], d["motivo_zona"] = s, z
+                if d["id"] not in mejores or (d.get("actualizada") or "") > (mejores[d["id"]].get("actualizada") or ""):
+                    mejores[d["id"]] = d
+        except TiempoAgotado as e:
+            errores.append(f"{fuente['nombre']}: {e}")
+        except Exception as e:
+            errores.append(f"{fuente['nombre']}: {e}")
+            print(f"ERROR en {fuente['nombre']}: {e}", file=sys.stderr)
+        for k, cuando in borradas.items():
+            if k not in mejores or cuando >= (mejores[k].get("actualizada") or ""):
+                mejores.pop(k, None)
+                abiertas.pop(k, None)
+        if True:
+            for d in mejores.values():
                 d["contrato_menor"] = tipo == "menor"
                 d["consulta_preliminar"] = tipo == "consulta"
                 previa = estado["vistas"].get(d["id"])
@@ -481,11 +563,6 @@ def main():
                         abiertas.pop(d["id"], None)
                 if d["novedad"] and (abierta or es_menor):
                     novedades.append(d)
-        except TiempoAgotado as e:
-            errores.append(f"{fuente['nombre']}: {e}")
-        except Exception as e:
-            errores.append(f"{fuente['nombre']}: {e}")
-            print(f"ERROR en {fuente['nombre']}: {e}", file=sys.stderr)
         if args.fichero_prueba:
             break
 
