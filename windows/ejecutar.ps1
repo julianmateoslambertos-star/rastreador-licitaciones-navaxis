@@ -16,6 +16,9 @@ $Log     = Join-Path $Conf "rastreador.log"
 $PyFile  = Join-Path $Conf "python.txt"
 $Hoy     = Get-Date -Format "yyyy-MM-dd"
 $env:PYTHONUTF8 = "1"
+# Leer en UTF-8 lo que escribe Python, para que los acentos salgan bien en el registro
+try { [Console]::OutputEncoding = [Text.Encoding]::UTF8 } catch {}
+$OutputEncoding = [Text.Encoding]::UTF8
 $env:GIT_TERMINAL_PROMPT = "0"
 
 function Log($t) { "[{0}] {1}" -f (Get-Date -Format "yyyy-MM-dd HH:mm:ss"), $t | Out-File -FilePath $Log -Append -Encoding utf8 }

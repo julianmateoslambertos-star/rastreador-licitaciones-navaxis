@@ -20,17 +20,29 @@ if (-not (Get-Command git -ErrorAction SilentlyContinue)) {
   winget install --id Git.Git -e --silent --accept-source-agreements --accept-package-agreements | Out-Null
   RecargarPath
 }
-$py = $null
-if (Get-Command py -ErrorAction SilentlyContinue) { $py = (& py -3 -c "import sys;print(sys.executable)" 2>$null) }
-if (-not $py -and (Get-Command python -ErrorAction SilentlyContinue)) {
-  $py = (& python -c "import sys;print(sys.executable)" 2>$null)
-  if ($py -like "*WindowsApps*") { $py = $null }   # el acceso directo de la Microsoft Store no es Python de verdad
+# Buscar Python sin que un error corte el instalador (con "Stop", Windows PowerShell 5.1
+# convierte en error fatal lo que escribe el acceso directo de la Microsoft Store)
+function BuscarPython {
+  $ErrorActionPreference = "Continue"
+  $r = $null
+  if (Get-Command py -ErrorAction SilentlyContinue) {
+    try { $r = (& py -3 -c "import sys;print(sys.executable)" 2>$null) } catch { $r = $null }
+  }
+  if (-not $r) {
+    $cmd = Get-Command python -ErrorAction SilentlyContinue
+    if ($cmd -and $cmd.Source -notlike "*WindowsApps*") {   # el acceso directo de la Microsoft Store no es Python de verdad
+      try { $r = (& python -c "import sys;print(sys.executable)" 2>$null) } catch { $r = $null }
+    }
+  }
+  if ($r -like "*WindowsApps*") { $r = $null }
+  return $r
 }
+$py = BuscarPython
 if (-not $py) {
   Write-Host "Instalando Python 3.12 (puede pedir permiso a Windows)..."
   winget install --id Python.Python.3.12 -e --silent --accept-source-agreements --accept-package-agreements | Out-Null
   RecargarPath
-  $py = (& py -3 -c "import sys;print(sys.executable)" 2>$null)
+  $py = BuscarPython
 }
 if (-not (Get-Command git -ErrorAction SilentlyContinue) -or -not $py) {
   Write-Host "No se han podido instalar Git o Python. Cierra PowerShell, ábrelo de nuevo y vuelve a pegar el comando." -ForegroundColor Red
