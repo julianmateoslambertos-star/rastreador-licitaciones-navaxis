@@ -49,7 +49,7 @@ else
   git -c http.extraHeader="Authorization: Basic $AUTH" clone -q "$REPO_URL" "$REPO_DIR"
 fi
 git -C "$REPO_DIR" config user.name "rastreador-navaxis (Raspberry Pi)"
-git -C "$REPO_DIR" config user.email "rastreador@users.noreply.github.com"
+git -C "$REPO_DIR" config user.email "julianmateoslambertos-star@users.noreply.github.com"
 chmod +x "$REPO_DIR/raspberry/ejecutar.sh"
 
 # Comprobar que el permiso deja escribir
