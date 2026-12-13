@@ -399,7 +399,10 @@ def main():
     f_estado = DATOS / "estado.json"
     estado = json.loads(f_estado.read_text()) if f_estado.exists() else {"vistas": {}}
     if args.desde:
-        desde = dt.datetime.fromisoformat(args.desde).replace(tzinfo=MADRID)
+        m = re.search(r"(\d{4})-(\d{1,2})-(\d{1,2})", args.desde)
+        if not m:
+            sys.exit(f"Fecha 'desde' no válida: {args.desde!r}. Usa el formato AAAA-MM-DD, por ejemplo 2026-11-13")
+        desde = dt.datetime(int(m[1]), int(m[2]), int(m[3]), tzinfo=MADRID)
     elif estado.get("ultima_ejecucion"):
         desde = dt.datetime.fromisoformat(estado["ultima_ejecucion"]) - dt.timedelta(hours=cfg["margen_horas_solape"])
     else:
