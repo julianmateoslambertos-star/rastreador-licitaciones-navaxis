@@ -1,6 +1,10 @@
-# Rastreo de licitaciones Navaxis — 14/12/2026 00:14
+# Rastreo de licitaciones Navaxis — 14/12/2026 06:22
 
-Revisado desde 13/12/2026 12:00. Novedades: **0**. Abiertas del sector en zona: **24**.
+Revisado desde 13/12/2026 12:14. Novedades: **0**. Abiertas del sector en zona: **24**.
+
+## ⚠ Fuentes con error
+
+- PLACSP - Perfiles de contratante (licitaciones): IncompleteRead(1496153 bytes read)
 
 ## Novedades
 
