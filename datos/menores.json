@@ -1,5 +1,573 @@
 [
  {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21126025",
+  "titulo": "Contrato Menor de Suministro empresa AVENTURA MÁXIMA S.L CIF: B04789871 para el suministro del material y actuaciones necesarias para la ejecución de la asistencia económica para la rehabilitación y mantenimiento de la red de senderos municipales, para el acondicionamiento y mejoras del sendero Sierro por la Era del Violín SL-A 13 BI: 8264,47 IVA ( 21% ) 1.735,56 € Total 10.000 €.",
+  "resumen": "Id licitación: 222/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Sierro; Importe: 8264.47 EUR; Estado: RES",
+  "actualizada": "2026-12-15T20:07:59.584+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JaFuPgKxM3NQFSeKCRun4Q%3D%3D",
+  "expediente": "222/2026",
+  "estado": "RES",
+  "organo": "Alcaldía del Ayuntamiento de Sierro",
+  "organos_jerarquia": [
+   "Alcaldía del Ayuntamiento de Sierro",
+   "Sierro",
+   "Ayuntamientos",
+   "Almería",
+   "Andalucía",
+   "ENTIDADES LOCALES",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Sierro",
+  "organo_cp": "04878",
+  "objeto": "Contrato Menor de Suministro empresa AVENTURA MÁXIMA S.L CIF: B04789871 para el suministro del material y actuaciones necesarias para la ejecución de la asistencia económica para la rehabilitación y mantenimiento de la red de senderos municipales, para el acondicionamiento y mejoras del sendero Sierro por la Era del Violín SL-A 13 BI: 8264,47 IVA ( 21% ) 1.735,56 € Total 10.000 €.",
+  "tipo_contrato": "1",
+  "valor_estimado": 10000.0,
+  "presupuesto_con_iva": 10000.0,
+  "presupuesto_sin_iva": 8264.47,
+  "duracion": "6 MON",
+  "cpv": [
+   "34928471",
+   "50000000"
+  ],
+  "nuts": [
+   "ES611"
+  ],
+  "lugar": [
+   "Almería"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "CPV 34928471 (Mobiliario de playa / balizamiento)"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21126645",
+  "titulo": "Servicio de impresión, ensobrado, suministro y distribución mediante buzoneo de comunicaciones informativas dirigidas a los residentes de los barrios de Vistalegre y El Infante Juan Manuel.",
+  "resumen": "Id licitación: 22/2026; Órgano de Contratación: Consejo de Administración de Urbanizadora Municipal, S.A. (URBAMUSA); Importe: 8000 EUR; Estado: RES",
+  "actualizada": "2026-12-15T13:41:13.671+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JdHU6Fq4jjIadbH3CysQuQ%3D%3D",
+  "expediente": "22/2026",
+  "estado": "RES",
+  "organo": "Consejo de Administración de Urbanizadora Municipal, S.A. (URBAMUSA)",
+  "organos_jerarquia": [
+   "Consejo de Administración de Urbanizadora Municipal, S.A. (URBAMUSA)",
+   "Urbanizadora Municipal, S.A.",
+   "Murcia",
+   "Región de Murcia",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Murcia",
+  "organo_cp": "30001",
+  "objeto": "Servicio de impresión, ensobrado, suministro y distribución mediante buzoneo de comunicaciones informativas dirigidas a los residentes de los barrios de Vistalegre y El Infante Juan Manuel.",
+  "tipo_contrato": "2",
+  "valor_estimado": null,
+  "presupuesto_con_iva": 9680.0,
+  "presupuesto_sin_iva": 8000.0,
+  "duracion": "14 DAY",
+  "cpv": [],
+  "nuts": [
+   "ES620"
+  ],
+  "lugar": [
+   "Murcia"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: buzo"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21126657",
+  "titulo": "suministros para parque bomberos buceo",
+  "resumen": "Id licitación: M SE 2026/0263; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Alicante; Importe: 10212.5 EUR; Estado: RES",
+  "actualizada": "2026-12-15T13:39:11.900+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=eh9cxqeKPD4zjChw4z%2FXvw%3D%3D",
+  "expediente": "M SE 2026/0263",
+  "estado": "RES",
+  "organo": "Junta de Gobierno Local del Ayuntamiento de Alicante",
+  "organos_jerarquia": [
+   "Junta de Gobierno Local del Ayuntamiento de Alicante",
+   "Alicante/Alacant",
+   "Ayuntamientos",
+   "Alicante",
+   "Comunidad Valenciana",
+   "ENTIDADES LOCALES",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Alicante",
+  "organo_cp": "03002",
+  "objeto": "suministros para parque bomberos buceo",
+  "tipo_contrato": "1",
+  "valor_estimado": 10212.5,
+  "presupuesto_con_iva": 12357.13,
+  "presupuesto_sin_iva": 10212.5,
+  "duracion": "1 DAY",
+  "cpv": [
+   "35111000"
+  ],
+  "nuts": [
+   "ES300",
+   "ES521"
+  ],
+  "lugar": [],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: buceo"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21126733",
+  "titulo": "Suministro e instalación de elementos de señalización e interpretación en la Ciclosenda del Tajo”, dentro del Proyecto 0362_CICLOSEND_SUR_DOS_6_E, cofinanciado por la Unión Europea a través del Programa Interreg VI-A España-Portugal (POCTEP).",
+  "resumen": "Id licitación: 1126.1092Z; Órgano de Contratación: Presidencia de la Diputación Provincial de Cáceres; Importe: 12181.82 EUR; Estado: RES",
+  "actualizada": "2026-12-15T13:27:07.429+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vued15pqcsy5HQrHoP3G5A%3D%3D",
+  "expediente": "1126.1092Z",
+  "estado": "RES",
+  "organo": "Presidencia de la Diputación Provincial de Cáceres",
+  "organos_jerarquia": [
+   "Presidencia de la Diputación Provincial de Cáceres",
+   "Diputación Provincial de Cáceres",
+   "Cáceres",
+   "Extremadura",
+   "ENTIDADES LOCALES",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Cáceres",
+  "organo_cp": "10071",
+  "objeto": "Suministro e instalación de elementos de señalización e interpretación en la Ciclosenda del Tajo”, dentro del Proyecto 0362_CICLOSEND_SUR_DOS_6_E, cofinanciado por la Unión Europea a través del Programa Interreg VI-A España-Portugal (POCTEP).",
+  "tipo_contrato": "1",
+  "valor_estimado": 12181.82,
+  "presupuesto_con_iva": 14740.0,
+  "presupuesto_sin_iva": 12181.82,
+  "cpv": [
+   "34928471"
+  ],
+  "nuts": [
+   "ES415",
+   "ES432"
+  ],
+  "lugar": [],
+  "lotes": [],
+  "procedimiento": "6",
+  "fin_plazo": "2026-12-11T10:00:00",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "CPV 34928471 (Mobiliario de playa / balizamiento)"
+  ],
+  "motivo_zona": "municipio citado (la union)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21127247",
+  "titulo": "Instalación, montaje y cableado de kit portero automático en la entrada peatonal del parque de Ibi.",
+  "resumen": "Id licitación: 3587/2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 1524.75 EUR; Estado: RES",
+  "actualizada": "2026-12-15T11:53:52.919+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=e8eY2hqlze9%2BF6L2uCfUWg%3D%3D",
+  "expediente": "3587/2026",
+  "estado": "RES",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Instalación, montaje y cableado de kit portero automático en la entrada peatonal del parque de Ibi.",
+  "tipo_contrato": "2",
+  "valor_estimado": 1524.75,
+  "presupuesto_con_iva": 1844.95,
+  "presupuesto_sin_iva": 1524.75,
+  "duracion": "2 DAY",
+  "cpv": [],
+  "nuts": [
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21127748",
+  "titulo": "Adquisición termo eléctrico vestuarios 1ª planta Parque Orihuela",
+  "resumen": "Id licitación: 3845/2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 790.8 EUR; Estado: RES",
+  "actualizada": "2026-12-15T09:51:20.484+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YoNoCv6glKoS7pcxhTeWOg%3D%3D",
+  "expediente": "3845/2026",
+  "estado": "RES",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Adquisición termo eléctrico vestuarios 1ª planta Parque Orihuela",
+  "tipo_contrato": "1",
+  "valor_estimado": 790.8,
+  "presupuesto_con_iva": 956.87,
+  "presupuesto_sin_iva": 790.8,
+  "duracion": "1 DAY",
+  "cpv": [],
+  "nuts": [
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21127831",
+  "titulo": "Suministro 15 señales de riesgo de tropiezo para el Departamento de Prevención",
+  "resumen": "Id licitación: 2744/2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 35.25 EUR; Estado: RES",
+  "actualizada": "2026-12-15T09:34:48.104+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3%2FD697oh8fMeC9GJQOEBkQ%3D%3D",
+  "expediente": "2744/2026",
+  "estado": "RES",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Suministro 15 señales de riesgo de tropiezo para el Departamento de Prevención",
+  "tipo_contrato": "1",
+  "valor_estimado": 35.25,
+  "presupuesto_con_iva": 42.65,
+  "presupuesto_sin_iva": 35.25,
+  "duracion": "1 DAY",
+  "cpv": [],
+  "nuts": [
+   "ES521",
+   "ES620"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21127851",
+  "titulo": "Adaptado 13/7, polos para conexión vehículos Remolque, 5 unidades.",
+  "resumen": "Id licitación: 2026032000507; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Murcia; Importe: 19.08 EUR; Estado: RES",
+  "actualizada": "2026-12-15T09:30:34.777+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=745cfrEgZAvECtSnloz%2BZQ%3D%3D",
+  "expediente": "2026032000507",
+  "estado": "RES",
+  "organo": "Junta de Gobierno del Ayuntamiento de Murcia",
+  "organos_jerarquia": [
+   "Junta de Gobierno del Ayuntamiento de Murcia",
+   "Murcia",
+   "Ayuntamientos",
+   "Región de Murcia",
+   "ENTIDADES LOCALES",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Murcia",
+  "organo_cp": "30004",
+  "objeto": "Adaptado 13/7, polos para conexión vehículos Remolque, 5 unidades.",
+  "tipo_contrato": "1",
+  "valor_estimado": 25.0,
+  "presupuesto_con_iva": 23.09,
+  "presupuesto_sin_iva": 19.08,
+  "duracion": "5 DAY",
+  "cpv": [
+   "34220000"
+  ],
+  "nuts": [
+   "ES620"
+  ],
+  "lugar": [
+   "Murcia"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: remolque"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21128120",
+  "titulo": "Servicio 3 líneas infinity Business Voz/Datos para vehículo comunicaciones del 22/09/2026 al\n21/10/2026.",
+  "resumen": "Id licitación: 3663/2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 75 EUR; Estado: RES",
+  "actualizada": "2026-12-15T07:18:14.270+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8XCUgDfZMv3LIx6q1oPaMg%3D%3D",
+  "expediente": "3663/2026",
+  "estado": "RES",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Servicio 3 líneas infinity Business Voz/Datos para vehículo comunicaciones del 22/09/2026 al\n21/10/2026.",
+  "tipo_contrato": "2",
+  "valor_estimado": 75.0,
+  "presupuesto_con_iva": 90.75,
+  "presupuesto_sin_iva": 75.0,
+  "cpv": [],
+  "nuts": [
+   "ES300",
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21115319",
+  "titulo": "Suministro e instalación de cartelería, señalética y vinilos protectores en el Edificio del Área de Economía",
+  "resumen": "Id licitación: AYAL-01060/MEN2026000464; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Almería; Importe: 14840 EUR; Estado: RES",
+  "actualizada": "2026-12-14T13:13:56.340+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tefqFG0tFeLgL1BHd3qjQA%3D%3D",
+  "expediente": "AYAL-01060/MEN2026000464",
+  "estado": "RES",
+  "organo": "Junta de Gobierno del Ayuntamiento de Almería",
+  "organos_jerarquia": [
+   "Junta de Gobierno del Ayuntamiento de Almería",
+   "Almería",
+   "Ayuntamientos",
+   "Almería",
+   "Andalucía",
+   "ENTIDADES LOCALES",
+   "Sector Público"
+  ],
+  "organo_ciudad": "Almería",
+  "organo_cp": "04003",
+  "objeto": "Suministro e instalación de cartelería, señalética y vinilos protectores en el Edificio del Área de Economía",
+  "tipo_contrato": "1",
+  "valor_estimado": 14840.0,
+  "presupuesto_con_iva": 17956.4,
+  "presupuesto_sin_iva": 14840.0,
+  "duracion": "30 DAY",
+  "cpv": [
+   "34928470",
+   "44423450"
+  ],
+  "nuts": [
+   "ES",
+   "ES611"
+  ],
+  "lugar": [
+   "Almería"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "fin_plazo": "2026-11-23T23:59:00",
+  "documentos": [
+   {
+    "tipo": "PCAP",
+    "nombre": "7 INVITACION Y ANEXOS firmada.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=0Hje04hMgA%2B35mcF8K8KUDoEoHX7xfATZ8ZLZo7W1xHYUq42v5ACGN8IN/9DCvnXtHZeIzJfnBWL2arCu6KvI1I8ZdIhQQB1lEs4HTPNJZ97QB3HKyQaFUExmUVQCerk"
+   },
+   {
+    "tipo": "PPT",
+    "nombre": "6 INFORME_DE_NECESIDAD DEFINITIVO.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=RcBxEN0CYMnR2ACu8yIGrqk5D%2BPSrBsrAXLhJmByECga0KPNLgz7wwL9s0E5Y%2Bhl8ydUm4TXCUMVVWpHFRThtqcIjDYBpaB5%2Bl3FmeBEt4O1aXEvq3KHa/AEHgtDrQw0"
+   },
+   {
+    "tipo": "OTRO",
+    "nombre": "5 ANEXO I  CARACTERISTICAS SENALETICA.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=SgcKTAZPtM18WgsVIyZ2h%2By6cqJVYqJflxowqhfj5G4zhxTpz0naKt4bNSf3jXN1KN4twN8aovvOjf5XQgt3LmAtEiESa%2BxTphmNtmVVm7eHAj0WEJrB5sP7amrh2jBD"
+   }
+  ],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "CPV 34928470 (Mobiliario de playa / balizamiento)"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21116291",
+  "titulo": "Servicio de mantenimiento equipos multifunción Ricoh de los diferentes parques, periodo del\n01/07/2026 al 30/09/2026.",
+  "resumen": "Id licitación: 3678/2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 731.72 EUR; Estado: RES",
+  "actualizada": "2026-12-14T09:53:09.554+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pev5kAEWXlUIYE3ZiZ%2BxmQ%3D%3D",
+  "expediente": "3678/2026",
+  "estado": "RES",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Servicio de mantenimiento equipos multifunción Ricoh de los diferentes parques, periodo del\n01/07/2026 al 30/09/2026.",
+  "tipo_contrato": "2",
+  "valor_estimado": 731.72,
+  "presupuesto_con_iva": 885.38,
+  "presupuesto_sin_iva": 731.72,
+  "cpv": [],
+  "nuts": [
+   "ES511",
+   "ES521"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21116617",
+  "titulo": "Servicio de emisión de certificados electrónicos de empleado público y los gastos de envío asociados.",
+  "resumen": "Id licitación: 3472/2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 44.15 EUR; Estado: RES",
+  "actualizada": "2026-12-14T07:13:37.794+01:00",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aRNmoYLYzp8Xhk1FZxEyvw%3D%3D",
+  "expediente": "3472/2026",
+  "estado": "RES",
+  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+  "organos_jerarquia": [
+   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
+   "Diputación Provincial de Alicante",
+   "Comunidad Valenciana",
+   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
+   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
+   "Sector Público"
+  ],
+  "organo_ciudad": "San Vicente del Raspeig",
+  "organo_cp": "03690",
+  "objeto": "Servicio de emisión de certificados electrónicos de empleado público y los gastos de envío asociados.",
+  "tipo_contrato": "2",
+  "valor_estimado": 44.15,
+  "presupuesto_con_iva": 53.42,
+  "presupuesto_sin_iva": 44.15,
+  "duracion": "1 DAY",
+  "cpv": [],
+  "nuts": [
+   "ES521",
+   "ES523"
+  ],
+  "lugar": [
+   "Alicante/Alacant"
+  ],
+  "lotes": [],
+  "procedimiento": "6",
+  "documentos": [],
+  "fuente": "PLACSP - Contratos menores",
+  "motivo_sector": [
+   "palabras: salvamento"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": true,
+  "consulta_preliminar": false,
+  "novedad": "nueva"
+ },
+ {
   "id": "https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21102904",
   "titulo": "Suministro de una báscula con estabilizador para usar en campañas oceanográficas con destino al Centro Oceanográfico de Murcia en el marco del proyecto DEMLEV.",
   "resumen": "Id licitación: 070505 2026kqy00043; Órgano de Contratación: Gerencias de los Institutos de la Agencia Estatal Consejo Superior de Investigaciones Científicas; Importe: 6470 EUR; Estado: RES",
