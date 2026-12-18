@@ -1,104 +1,5 @@
 [
  {
-  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957576",
-  "titulo": "Suministro y colocación de material de cristalería y suministro de maderas, vallas y elementos de herrería y aluminio para instalaciones, edificios e infraestructuras del Ayuntamiento de Roquetas de Mar.",
-  "resumen": "Id licitación: 15/26.-Suministro; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Roquetas de Mar; Importe: 429752.07 EUR; Estado: PUB",
-  "actualizada": "2026-11-20T08:57:54.633+01:00",
-  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WNhvk3kabAeHCIsjvJ3rhQ%3D%3D",
-  "expediente": "15/26.-Suministro",
-  "estado": "PUB",
-  "organo": "Junta de Gobierno del Ayuntamiento de Roquetas de Mar",
-  "organos_jerarquia": [
-   "Junta de Gobierno del Ayuntamiento de Roquetas de Mar",
-   "Roquetas de Mar",
-   "Ayuntamientos",
-   "Almería",
-   "Andalucía",
-   "ENTIDADES LOCALES",
-   "Sector Público"
-  ],
-  "organo_ciudad": "Roquetas de Mar",
-  "organo_cp": "04740",
-  "objeto": "Suministro y colocación de material de cristalería y suministro de maderas, vallas y elementos de herrería y aluminio para instalaciones, edificios e infraestructuras del Ayuntamiento de Roquetas de Mar.",
-  "tipo_contrato": "1",
-  "valor_estimado": 1031404.96,
-  "presupuesto_con_iva": 520000.0,
-  "presupuesto_sin_iva": 429752.07,
-  "duracion": "2 ANN",
-  "cpv": [
-   "03410000",
-   "34928200",
-   "44190000",
-   "44191000",
-   "44221100",
-   "45422000",
-   "45441000"
-  ],
-  "nuts": [
-   "ES611"
-  ],
-  "lugar": [
-   "Almería"
-  ],
-  "lotes": [
-   "Lote 1: Material de carpintería, maderas",
-   "Lote 2: Cristalería colocada",
-   "Lote 3: Vallas de madera",
-   "Lote 4: Vallas y elementos de herrería y aluminio"
-  ],
-  "procedimiento": "1",
-  "fin_plazo": "2026-12-17T23:59:00",
-  "documentos": [
-   {
-    "tipo": "PCAP",
-    "nombre": "PCAP.pdf",
-    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=NpZYHmSGcvL8oFJu10p/jgTQvNX1WBNrZ1EID9fgv0%2BCv822rPmVHHRw%2BHHu0J8JgWW%2BxXJJjlghYPjURSV8m9L2iXrNFpALH43BZahuSzZt/o8fNevwsujgRzaBbugn"
-   },
-   {
-    "tipo": "PPT",
-    "nombre": "PPT.pdf",
-    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=y%2BIs6uoEGO872R/dFi/46FHTEktZfwC4op3b30hAPVB9YeDjccacLZ0x2eHRmOaAy6I23BrJ8eKkQdftFiem4boHevMK/FFeUj%2BDilIHEZPVTD3T98KC0nSgQFM0q%2B5s"
-   },
-   {
-    "tipo": "OTRO",
-    "nombre": "Anexos al PCAP en formato editable.docx",
-    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=rfuiogpVtGveD9UchasP8CaHREliTptX6IXABmX5isec0pEwcPmMAp8FI2Z4q6OViJNqMlS1AC/hJ4LYlcYkm7WQWKzoIe/ae5f9W4ff75QZyAJWGsSt0OzTSTyw9JAs"
-   },
-   {
-    "tipo": "OTRO",
-    "nombre": "DEUC 15 26 SUM.zip",
-    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=qjSaYjKxYNXxYhXF61BOTfAw4XDlHH9RJKp9bZFUEYkl74o4wdJP%2BbgeChqypoSQCYK/6J18IwLaSxgiIvWxhtEi7m7WmUaXx5ltFHapO0f6CYyL7SIrUOBFfNf52ZqA"
-   },
-   {
-    "tipo": "OTRO",
-    "nombre": "OTRO",
-    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-3d19fd5c-d8fd-42c4-a99e-c2e4012402d7"
-   },
-   {
-    "tipo": "OTRO",
-    "nombre": "OTRO",
-    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-543c03b7-d6c0-44a4-853b-4f39e7f3109b"
-   }
-  ],
-  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
-  "motivo_sector": [
-   "CPV 34928200 (Mobiliario de playa / balizamiento)"
-  ],
-  "motivo_zona": "lugar de ejecución (NUTS)",
-  "contrato_menor": false,
-  "consulta_preliminar": false,
-  "novedad": "nueva",
-  "pliegos_descargados": [
-   "pliegos\\15-26.-suministro\\pcap-pcap.pdf",
-   "pliegos\\15-26.-suministro\\ppt-ppt.pdf",
-   "pliegos\\15-26.-suministro\\otro-anexos-al-pcap-en-formato-editable.docx",
-   "pliegos\\15-26.-suministro\\otro-deuc-15-26-sum.zip",
-   "pliegos\\15-26.-suministro\\otro-otro.pdf",
-   "pliegos\\15-26.-suministro\\otro-otro.pdf"
-  ],
-  "dias_habiles_restantes": 0
- },
- {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20777847",
   "titulo": "Servicio de mantenimiento integral con sustitución de equipos de electromedicina del Area VIII Mar Menor",
   "resumen": "Id licitación: CSE/9999/1101219896/26/PA; Órgano de Contratación: Servicio Murciano de Salud - Gerencia; Importe: 14409076.2 EUR; Estado: PUB",
@@ -224,7 +125,7 @@
    "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf",
    "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf"
   ],
-  "dias_habiles_restantes": 1
+  "dias_habiles_restantes": 0
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21061888",
@@ -300,7 +201,7 @@
    "pliegos\\pa-s-18-2026\\otro-otro.pdf",
    "pliegos\\pa-s-18-2026\\otro-otro.pdf"
   ],
-  "dias_habiles_restantes": 2
+  "dias_habiles_restantes": 1
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009187",
@@ -367,7 +268,7 @@
   "pliegos_descargados": [
    "pliegos\\20593-2026\\pcap-pcap.pdf"
   ],
-  "dias_habiles_restantes": 2
+  "dias_habiles_restantes": 1
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21061770",
@@ -461,7 +362,7 @@
    "pliegos\\38-26.-servicio\\otro-otro.pdf",
    "pliegos\\38-26.-servicio\\otro-otro.pdf"
   ],
-  "dias_habiles_restantes": 2
+  "dias_habiles_restantes": 1
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062086",
@@ -566,7 +467,7 @@
    "pliegos\\se2026-62\\otro-otro.pdf",
    "pliegos\\se2026-62\\otro-otro.pdf"
   ],
-  "dias_habiles_restantes": 3
+  "dias_habiles_restantes": 2
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21061636",
@@ -636,7 +537,7 @@
    "pliegos\\5100079988-servicio-andamiaje-buque\\ppt-especificaciontecnicasubcontratacion.pdf",
    "pliegos\\5100079988-servicio-andamiaje-buque\\otro-anexos.zip"
   ],
-  "dias_habiles_restantes": 4
+  "dias_habiles_restantes": 3
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088947",
@@ -737,7 +638,7 @@
    "pliegos\\10563-2026\\otro-otro.pdf",
    "pliegos\\10563-2026\\otro-otro.pdf"
   ],
-  "dias_habiles_restantes": 4
+  "dias_habiles_restantes": 3
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009817",
@@ -842,7 +743,7 @@
    "pliegos\\se2026-55\\otro-otro.pdf",
    "pliegos\\se2026-55\\otro-otro.pdf"
   ],
-  "dias_habiles_restantes": 5
+  "dias_habiles_restantes": 4
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062339",
@@ -928,7 +829,7 @@
    "pliegos\\4-tur-26\\otro-otro.pdf",
    "pliegos\\4-tur-26\\otro-otro.pdf"
   ],
-  "dias_habiles_restantes": 6
+  "dias_habiles_restantes": 5
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21087794",
@@ -1057,7 +958,7 @@
    "pliegos\\2026-d22240-006-212-00005\\otro-anexo-ia-informacion-importante.docx",
    "pliegos\\2026-d22240-006-212-00005\\otro-anexo-iii-contenido-sobre.docx"
   ],
-  "dias_habiles_restantes": 7
+  "dias_habiles_restantes": 6
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062272",
@@ -1187,7 +1088,7 @@
    "pliegos\\4726-2026\\otro-tabla-salarial_mojacar_2025-2026.pdf",
    "pliegos\\4726-2026\\otro-otro.pdf"
   ],
-  "dias_habiles_restantes": 12
+  "dias_habiles_restantes": 11
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21111300",
@@ -1270,7 +1171,7 @@
    "pliegos\\35705-27\\otro-otro.pdf",
    "pliegos\\35705-27\\otro-otro.pdf"
   ],
-  "dias_habiles_restantes": 16
+  "dias_habiles_restantes": 15
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062683",
@@ -1360,7 +1261,7 @@
    "pliegos\\116-26\\otro-otro.pdf",
    "pliegos\\116-26\\otro-otro.pdf"
   ],
-  "dias_habiles_restantes": 17
+  "dias_habiles_restantes": 16
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008374",
@@ -1452,7 +1353,7 @@
    "pliegos\\35731-27\\otro-otro.pdf",
    "pliegos\\35731-27\\otro-otro.pdf"
   ],
-  "dias_habiles_restantes": 17
+  "dias_habiles_restantes": 16
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21025404",
@@ -1522,7 +1423,7 @@
    "pliegos\\em26-961\\ppt-01-ppt-varada-guardamar-carenal.pdf",
    "pliegos\\em26-961\\otro-01-anexos.xlsx"
   ],
-  "dias_habiles_restantes": 17
+  "dias_habiles_restantes": 16
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098218",
@@ -1585,7 +1486,7 @@
    "pliegos\\sv-42-26\\pcap-sv-42-26-oym-campo-de-dalias_pcap_publicar.pdf",
    "pliegos\\sv-42-26\\ppt-sv-42-26-oym-campo-de-dalias_pptp_publicar.pdf"
   ],
-  "dias_habiles_restantes": 17
+  "dias_habiles_restantes": 16
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20866664",
@@ -1643,7 +1544,7 @@
   "contrato_menor": false,
   "consulta_preliminar": false,
   "novedad": "nueva",
-  "dias_habiles_restantes": 18
+  "dias_habiles_restantes": 17
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21045056",
@@ -1737,7 +1638,7 @@
    "pliegos\\lot19-27\\otro-otro.pdf",
    "pliegos\\lot19-27\\otro-otro.pdf"
   ],
-  "dias_habiles_restantes": 22
+  "dias_habiles_restantes": 21
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997679",
@@ -1791,7 +1692,7 @@
   "contrato_menor": false,
   "consulta_preliminar": false,
   "novedad": "nueva",
-  "dias_habiles_restantes": 22
+  "dias_habiles_restantes": 21
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16846855",
@@ -2099,7 +2000,7 @@
    "pliegos\\4283-2023\\otro-otro.pdf",
    "pliegos\\4283-2023\\otro-otro.pdf"
   ],
-  "dias_habiles_restantes": 1907
+  "dias_habiles_restantes": 1906
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21035293",
