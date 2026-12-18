@@ -245,7 +245,16 @@
     "video submarino",
     "prospeccion submarina",
     "busqueda submarina",
-    "recuperacion de objetos"
+    "recuperacion de objetos",
+    "ramal",
+    "canales del taibilla",
+    "conduccion de agua",
+    "conduccion hidraulica",
+    "tuberia de abastecimiento",
+    "control y vigilancia de obras",
+    "vigilancia ambiental",
+    "deposito de agua",
+    "inspeccion de canal"
   ],
   "palabras_excluir": [
     "limpieza de edificios",
@@ -254,7 +263,9 @@
     "licencias de software",
     "microsoft",
     "seguro de danos",
-    "material de oficina"
+    "material de oficina",
+    "control de accesos",
+    "seguridad privada"
   ],
   "estados_abiertos": [
     "PUB",
