@@ -1,133 +1,5 @@
 [
  {
-  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20777847",
-  "titulo": "Servicio de mantenimiento integral con sustitución de equipos de electromedicina del Area VIII Mar Menor",
-  "resumen": "Id licitación: CSE/9999/1101219896/26/PA; Órgano de Contratación: Servicio Murciano de Salud - Gerencia; Importe: 14409076.2 EUR; Estado: PUB",
-  "actualizada": "2026-12-09T13:04:17.693+01:00",
-  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=F9updPVqYTiFQ%2FlhRK79lA%3D%3D",
-  "expediente": "CSE/9999/1101219896/26/PA",
-  "estado": "PUB",
-  "organo": "Servicio Murciano de Salud - Gerencia",
-  "organos_jerarquia": [
-   "Servicio Murciano de Salud - Gerencia",
-   "Consejería de Salud",
-   "Región de Murcia",
-   "COMUNIDADES Y CIUDADES AUTÓNOMAS",
-   "Sector Público"
-  ],
-  "organo_ciudad": "Espinardo",
-  "organo_cp": "30100",
-  "objeto": "Servicio de mantenimiento integral con sustitución de equipos de electromedicina del Area VIII Mar Menor",
-  "tipo_contrato": "2",
-  "valor_estimado": 17290891.44,
-  "presupuesto_con_iva": 17434982.2,
-  "presupuesto_sin_iva": 14409076.2,
-  "duracion": "5 ANN",
-  "cpv": [
-   "50400000"
-  ],
-  "nuts": [
-   "ES620"
-  ],
-  "lugar": [
-   "Murcia"
-  ],
-  "lotes": [],
-  "procedimiento": "1",
-  "fin_plazo": "2026-12-18T14:00:00",
-  "documentos": [
-   {
-    "tipo": "OTRO",
-    "nombre": "OTRO",
-    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-578c6fc4-82c9-4067-8652-b33da6dd0ffc"
-   },
-   {
-    "tipo": "OTRO",
-    "nombre": "OTRO",
-    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-b8704180-cad9-4327-9050-99298a302259"
-   },
-   {
-    "tipo": "OTRO",
-    "nombre": "OTRO",
-    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-f9af170e-bf0e-4be9-b882-fea500407d01"
-   },
-   {
-    "tipo": "OTRO",
-    "nombre": "OTRO",
-    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-23d7c186-4389-47f8-bdca-7b918fa77276"
-   },
-   {
-    "tipo": "OTRO",
-    "nombre": "OTRO",
-    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-38b0c825-bafc-4818-872e-4c91c40e2b3b"
-   },
-   {
-    "tipo": "OTRO",
-    "nombre": "OTRO",
-    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-0e644981-3f4f-4c79-85ef-75f0752ea2f9"
-   },
-   {
-    "tipo": "OTRO",
-    "nombre": "OTRO",
-    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-42783879-4326-40a1-9428-641f59c31526"
-   },
-   {
-    "tipo": "OTRO",
-    "nombre": "OTRO",
-    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-aaecaa01-3dd0-4204-b6fe-38791209684c"
-   },
-   {
-    "tipo": "OTRO",
-    "nombre": "OTRO",
-    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-f999c45f-218d-45f4-9f03-109318bd0203"
-   },
-   {
-    "tipo": "OTRO",
-    "nombre": "OTRO",
-    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-0a2dc479-8c75-4175-bb01-39c5c1de2567"
-   },
-   {
-    "tipo": "OTRO",
-    "nombre": "OTRO",
-    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-550a641a-d8b0-4f75-b6e6-77d1dc433b63"
-   },
-   {
-    "tipo": "OTRO",
-    "nombre": "OTRO",
-    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-a755e223-9364-467e-b7aa-1daa3a8b0b99"
-   },
-   {
-    "tipo": "OTRO",
-    "nombre": "OTRO",
-    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-7a7e5c64-8847-4223-83a8-70558cb3edbd"
-   }
-  ],
-  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
-  "motivo_sector": [
-   "palabras: mar menor"
-  ],
-  "motivo_zona": "lugar de ejecución (NUTS)",
-  "contrato_menor": false,
-  "consulta_preliminar": false,
-  "novedad": "nueva",
-  "pliegos_descargados": [
-   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf",
-   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf",
-   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf",
-   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf",
-   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf",
-   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf",
-   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf",
-   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf",
-   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf",
-   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf",
-   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf",
-   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf",
-   "pliegos\\cse-9999-1101219896-26-pa\\otro-otro.pdf"
-  ],
-  "dias_habiles_restantes": 0
- },
- {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21061888",
   "titulo": "Suministro de repuestos originales IVECO para los vehículos de Consorcio",
   "resumen": "Id licitación: PA S 18-2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 58000 EUR; Estado: PUB",
@@ -1492,7 +1364,7 @@
   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20866664",
   "titulo": "obras de depuración en varias provincias de andalucía. fase v almería y hu",
   "resumen": "Id licitación: CONTR 2026 0000178615; Órgano de contratación: Consejería de Agricultura, Pesca, Agua y Desarrollo Rural. D.G. de Infraestructuras del Agua (En Transición) ; Importe: 28.049.701,48 €;",
-  "actualizada": "2026-11-23T10:41:53.525+01:00",
+  "actualizada": "2026-12-18T20:35:55.156+01:00",
   "enlace": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1036636",
   "expediente": "CONTR 2026 0000178615",
   "estado": "PUB",
@@ -1543,8 +1415,51 @@
   "motivo_zona": "municipio citado (almeria)",
   "contrato_menor": false,
   "consulta_preliminar": false,
-  "novedad": "nueva",
+  "novedad": "modificada",
   "dias_habiles_restantes": 17
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21158146",
+  "titulo": "rp y do peatonalización del dique de poniente del puerto de adra",
+  "resumen": "Id licitación: CONTR 2026 0000397686; Órgano de contratación: Agencia Pública de Puertos de Andalucía (APPA) ; Importe: 20.573,96 €;",
+  "actualizada": "2026-12-18T21:13:49.398+01:00",
+  "enlace": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042521",
+  "expediente": "CONTR 2026 0000397686",
+  "estado": "PUB",
+  "organo": "Agencia Pública de Puertos de Andalucía (APPA)",
+  "organos_jerarquia": [
+   "Agencia Pública de Puertos de Andalucía (APPA)",
+   "Junta de Andalucía",
+   "Junta de Andalucía"
+  ],
+  "organo_ciudad": null,
+  "organo_cp": null,
+  "objeto": "rp y do peatonalización del dique de poniente del puerto de adra",
+  "tipo_contrato": "2",
+  "valor_estimado": 22631.36,
+  "presupuesto_con_iva": null,
+  "presupuesto_sin_iva": 20573.96,
+  "duracion": "22 MON",
+  "cpv": [
+   "71240000"
+  ],
+  "nuts": [
+   "ES611"
+  ],
+  "lugar": [],
+  "lotes": [],
+  "procedimiento": "1",
+  "fin_plazo": "2027-01-18T13:00:00",
+  "documentos": [],
+  "fuente": "PLACSP - Plataformas autonómicas agregadas",
+  "motivo_sector": [
+   "palabras: dique"
+  ],
+  "motivo_zona": "lugar de ejecución (NUTS)",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "dias_habiles_restantes": 21
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21045056",
@@ -1644,7 +1559,7 @@
   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997679",
   "titulo": "obra nueva edar en vélez rubio, vélez blanco y maría (almería)",
   "resumen": "Id licitación: CONTR 2026 0000344225; Órgano de contratación: Consejería de Agricultura, Pesca, Agua y Desarrollo Rural. D.G. de Infraestructuras del Agua (En Transición) ; Importe: 9.876.249,04 €;",
-  "actualizada": "2026-12-02T14:41:57.214+01:00",
+  "actualizada": "2026-12-18T20:17:25.035+01:00",
   "enlace": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039175",
   "expediente": "CONTR 2026 0000344225",
   "estado": "PUB",
@@ -1691,7 +1606,7 @@
   "motivo_zona": "lugar de ejecución (NUTS)",
   "contrato_menor": false,
   "consulta_preliminar": false,
-  "novedad": "nueva",
+  "novedad": "modificada",
   "dias_habiles_restantes": 21
  },
  {
