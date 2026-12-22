@@ -1,242 +1,5 @@
 [
  {
-  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21061888",
-  "titulo": "Suministro de repuestos originales IVECO para los vehículos de Consorcio",
-  "resumen": "Id licitación: PA S 18-2026; Órgano de Contratación: Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante; Importe: 58000 EUR; Estado: PUB",
-  "actualizada": "2026-12-04T12:30:23.349+01:00",
-  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=rSrDwT5dueSS81gZFETWmA%3D%3D",
-  "expediente": "PA S 18-2026",
-  "estado": "PUB",
-  "organo": "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
-  "organos_jerarquia": [
-   "Presidencia Delegada del Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
-   "Consorcio Provincial para el Servicio de Prevención y Extinción de Incendios y Salvamento de Alicante",
-   "Diputación Provincial de Alicante",
-   "Comunidad Valenciana",
-   "SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES",
-   "OTRAS ENTIDADES DEL SECTOR PÚBLICO",
-   "Sector Público"
-  ],
-  "organo_ciudad": "San Vicente del Raspeig",
-  "organo_cp": "03690",
-  "objeto": "Suministro de repuestos originales IVECO para los vehículos de Consorcio",
-  "tipo_contrato": "1",
-  "valor_estimado": 127600.0,
-  "presupuesto_con_iva": 70180.0,
-  "presupuesto_sin_iva": 58000.0,
-  "duracion": "2 ANN",
-  "cpv": [
-   "34330000"
-  ],
-  "nuts": [
-   "ES521"
-  ],
-  "lugar": [
-   "Alicante/Alacant"
-  ],
-  "lotes": [],
-  "procedimiento": "1",
-  "fin_plazo": "2026-12-21T14:00:00",
-  "documentos": [
-   {
-    "tipo": "PCAP",
-    "nombre": "Pliego administrativo.pdf",
-    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=t58IGXl1DioAbi78WHuKzjnfiGM0JgvkkR7eXYMYOI5VCjUvyY6s4GSsFjBaoVV4hbuTv3ygDpzOfKYv/GEtikYo9dkVzNeNU/9Vr6tBYWKHAj0WEJrB5sP7amrh2jBD"
-   },
-   {
-    "tipo": "PPT",
-    "nombre": "Pliego Prescrp Tecnicas.pdf",
-    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=f4OkZgAvgnCoSaoKSMViARALr%2BZ63rL6g4azqV52k0%2BjF31lK%2B/s13CdpQRtiijrrmti0Q4q7ZHkghC1RqTZXs44eIHVW5e/hvyfhsmdYqGHAj0WEJrB5sP7amrh2jBD"
-   },
-   {
-    "tipo": "OTRO",
-    "nombre": "OTRO",
-    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-fbcede7f-173c-44f7-8dea-7a91c04cc39f"
-   },
-   {
-    "tipo": "OTRO",
-    "nombre": "OTRO",
-    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-b167bee0-a743-4cb9-b32c-c6b2261aea0c"
-   }
-  ],
-  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
-  "motivo_sector": [
-   "palabras: salvamento"
-  ],
-  "motivo_zona": "lugar de ejecución (NUTS)",
-  "contrato_menor": false,
-  "consulta_preliminar": false,
-  "novedad": "nueva",
-  "pliegos_descargados": [
-   "pliegos\\pa-s-18-2026\\pcap-pliego-administrativo.pdf",
-   "pliegos\\pa-s-18-2026\\ppt-pliego-prescrp-tecnicas.pdf",
-   "pliegos\\pa-s-18-2026\\otro-otro.pdf",
-   "pliegos\\pa-s-18-2026\\otro-otro.pdf"
-  ],
-  "dias_habiles_restantes": 0
- },
- {
-  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009187",
-  "titulo": "Contrato de obra de renovación del alumbrado público y la catenaria (tramo Avda. Filipinas - Final Avda. Madrid), Fase III",
-  "resumen": "Id licitación: 20593/2026; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Benidorm; Importe: 1965435.2 EUR; Estado: PUB",
-  "actualizada": "2026-11-25T09:36:07.786+01:00",
-  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ta4SFgPln%2FA%2FbjW6njtWLw%3D%3D",
-  "expediente": "20593/2026",
-  "estado": "PUB",
-  "organo": "Junta de Gobierno del Ayuntamiento de Benidorm",
-  "organos_jerarquia": [
-   "Junta de Gobierno del Ayuntamiento de Benidorm",
-   "Benidorm",
-   "Ayuntamientos",
-   "Alicante",
-   "Comunidad Valenciana",
-   "ENTIDADES LOCALES",
-   "Sector Público"
-  ],
-  "organo_ciudad": "Benidorm",
-  "organo_cp": "03501",
-  "objeto": "Contrato de obra de renovación del alumbrado público y la catenaria (tramo Avda. Filipinas - Final Avda. Madrid), Fase III",
-  "tipo_contrato": "3",
-  "valor_estimado": 1965435.2,
-  "presupuesto_con_iva": 2378176.59,
-  "presupuesto_sin_iva": 1965435.2,
-  "duracion": "5 MON",
-  "cpv": [
-   "32524000",
-   "34928500",
-   "45233140",
-   "45316100",
-   "50232110"
-  ],
-  "nuts": [
-   "ES521"
-  ],
-  "lugar": [
-   "Alicante/Alacant"
-  ],
-  "lotes": [],
-  "procedimiento": "1",
-  "fin_plazo": "2026-12-21T23:59:00",
-  "documentos": [
-   {
-    "tipo": "PCAP",
-    "nombre": "PCAP.pdf",
-    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=aP1qg2GCmMg/ap/3ml8xW1r2PH4i8jFrXBv6VCfUFLnjEJH8ZpFN%2BJ0O8t2rDOmVEGBSx%2BtOwACiN4POOKaYwW%2B62J4LDSo3R%2BovupOSqte1aXEvq3KHa/AEHgtDrQw0"
-   },
-   {
-    "tipo": "PPT",
-    "nombre": "Proyecto Catenaria Fase III.pdf",
-    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Z4wxZnBiNK7Ma5GmBERF/8BsDS1YawKtUL6fBewzG0Ph7krxb3HaRlfFqIA/r2ZzoMwiEKLrUGGMZW9rwxjpcYVDvklfRm/9W/ojD4nEq%2BnfdyQgZAdTm3EfcUAC7CJ6"
-   }
-  ],
-  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
-  "motivo_sector": [
-   "CPV 34928500 (Mobiliario de playa / balizamiento)"
-  ],
-  "motivo_zona": "lugar de ejecución (NUTS)",
-  "contrato_menor": false,
-  "consulta_preliminar": false,
-  "novedad": "nueva",
-  "pliegos_descargados": [
-   "pliegos\\20593-2026\\pcap-pcap.pdf"
-  ],
-  "dias_habiles_restantes": 0
- },
- {
-  "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21061770",
-  "titulo": "Servicio de organización de actividades de divulgación, educación ambiental y sensibilización sobre la Posidonia oceánica y de rutas guiadas en bicicleta en el término municipal de Roquetas de Mar.",
-  "resumen": "Id licitación: 38/26.-Servicio; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Roquetas de Mar; Importe: 53570 EUR; Estado: PUB",
-  "actualizada": "2026-12-04T13:31:21.728+01:00",
-  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=IHCxsGnvj8ES7pcxhTeWOg%3D%3D",
-  "expediente": "38/26.-Servicio",
-  "estado": "PUB",
-  "organo": "Junta de Gobierno del Ayuntamiento de Roquetas de Mar",
-  "organos_jerarquia": [
-   "Junta de Gobierno del Ayuntamiento de Roquetas de Mar",
-   "Roquetas de Mar",
-   "Ayuntamientos",
-   "Almería",
-   "Andalucía",
-   "ENTIDADES LOCALES",
-   "Sector Público"
-  ],
-  "organo_ciudad": "Roquetas de Mar",
-  "organo_cp": "04740",
-  "objeto": "Servicio de organización de actividades de divulgación, educación ambiental y sensibilización sobre la Posidonia oceánica y de rutas guiadas en bicicleta en el término municipal de Roquetas de Mar.",
-  "tipo_contrato": "2",
-  "valor_estimado": 235708.0,
-  "presupuesto_con_iva": 64819.7,
-  "presupuesto_sin_iva": 53570.0,
-  "duracion": "1 ANN",
-  "cpv": [
-   "63514000",
-   "80540000"
-  ],
-  "nuts": [
-   "ES611"
-  ],
-  "lugar": [
-   "Almería"
-  ],
-  "lotes": [
-   "Lote 1: Semana de la Posidonia",
-   "Lote 2: Calidad del agua de baño",
-   "Lote 3: Programa educativo en centros",
-   "Lote 4: Rutas guiadas en bicicleta"
-  ],
-  "procedimiento": "1",
-  "fin_plazo": "2026-12-21T23:59:00",
-  "documentos": [
-   {
-    "tipo": "PCAP",
-    "nombre": "PCAP actividades Posidonia.PDF",
-    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=bQaL%2BtLKsDaX9Vde4TzG2LgOAWVTp3Ys9OL6ygUkXydO2e2mG4SSqVht17InMq5h/eOB1SIffgYk1jfSdOj7RDgj7u8nf%2BaUUzRQ7jEirTyHAj0WEJrB5sP7amrh2jBD"
-   },
-   {
-    "tipo": "PPT",
-    "nombre": "PPTP actividades Posidonia.pdf",
-    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=6zjIcdQy3GKSvq3poJfnE9NSZ832KwM/bto2IAz9c2R696o6XOEtmemYvd8Ze5CvdxMw270YXkhbPWcwbThmAdTYqo7hE97rFAha%2BISU67DVTD3T98KC0nSgQFM0q%2B5s"
-   },
-   {
-    "tipo": "OTRO",
-    "nombre": "DEUC 38 26 SER.zip",
-    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=WYM6TCriA2RT3waLWA19iv8K7sirrYw/cvO7tc3OKSk0yl%2BxOahdjUH7WGT7A3qabslLT8q5Y29Dgksub2fn2hA5PJ8X%2BKOACiRe%2BMkT7F61aXEvq3KHa/AEHgtDrQw0"
-   },
-   {
-    "tipo": "OTRO",
-    "nombre": "Anexos al PCAP en formato editable.docx",
-    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=9I%2BHztd0N1JP4sfDQB//Gu16eiTUOsTYqGKu9QtMjsK1RxtrdsWusIHyfmNhtymXuLGFDMS2FrUqc7GyALRDLeUlzMbEtOlb0czKC/NQ8z1JOVDbGCDM%2BMigrvuVS7Rv"
-   },
-   {
-    "tipo": "OTRO",
-    "nombre": "OTRO",
-    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-8dbba4d4-a747-46c9-9f58-76884bd7223e"
-   },
-   {
-    "tipo": "OTRO",
-    "nombre": "OTRO",
-    "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-10334363-d8e7-49da-93f9-efced7e02ddf"
-   }
-  ],
-  "fuente": "PLACSP - Perfiles de contratante (licitaciones)",
-  "motivo_sector": [
-   "palabras: posidonia"
-  ],
-  "motivo_zona": "lugar de ejecución (NUTS)",
-  "contrato_menor": false,
-  "consulta_preliminar": false,
-  "novedad": "nueva",
-  "pliegos_descargados": [
-   "pliegos\\38-26.-servicio\\pcap-pcap-actividades-posidonia.pdf",
-   "pliegos\\38-26.-servicio\\ppt-pptp-actividades-posidonia.pdf",
-   "pliegos\\38-26.-servicio\\otro-deuc-38-26-ser.zip",
-   "pliegos\\38-26.-servicio\\otro-anexos-al-pcap-en-formato-editable.docx",
-   "pliegos\\38-26.-servicio\\otro-otro.pdf",
-   "pliegos\\38-26.-servicio\\otro-otro.pdf"
-  ],
-  "dias_habiles_restantes": 0
- },
- {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062086",
   "titulo": "Mantenimietno de la piscina de prácticas del servicio de extinción de incendios, salvamento y protección civil.",
   "resumen": "Id licitación: SE2026/62; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Cartagena; Importe: 12286.52 EUR; Estado: PUB",
@@ -339,7 +102,7 @@
    "pliegos\\se2026-62\\otro-otro.pdf",
    "pliegos\\se2026-62\\otro-otro.pdf"
   ],
-  "dias_habiles_restantes": 1
+  "dias_habiles_restantes": 0
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21061636",
@@ -409,7 +172,7 @@
    "pliegos\\5100079988-servicio-andamiaje-buque\\ppt-especificaciontecnicasubcontratacion.pdf",
    "pliegos\\5100079988-servicio-andamiaje-buque\\otro-anexos.zip"
   ],
-  "dias_habiles_restantes": 2
+  "dias_habiles_restantes": 1
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088947",
@@ -510,7 +273,7 @@
    "pliegos\\10563-2026\\otro-otro.pdf",
    "pliegos\\10563-2026\\otro-otro.pdf"
   ],
-  "dias_habiles_restantes": 2
+  "dias_habiles_restantes": 1
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009817",
@@ -615,7 +378,7 @@
    "pliegos\\se2026-55\\otro-otro.pdf",
    "pliegos\\se2026-55\\otro-otro.pdf"
   ],
-  "dias_habiles_restantes": 3
+  "dias_habiles_restantes": 2
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062339",
@@ -701,7 +464,7 @@
    "pliegos\\4-tur-26\\otro-otro.pdf",
    "pliegos\\4-tur-26\\otro-otro.pdf"
   ],
-  "dias_habiles_restantes": 4
+  "dias_habiles_restantes": 3
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21087794",
@@ -830,7 +593,7 @@
    "pliegos\\2026-d22240-006-212-00005\\otro-anexo-ia-informacion-importante.docx",
    "pliegos\\2026-d22240-006-212-00005\\otro-anexo-iii-contenido-sobre.docx"
   ],
-  "dias_habiles_restantes": 5
+  "dias_habiles_restantes": 4
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062272",
@@ -960,7 +723,7 @@
    "pliegos\\4726-2026\\otro-tabla-salarial_mojacar_2025-2026.pdf",
    "pliegos\\4726-2026\\otro-otro.pdf"
   ],
-  "dias_habiles_restantes": 10
+  "dias_habiles_restantes": 9
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21111300",
@@ -1043,7 +806,7 @@
    "pliegos\\35705-27\\otro-otro.pdf",
    "pliegos\\35705-27\\otro-otro.pdf"
   ],
-  "dias_habiles_restantes": 14
+  "dias_habiles_restantes": 13
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062683",
@@ -1133,7 +896,7 @@
    "pliegos\\116-26\\otro-otro.pdf",
    "pliegos\\116-26\\otro-otro.pdf"
   ],
-  "dias_habiles_restantes": 15
+  "dias_habiles_restantes": 14
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008374",
@@ -1225,7 +988,7 @@
    "pliegos\\35731-27\\otro-otro.pdf",
    "pliegos\\35731-27\\otro-otro.pdf"
   ],
-  "dias_habiles_restantes": 15
+  "dias_habiles_restantes": 14
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21025404",
@@ -1295,7 +1058,7 @@
    "pliegos\\em26-961\\ppt-01-ppt-varada-guardamar-carenal.pdf",
    "pliegos\\em26-961\\otro-01-anexos.xlsx"
   ],
-  "dias_habiles_restantes": 15
+  "dias_habiles_restantes": 14
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098218",
@@ -1358,7 +1121,7 @@
    "pliegos\\sv-42-26\\pcap-sv-42-26-oym-campo-de-dalias_pcap_publicar.pdf",
    "pliegos\\sv-42-26\\ppt-sv-42-26-oym-campo-de-dalias_pptp_publicar.pdf"
   ],
-  "dias_habiles_restantes": 15
+  "dias_habiles_restantes": 14
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20866664",
@@ -1416,7 +1179,7 @@
   "contrato_menor": false,
   "consulta_preliminar": false,
   "novedad": "modificada",
-  "dias_habiles_restantes": 16
+  "dias_habiles_restantes": 15
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21158146",
@@ -1459,7 +1222,7 @@
   "contrato_menor": false,
   "consulta_preliminar": false,
   "novedad": "nueva",
-  "dias_habiles_restantes": 20
+  "dias_habiles_restantes": 19
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21045056",
@@ -1553,13 +1316,13 @@
    "pliegos\\lot19-27\\otro-otro.pdf",
    "pliegos\\lot19-27\\otro-otro.pdf"
   ],
-  "dias_habiles_restantes": 20
+  "dias_habiles_restantes": 19
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997679",
   "titulo": "obra nueva edar en vélez rubio, vélez blanco y maría (almería)",
   "resumen": "Id licitación: CONTR 2026 0000344225; Órgano de contratación: Consejería de Agricultura, Pesca, Agua y Desarrollo Rural. D.G. de Infraestructuras del Agua (En Transición) ; Importe: 9.876.249,04 €;",
-  "actualizada": "2026-12-18T20:17:25.035+01:00",
+  "actualizada": "2026-12-21T09:42:16.297+01:00",
   "enlace": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039175",
   "expediente": "CONTR 2026 0000344225",
   "estado": "PUB",
@@ -1607,7 +1370,50 @@
   "contrato_menor": false,
   "consulta_preliminar": false,
   "novedad": "modificada",
-  "dias_habiles_restantes": 20
+  "dias_habiles_restantes": 19
+ },
+ {
+  "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21171802",
+  "titulo": "AUG-2027-0012: Obra de reforma y mejora de la estación de tratamiento de agua potable de Frades. Frades (A Coruña). Actuación cofinanciada por la Unión Europea con el Fondo Europeo de Desarrollo Regional (FEDER) en un 60% del gasto elegible en el marco del Programa Galicia Feder 2021-2027",
+  "resumen": "Id Licitación: PcPG/2026/829907, Órgano de Contratación: Ente Público Empresarial Augas de Galicia, Importe: 512215.53, Estado: En prazo",
+  "actualizada": "2026-12-21T09:11:20.802+01:00",
+  "enlace": "https://www.contratosdegalicia.gal/licitacion?N=829907",
+  "expediente": "PcPG/2026/829907",
+  "estado": "PUB",
+  "organo": "Ente Público Empresarial Augas de Galicia",
+  "organos_jerarquia": [
+   "Ente Público Empresarial Augas de Galicia",
+   "Xunta de Galicia"
+  ],
+  "organo_ciudad": null,
+  "organo_cp": null,
+  "objeto": "AUG-2027-0012: Obra de reforma y mejora de la estación de tratamiento de agua potable de Frades. Frades (A Coruña). Actuación cofinanciada por la Unión Europea con el Fondo Europeo de Desarrollo Regional (FEDER) en un 60% del gasto elegible en el marco del Programa Galicia Feder 2021-2027",
+  "tipo_contrato": "3",
+  "valor_estimado": 423318.63,
+  "presupuesto_con_iva": null,
+  "presupuesto_sin_iva": 512215.53,
+  "cpv": [
+   "45252126"
+  ],
+  "nuts": [
+   "ES111"
+  ],
+  "lugar": [],
+  "lotes": [
+   "L0 - AUG-2027-0012: Obra de reforma y mejora de la estación de tratamiento de agua potable de Frades. Fra ..."
+  ],
+  "procedimiento": "1",
+  "fin_plazo": "2027-01-27T23:59:00",
+  "documentos": [],
+  "fuente": "PLACSP - Plataformas autonómicas agregadas",
+  "motivo_sector": [
+   "CPV 45252126 (Plantas de tratamiento de aguas / emisarios)"
+  ],
+  "motivo_zona": "municipio citado (la union)",
+  "contrato_menor": false,
+  "consulta_preliminar": false,
+  "novedad": "nueva",
+  "dias_habiles_restantes": 26
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16846855",
@@ -1915,7 +1721,7 @@
    "pliegos\\4283-2023\\otro-otro.pdf",
    "pliegos\\4283-2023\\otro-otro.pdf"
   ],
-  "dias_habiles_restantes": 1905
+  "dias_habiles_restantes": 1904
  },
  {
   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21035293",
